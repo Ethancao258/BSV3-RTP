@@ -1,0 +1,114 @@
+{
+  "title": "RTP contribution record v1",
+  "type": "object",
+  "required": [
+    "record_id",
+    "node_id",
+    "author",
+    "base_commit",
+    "question",
+    "upstreams",
+    "candidate",
+    "relations",
+    "contract",
+    "experiment",
+    "evidence_level",
+    "limitations",
+    "risks",
+    "next_step",
+    "supersedes"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "pattern": "^[0-9]{8}T[0-9]{6}Z-[a-z0-9][a-z0-9-]{2,79}$"
+    },
+    "node_id": {
+      "type": "string",
+      "pattern": "^[ABCD][A-Z]{3}$"
+    },
+    "author": {
+      "type": "string",
+      "minLength": 1
+    },
+    "base_commit": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "upstreams": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "url",
+          "revision",
+          "license_status"
+        ]
+      }
+    },
+    "candidate": {
+      "type": "string"
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "type",
+          "target",
+          "verified"
+        ]
+      }
+    },
+    "contract": {
+      "type": "object",
+      "required": [
+        "inputs",
+        "outputs",
+        "units_frames",
+        "preconditions",
+        "postconditions",
+        "failure_modes"
+      ]
+    },
+    "experiment": {
+      "type": "object",
+      "required": [
+        "status",
+        "environment",
+        "command",
+        "result",
+        "artifacts"
+      ]
+    },
+    "evidence_level": {
+      "enum": [
+        "R0",
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8"
+      ]
+    },
+    "limitations": {
+      "type": "array"
+    },
+    "risks": {
+      "type": "array"
+    },
+    "next_step": {
+      "type": "string"
+    },
+    "supersedes": {
+      "type": "array"
+    }
+  }
+}
