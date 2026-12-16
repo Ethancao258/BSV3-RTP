@@ -1,0 +1,40 @@
+{
+  "record_id": "REPLACE_WITH_UTC_AUTHOR_SUFFIX",
+  "node_id": "REPLACE_WITH_EXISTING_ID",
+  "author": "REPLACE",
+  "base_commit": "REPLACE_WITH_40_HEX",
+  "question": "REPLACE",
+  "upstreams": [
+    {
+      "url": "REPLACE",
+      "revision": "UNKNOWN",
+      "license_status": "UNKNOWN"
+    }
+  ],
+  "candidate": "UNASSIGNED",
+  "relations": [],
+  "contract": {
+    "inputs": [],
+    "outputs": [],
+    "units_frames": [],
+    "preconditions": [],
+    "postconditions": [],
+    "failure_modes": []
+  },
+  "experiment": {
+    "status": "NOT_RUN",
+    "environment": "UNKNOWN",
+    "command": "NOT_RUN",
+    "result": "NOT_RUN",
+    "artifacts": []
+  },
+  "evidence_level": "R0",
+  "limitations": [
+    "REPLACE"
+  ],
+  "risks": [
+    "REPLACE"
+  ],
+  "next_step": "REPLACE",
+  "supersedes": []
+}
