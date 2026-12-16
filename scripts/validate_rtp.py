@@ -1,0 +1,73 @@
+#!/usr/bin/env python3
+"""Structural gate only. Not physical, legal or independent acceptance."""
+import hashlib
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+RELATIONS = {"requires", "observes", "operates_on", "uses_skill", "verified_by",
+             "guarded_by", "resource_mutex", "condition", "recovery", "candidate"}
+REQUIRED = {"record_id", "node_id", "author", "base_commit", "question", "upstreams",
+            "candidate", "relations", "contract", "experiment", "evidence_level",
+            "limitations", "risks", "next_step", "supersedes"}
+CONTRACT = {"inputs", "outputs", "units_frames", "preconditions", "postconditions", "failure_modes"}
+EXPERIMENT = {"status", "environment", "command", "result", "artifacts"}
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+def validate_record(d, path, ids):
+    require(isinstance(d, dict) and REQUIRED <= d.keys(), "missing fields")
+    require(d["node_id"] in ids and path.parent.name == d["node_id"], "unknown or mismatched node")
+    require(re.fullmatch(r"[0-9]{8}T[0-9]{6}Z-[a-z0-9][a-z0-9-]{2,79}", d["record_id"]) is not None
+            and path.stem == d["record_id"], "invalid record ID/path")
+    require(re.fullmatch(r"[a-f0-9]{40}", d["base_commit"]) is not None, "invalid base commit")
+    for k in ("author", "question", "candidate", "next_step"):
+        require(isinstance(d[k], str) and bool(d[k].strip()) and "REPLACE" not in d[k], "missing " + k)
+    for k in ("upstreams", "relations", "limitations", "risks", "supersedes"):
+        require(isinstance(d[k], list), "expected list: " + k)
+    for u in d["upstreams"]:
+        require(isinstance(u, dict) and {"url", "revision", "license_status"} <= u.keys(), "invalid upstream")
+        require(isinstance(u["url"], str) and u["url"].startswith(("https://", "http://")), "invalid source URL")
+    for r in d["relations"]:
+        require(isinstance(r, dict) and {"type", "target", "verified"} <= r.keys(), "invalid relation")
+        require(r["type"] in RELATIONS and r["target"] in ids and type(r["verified"]) is bool, "invalid relation value")
+        require(r["type"] != "requires" or r["verified"], "unverified hard dependency; use candidate")
+    require(isinstance(d["contract"], dict) and CONTRACT <= d["contract"].keys(), "missing contract fields")
+    e = d["experiment"]
+    require(isinstance(e, dict) and EXPERIMENT <= e.keys(), "missing experiment fields")
+    require(e["status"] in ("NOT_RUN", "PASS", "FAIL", "PARTIAL"), "invalid experiment status")
+    require(isinstance(e["artifacts"], list), "artifacts must be list")
+    require(d["evidence_level"] in ["R" + str(i) for i in range(9)], "invalid evidence level")
+    level = int(d["evidence_level"][1:])
+    if level >= 3:
+        require(e["status"] != "NOT_RUN" and bool(e["artifacts"]), "R3+ requires executed evidence")
+    if level >= 1:
+        require(bool(d["upstreams"]) or bool(e["artifacts"]), "missing evidence source")
+def main():
+    p = ROOT / "dictionary/public-v3.2-index.json"
+    raw = p.read_bytes()
+    blob = hashlib.sha1(("blob " + str(len(raw)) + "\0").encode() + raw).hexdigest()
+    require(blob == "070212c9bfde816f01c3f6dc8e10e1732541a501", "frozen public index changed; separate governance migration required")
+    data = json.loads(raw)
+    ids = {n["code"] for n in data["nodes"]}
+    require(len(data["nodes"]) == len(ids) == 382, "wrong node count")
+    require({k: sum(x.startswith(k) for x in ids) for k in "ABCD"} == {"A":184,"B":66,"C":76,"D":56}, "wrong root counts")
+    require(len(data["groups"]) == 54 and len({x[:2] for x in ids}) == 25, "wrong group/domain counts")
+    all_refs = [x for g in data["groups"] for x in g["entry"]]
+    require(len(all_refs) == 382 and set(all_refs) == ids, "group coverage mismatch")
+    seen = set()
+    records = list((ROOT / "research/contributions").glob("*/*.json"))
+    for file in records:
+        try:
+            d = read(file)
+            validate_record(d, file, ids)
+            require(d["record_id"] not in seen, "duplicate record id")
+            seen.add(d["record_id"])
+        except Exception as e:
+            raise ValueError(str(file) + ": " + str(e)) from e
+    print(f"STRUCTURE_OK: {len(ids)} frozen IDs; {len(records)} contribution records. No physical acceptance implied.")
+if __name__ == "__main__":
+    main()
