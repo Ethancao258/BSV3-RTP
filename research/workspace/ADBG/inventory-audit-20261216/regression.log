@@ -1,0 +1,23 @@
+test_actual_multi_decode (test_core.Tests.test_actual_multi_decode) ... ok
+test_atomic_rollback (test_core.Tests.test_atomic_rollback) ... ok
+test_commit_only_observed (test_core.Tests.test_commit_only_observed) ... ok
+test_container_decode (test_core.Tests.test_container_decode) ... ok
+test_duplicates_and_unknown (test_core.Tests.test_duplicates_and_unknown) ... ok
+test_expiry_and_unknown (test_core.Tests.test_expiry_and_unknown) ... ok
+test_actual_multi_qr_readback (test_inventory_audit.AuditTests.test_actual_multi_qr_readback) ... ok
+test_cross_frame_dedup (test_inventory_audit.AuditTests.test_cross_frame_dedup) ... ok
+test_empty_container_not_proven (test_inventory_audit.AuditTests.test_empty_container_not_proven) ... ok
+test_expiry_change_without_version (test_inventory_audit.AuditTests.test_expiry_change_without_version) ... ok
+test_invalid_container_and_date (test_inventory_audit.AuditTests.test_invalid_container_and_date) ... ok
+test_membership_change (test_inventory_audit.AuditTests.test_membership_change) ... ok
+test_missing_hidden_item_and_holds (test_inventory_audit.AuditTests.test_missing_hidden_item_and_holds) ... ok
+test_read_only (test_inventory_audit.AuditTests.test_read_only) ... ok
+test_same_frame_duplicate_blocks (test_inventory_audit.AuditTests.test_same_frame_duplicate_blocks) ... ok
+test_unexpected_registered (test_inventory_audit.AuditTests.test_unexpected_registered) ... ok
+test_unknown_and_foreign (test_inventory_audit.AuditTests.test_unknown_and_foreign) ... ok
+test_wrong_container (test_inventory_audit.AuditTests.test_wrong_container) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.534s
+
+OK
