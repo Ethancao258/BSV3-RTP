@@ -1,0 +1,101 @@
+{
+  "record_id": "20261216T200500Z-bsv1-qrp3-layout-7f2",
+  "node_id": "CAAA",
+  "author": "BSV1 print adapter / ChatGPT",
+  "base_commit": "3aa9553d1da91107b0baf7abc09a6d8e97159dfc",
+  "question": "Can the frozen QR-P3 wire format be safely integrated into the existing 400x320 printing master without modifying human-readable ink?",
+  "upstreams": [
+    {
+      "url": "https://github.com/Ethancao258/BSV3-RTP/pull/3",
+      "revision": "3aa9553d1da91107b0baf7abc09a6d8e97159dfc",
+      "license_status": "project-owned collaboration; public generic adapter only"
+    },
+    {
+      "url": "https://www.qrcode.com/en/about/version.html",
+      "revision": "version capacity reference",
+      "license_status": "reference only"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc4648.html",
+      "revision": "RFC4648",
+      "license_status": "reference only"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc9562.html",
+      "revision": "RFC9562",
+      "license_status": "reference only"
+    }
+  ],
+  "candidate": "QR-P3 / BSV1 additive bridge; no new permanent node",
+  "relations": [
+    {
+      "type": "candidate",
+      "target": "CAAC",
+      "verified": false
+    }
+  ],
+  "contract": {
+    "inputs": [
+      "trusted persisted issuance record",
+      "authorized tenant/product mapping",
+      "approved 1-bit pre-QR master"
+    ],
+    "outputs": [
+      "demo token",
+      "integer raster or layout rejection"
+    ],
+    "units_frames": [
+      "UTC seconds since 2000",
+      "integer printer dots; 203 dpi",
+      "half-open pixel rectangle"
+    ],
+    "preconditions": [
+      "trusted upstream authorization",
+      "frozen protocol source",
+      "clear master zone"
+    ],
+    "postconditions": [
+      "no ink overwritten",
+      "no new business records or inventory",
+      "production activation blocked"
+    ],
+    "failure_modes": [
+      "protected ink",
+      "tenant mismatch",
+      "unknown mapping",
+      "expired or untrusted state",
+      "real printer and offline client not verified"
+    ]
+  },
+  "experiment": {
+    "status": "PARTIAL",
+    "environment": "local verified P35.3A archive, Python, Node.js, OpenCV; no physical device or live server",
+    "command": "private archive: python qrp3_candidate/test_candidate.py; node qrp3_candidate/test_js.mjs; node qrp3_candidate/test_upstream_js.mjs; python qrp3_candidate/live_base_audit.py; four inherited focused unittest executions",
+    "result": "7 candidate test groups passed; 3 Python and 3 independent JS golden vectors; 3 pinned upstream JS golden vectors; 24 isolated raster rotations; 10,000 synthetic tenant encodings; 37 archived and 37 fresh original label layouts all blocked; 4 inherited focused regressions passed. Physical and production integration NOT_VERIFIED.",
+    "artifacts": [
+      {
+        "path": "research/workspace/CAAA/bsv1-qrp3-print-bridge/evidence/layout-and-wire.json",
+        "note": "public aggregate evidence; private originals excluded"
+      },
+      {
+        "path": "research/workspace/CAAA/bsv1-qrp3-print-bridge/bsv1_print_bridge.py",
+        "note": "generic demo adapter"
+      }
+    ]
+  },
+  "evidence_level": "R2",
+  "limitations": [
+    "actual live deployed source and authoritative tenant mapping not verified",
+    "real label printing and mobile multi-code tests not run",
+    "existing layout cannot fit the new QR without approved redesign",
+    "no production snapshot service installed"
+  ],
+  "risks": [
+    "collision with human-readable content",
+    "incorrect legacy tenant ownership",
+    "offline stale state",
+    "parallel repository changes"
+  ],
+  "next_step": "Retain existing printing; approve a new master geometry and real ID mapping only through governance; verify full physical and server integration. Keep old parser and original production state.",
+  "supersedes": []
+}
