@@ -17,3 +17,7 @@
 ## 增量提交基础设施
 
 所有人及AI先阅读 [docs/TEAM_HANDBOOK.md](docs/TEAM_HANDBOOK.md)，遵循 [contracts/contribution.schema.json](contracts/contribution.schema.json) 与 [research/templates/contribution.json](research/templates/contribution.json)，每条记录保存到 research/contributions/<NODE>/<RECORD>.json，代码独立于记录。运行 python3 scripts/validate_rtp.py，报告实测结果及PR/commit。历史记录不得覆盖；原词典不得变更。CI结构通过不代表实体或独立验收。管理员尚须实际配置分支保护及真实CODEOWNERS。
+
+## Collaboration 2.0 全量研发工厂手册
+
+阅读 [正式协作手册与完整永久词典](docs/TEAM_HANDBOOK.md) 及 [原V3.2语义字段公开投影](dictionary/public-v3.2-semantics.json)。按54组的定义、纳入、排除、交付物与382个原节点classification_contract认领；主词典、递归树、候选、工作包、事件与状态分离。遵守16链、M01–M10、K01–K14、12场景、每小时多节点冲刺、离线优先、第三方完整具身机器人、原厂源码优先及资料/最终拼图双层门禁。历史原件恢复仍未完成，不得虚构22扩展候选或历史证据。手册为协作规范，语义投影非原字节完整JSON，结构校验非物理验收。
