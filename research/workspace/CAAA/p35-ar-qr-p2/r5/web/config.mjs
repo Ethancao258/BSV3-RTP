@@ -1,0 +1,1 @@
+export const CONFIG={"environment": "demo", "scope": "DEMO", "snapshotURL": "demo-snapshot.json", "publicKey": {"kty": "EC", "crv": "P-256", "x": "srCGH-IkvO9U4YBLd4OXqz63ZwQ0es9GqJ3vbkl0AHE", "y": "PgitIllOxVailGzrhLf6h37cleD3CkbgNROsgWuqx7E", "ext": true}};
