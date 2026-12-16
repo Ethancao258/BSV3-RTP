@@ -1,0 +1,49 @@
+{
+  "status": "PARTIAL_RESTORE",
+  "verified_public_index": {
+    "path": "dictionary/public-v3.2-index.json",
+    "commit": "3a5dce3d0cd484753b97eb0cb7c1ddf44183f476",
+    "permanent_nodes": 382,
+    "roots": 4,
+    "domains": 25,
+    "groups": 54,
+    "base_tree_total": 465,
+    "source_text_lines": 18040
+  },
+  "historical_targets_not_verified_in_remote": {
+    "archive": "BSV3-RTP-R025-archive.zip",
+    "sha256": "0a663a1fed4a45321663aef2e3c838fe86f7e60a9e93278b2e8407000bf12455",
+    "historical_commit": "460cc9d928eb14955dcf43c077bd2f562008b829",
+    "dictionary_sha256": "8a4ed56e3db399e9503464419a5c673760125a925a1ff6989fcb81ddcec242a3",
+    "rounds": "R001–R025 plus valid later increments",
+    "research_objects": 404,
+    "extended_candidates": 22,
+    "tree_hierarchy_total": 487,
+    "source_records": 404,
+    "normalized_urls": 232,
+    "prior_regression_tests": 246
+  },
+  "candidate_references_recovered_from_task": [
+    "CABA-S01",
+    "CABF-S01",
+    "CABF-S02",
+    "CBBB-S01",
+    "CBBB-S02",
+    "CDAB-S01",
+    "CDAC-S01",
+    "CDBA-S01",
+    "DBAF-S01",
+    "DBAF-S02",
+    "DCAC-S01",
+    "DCAD-S01",
+    "DDAC-S01"
+  ],
+  "unresolved": [
+    "Original archive bytes and Git bundle not available in current chat",
+    "Original full dictionary byte-level hash not verified; public projection only",
+    "Full per-node evidence, prior test and code files, candidate definitions and historic database not imported",
+    "R026 and subsequent increments require original files",
+    "No physical robot validation"
+  ],
+  "public_release": "Do not publish credentials, internal SOP/location details, actual recipes, personal data, private production database or restricted third-party assets. Preserve in private storage; publish references or sanitized derivatives."
+}
