@@ -1,0 +1,8 @@
+PASS chromium small-phone visible controls, native file picker, 3-code training, no horizontal overflow, no JS errors
+PASS chromium mobile visible controls, native file picker, 3-code training, no horizontal overflow, no JS errors
+PASS chromium wechat-ua visible controls, native file picker, 3-code training, no horizontal overflow, no JS errors
+PASS chromium tablet visible controls, native file picker, 3-code training, no horizontal overflow, no JS errors
+PASS chromium landscape visible controls, native file picker, 3-code training, no horizontal overflow, no JS errors
+PASS chromium desktop visible controls, native file picker, 3-code training, no horizontal overflow, no JS errors
+PASS scripts disabled -> readable static instructions, no dead work controls
+PASS main module missing -> static recovery guide, work controls hidden

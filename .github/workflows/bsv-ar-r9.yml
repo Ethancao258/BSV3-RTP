@@ -1,0 +1,46 @@
+name: BSV AR R9 signed data package verification
+on:
+  push:
+    branches: ['research/CAAA/p35-ar-offline-qr-p2']
+    paths: ['research/workspace/CAAA/p35-ar-qr-p2/r9/**', '.github/workflows/bsv-ar-r9.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reconstruct release
+        run: |
+          mkdir -p "$RUNNER_TEMP/ar-r9"
+          for r in r5 r6 r7 r8 r9; do cp -a 'research/workspace/CAAA/p35-ar-qr-p2/'"$r"/. "$RUNNER_TEMP/ar-r9/"; done
+      - name: Install test dependencies
+        run: python -m pip install qrcode Pillow cryptography opencv-python-headless numpy playwright
+      - name: Verify local decoder and make training fixture
+        run: |
+          cd "$RUNNER_TEMP/ar-r9"
+          bash tools/prepare_vendor.sh
+          python tools/make_demo.py
+          python tools/make_scene.py
+          python tools/build_portable.py /tmp/staff.html
+          bash tools/check_release.sh
+      - name: Install Chromium
+        run: python -m playwright install --with-deps chromium
+      - name: Verify employee interaction and fallback paths
+        run: |
+          cd "$RUNNER_TEMP/ar-r9"
+          export CHROMIUM_PATH="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+          python tests/portable_e2e.py /tmp/staff.html
+          python tests/staff_camera_e2e.py /tmp/staff.html
+          python tests/staff_fallback_e2e.py /tmp/staff.html
+          python tests/staff_data_e2e.py
+          python tests/staff_package_e2e.py
+          python tests/browser_e2e.py

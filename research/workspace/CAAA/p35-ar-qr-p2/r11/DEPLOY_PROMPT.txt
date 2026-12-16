@@ -1,0 +1,1 @@
+部署 R11 仅限独立授权 HTTPS staging。先读 R11_RELEASE.md、compatibility/WEB_RELEASE_STANDARD.md、原BSV1数据包契约及R10只读适配器。保留现有身份、生产数据库、Nginx、标签协议，不允许未经批准切换生产。检查实际服务器HTML/MJS/JS/CSS/WASM/manifest MIME、Content-Disposition、CSP、相机权限策略、真实入口URL及SW缓存范围；不能把HTML源码/ZIP作为微信工作入口。以真实网页链接发送给员工。跑通本地依赖、自动门禁、真实设备矩阵、授权离线数据包与退出换店/换账号；所有适用证据及独立审核通过后再申请生产。无法连接真实服务器或设备则明确BLOCKED，不伪造通过。对现有HR与学院项目分别复现后修复，不复制AR业务代码。

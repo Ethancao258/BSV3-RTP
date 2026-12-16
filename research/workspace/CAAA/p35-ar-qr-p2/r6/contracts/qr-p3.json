@@ -1,0 +1,90 @@
+{
+  "protocol": "BSV-QR-P3",
+  "version": "3.0.0",
+  "state": "FROZEN_CANDIDATE_NOT_PRODUCTION_APPROVED",
+  "production_prefix": "BSV3:",
+  "test_prefix": "BSVT3:",
+  "body_encoding": "RFC4648 Base32 uppercase no padding canonical pad bits",
+  "wire_bytes": 36,
+  "wire_chars": {
+    "production": 63,
+    "demo": 64
+  },
+  "struct": ">QI16sII",
+  "byte_order": "big_endian",
+  "fields": [
+    {
+      "offset": 0,
+      "bytes": 8,
+      "field": "tenant_id",
+      "type": "uint64",
+      "range": [
+        "1",
+        "18446744073709551615"
+      ],
+      "json": "decimal_string"
+    },
+    {
+      "offset": 8,
+      "bytes": 4,
+      "field": "product_id",
+      "type": "uint32",
+      "range": [
+        "1",
+        "4294967295"
+      ],
+      "json": "decimal_string"
+    },
+    {
+      "offset": 12,
+      "bytes": 16,
+      "field": "label_uuid",
+      "type": "UUIDv4 RFC9562"
+    },
+    {
+      "offset": 28,
+      "bytes": 4,
+      "field": "made_seconds",
+      "type": "uint32",
+      "epoch": "2000-01-01T00:00:00Z"
+    },
+    {
+      "offset": 32,
+      "bytes": 4,
+      "field": "expiry_seconds",
+      "type": "uint32",
+      "epoch": "2000-01-01T00:00:00Z"
+    }
+  ],
+  "expiry_rule": "now_utc >= expires_at",
+  "legacy": [
+    "B1",
+    "T1",
+    "B2",
+    "T2"
+  ],
+  "legacy_ownership": "authorized exact record only",
+  "snapshot_schema": "bsv.ar.snapshot.v3",
+  "snapshot_scope": [
+    "environment",
+    "tenant_id",
+    "scope"
+  ],
+  "qr": {
+    "model": 2,
+    "version": 4,
+    "error_correction": "Q",
+    "mode": "alphanumeric",
+    "quiet_zone_modules": 4,
+    "dots_per_module": [
+      4,
+      5
+    ],
+    "side_dots": [
+      164,
+      205
+    ]
+  },
+  "physical_verified": false,
+  "use_authorized": false
+}

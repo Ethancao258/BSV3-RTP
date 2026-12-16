@@ -1,0 +1,96 @@
+{
+  "status": "HTTP_ASSET_GATE_PASS",
+  "checks": [
+    {
+      "path": "http://127.0.0.1:8098/",
+      "type": "text/html",
+      "bytes": 6822
+    },
+    {
+      "path": "manifest.webmanifest",
+      "type": "application/manifest+json",
+      "bytes": 159
+    },
+    {
+      "path": "style.css",
+      "type": "text/css",
+      "bytes": 7022
+    },
+    {
+      "path": "boot.js",
+      "type": "text/javascript",
+      "bytes": 1769
+    },
+    {
+      "path": "app.mjs",
+      "type": "text/javascript",
+      "bytes": 31838
+    },
+    {
+      "path": "protocol.mjs",
+      "type": "text/javascript",
+      "bytes": 4234
+    },
+    {
+      "path": "p3.mjs",
+      "type": "text/javascript",
+      "bytes": 2566
+    },
+    {
+      "path": "legacy-protocol.mjs",
+      "type": "text/javascript",
+      "bytes": 6263
+    },
+    {
+      "path": "workflow.mjs",
+      "type": "text/javascript",
+      "bytes": 2156
+    },
+    {
+      "path": "store.mjs",
+      "type": "text/javascript",
+      "bytes": 2307
+    },
+    {
+      "path": "data-package.mjs",
+      "type": "text/javascript",
+      "bytes": 3131
+    },
+    {
+      "path": "decoder.mjs",
+      "type": "text/javascript",
+      "bytes": 871
+    },
+    {
+      "path": "decoder-worker.js",
+      "type": "text/javascript",
+      "bytes": 1354
+    },
+    {
+      "path": "config.mjs",
+      "type": "text/javascript",
+      "bytes": 277
+    },
+    {
+      "path": "demo-scene.mjs",
+      "type": "text/javascript",
+      "bytes": 11652
+    },
+    {
+      "path": "vendor/reader.js",
+      "type": "text/javascript",
+      "bytes": 36519
+    },
+    {
+      "path": "vendor/zxing_reader.wasm",
+      "type": "application/wasm",
+      "bytes": 953527
+    },
+    {
+      "path": "sw.js",
+      "type": "text/javascript",
+      "bytes": 2306
+    }
+  ],
+  "physical_device_acceptance": false
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "token": "BSVT3:AAAAAAAAAAAACAAAAAARENCWPAJDIQRUSI2BENCWPCNLYMVVZSQDFNZMGA",
+    "decoded": {
+      "version": 3,
+      "environment": "demo",
+      "tenant_id": "1",
+      "product_id": "1",
+      "identity": "T1:CI2FM6ASGRBDJERUCI2FM6E2XQ",
+      "produced_at": 1797460000,
+      "expires_at": 1797550000
+    },
+    "test_only": true
+  },
+  {
+    "token": "BSVT3:AAAAAAAAAATRAAAAAAARENCWPAJDIQRUSI2BENCWPCNLYMVVZSQDFNZMGA",
+    "decoded": {
+      "version": 3,
+      "environment": "demo",
+      "tenant_id": "10000",
+      "product_id": "1",
+      "identity": "T1:CI2FM6ASGRBDJERUCI2FM6E2XQ",
+      "produced_at": 1797460000,
+      "expires_at": 1797550000
+    },
+    "test_only": true
+  },
+  {
+    "token": "BSV3:7777777777777777777RENCWPAJDIQRUSI2BENCWPCNLYAAAAAAP777774",
+    "decoded": {
+      "version": 3,
+      "environment": "production",
+      "tenant_id": "18446744073709551615",
+      "product_id": "4294967295",
+      "identity": "B1:CI2FM6ASGRBDJERUCI2FM6E2XQ",
+      "produced_at": 946684800,
+      "expires_at": 5241652095
+    },
+    "test_only": true
+  }
+]

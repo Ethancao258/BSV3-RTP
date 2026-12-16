@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:bsv:ar:envelope:v3",
+  "type": "object",
+  "required": [
+    "payload",
+    "signature"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "payload": {
+      "type": "string",
+      "minLength": 1
+    },
+    "signature": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]{86}$"
+    }
+  },
+  "$comment": "8 MiB UTF-8 outer file limit; ECDSA P-256 SHA-256 over original payload, P1363 64-byte r||s. Not encryption."
+}

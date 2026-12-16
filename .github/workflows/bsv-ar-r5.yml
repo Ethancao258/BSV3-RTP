@@ -1,0 +1,56 @@
+name: BSV AR offline build and browser verification
+on:
+  push:
+    branches: ['research/CAAA/p35-ar-offline-qr-p2']
+    paths: ['research/workspace/CAAA/p35-ar-qr-p2/r5/**', '.github/workflows/bsv-ar-r5.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: research/workspace/CAAA/p35-ar-qr-p2/r5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install test and rendering dependencies
+        run: python -m pip install qrcode Pillow cryptography opencv-python-headless numpy playwright
+      - name: Fetch and pin local ZXing reader
+        run: bash tools/prepare_vendor.sh
+      - name: Generate synthetic signed test fixture
+        run: python tools/make_demo.py
+      - name: Protocol, signing and digital print regressions
+        run: bash tools/check_release.sh
+      - name: Install browser for simulated camera validation
+        run: python -m playwright install --with-deps chromium
+      - name: Browser offline reload and three-code continuous-video test
+        run: |
+          set -o pipefail
+          python tests/browser_e2e.py | tee tests/ci-browser.log
+      - name: Archive the built offline app
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import zipfile
+          root=Path('.')
+          with zipfile.ZipFile('BSV_AR_R5_BUILT.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for p in root.rglob('*'):
+                  if not p.is_file() or 'build' in p.parts or '__pycache__' in p.parts or p.suffix=='.zip' or p.name=='camera.y4m':continue
+                  z.write(p,p.as_posix())
+          PY
+          sha256sum BSV_AR_R5_BUILT.zip > BSV_AR_R5_BUILT.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BSV-AR-R5-built-and-browser-tested
+          path: |
+            research/workspace/CAAA/p35-ar-qr-p2/r5/BSV_AR_R5_BUILT.zip
+            research/workspace/CAAA/p35-ar-qr-p2/r5/BSV_AR_R5_BUILT.sha256
+          if-no-files-found: error

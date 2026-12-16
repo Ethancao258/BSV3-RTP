@@ -1,0 +1,2 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {parseP3,encodeP3} from '../web/p3.mjs';
+test('frozen shared golden vectors',()=>{const rows=JSON.parse(fs.readFileSync(new URL('./p3-golden.json',import.meta.url)));for(const r of rows){assert.equal(encodeP3(r.decoded),r.token);const x=parseP3(r.token);for(const [k,v] of Object.entries(r.decoded))assert.equal(x[k],v)}})

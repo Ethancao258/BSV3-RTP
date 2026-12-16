@@ -1,0 +1,214 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:bsv:ar:snapshot:v3",
+  "title": "BSV AR snapshot v3 producer contract",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "environment",
+    "tenant_id",
+    "scope",
+    "revision",
+    "generated_at",
+    "valid_until",
+    "products",
+    "records",
+    "recipes"
+  ],
+  "properties": {
+    "schema": {
+      "const": "bsv.ar.snapshot.v3"
+    },
+    "environment": {
+      "enum": [
+        "production",
+        "demo"
+      ]
+    },
+    "tenant_id": {
+      "type": "string",
+      "pattern": "^[1-9][0-9]{0,19}$",
+      "$comment": "uint64 maximum enforced by application"
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "generated_at": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "valid_until": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "products": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 10000,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "code",
+          "name"
+        ],
+        "properties": {
+          "code": {
+            "type": "string",
+            "pattern": "^[1-9][0-9]{0,9}$",
+            "$comment": "numeric range 1..4294967295 additionally validated by application"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "records": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 50000,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "identity",
+          "product_code",
+          "asset_id",
+          "fill_event_id",
+          "batch_id",
+          "produced_at",
+          "expires_at",
+          "status",
+          "batch_status"
+        ],
+        "properties": {
+          "identity": {
+            "type": "string",
+            "pattern": "^[BT]1:[A-Z2-7]{26}$"
+          },
+          "product_code": {
+            "type": "string",
+            "pattern": "^[1-9][0-9]{0,9}$",
+            "$comment": "numeric range 1..4294967295 additionally validated by application"
+          },
+          "asset_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fill_event_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "batch_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "produced_at": {
+            "type": "integer",
+            "minimum": 946684800,
+            "maximum": 5241652095
+          },
+          "expires_at": {
+            "type": "integer",
+            "minimum": 946684800,
+            "maximum": 5241652095
+          },
+          "status": {
+            "enum": [
+              "ACTIVE",
+              "REVOKED",
+              "CONSUMED",
+              "QUARANTINED",
+              "SUPERSEDED"
+            ]
+          },
+          "batch_status": {
+            "enum": [
+              "ACTIVE",
+              "BLOCKED",
+              "UNKNOWN"
+            ]
+          },
+          "legacy_code": {
+            "type": "string",
+            "pattern": "^[A-Z0-9]{1,12}$"
+          }
+        }
+      }
+    },
+    "recipes": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 5000,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "version",
+          "ingredients"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ingredients": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 200,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "product_code",
+                "amount",
+                "unit"
+              ],
+              "properties": {
+                "product_code": {
+                  "type": "string",
+                  "pattern": "^[1-9][0-9]{0,9}$",
+                  "$comment": "numeric range 1..4294967295 additionally validated by application"
+                },
+                "amount": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "unit": {
+                  "enum": [
+                    "mL",
+                    "g",
+                    "件",
+                    "滴"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$comment": "Producer schema only. Application additionally enforces signature, canonical Base32 UUID, tenant range, scope, time relationships, uniqueness, references, limits, monotonic revision. QR-P3 unchanged."
+}

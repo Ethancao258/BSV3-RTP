@@ -1,0 +1,20 @@
+test_blocked_batch_preserved (test_projection.Projection.test_blocked_batch_preserved) ... ok
+test_collision (test_projection.Projection.test_collision) ... ok
+test_draft (test_projection.Projection.test_draft) ... ok
+test_duplicate_recipe (test_projection.Projection.test_duplicate_recipe) ... ok
+test_incomplete (test_projection.Projection.test_incomplete) ... ok
+test_namespace (test_projection.Projection.test_namespace) ... ok
+test_no_private_fields (test_projection.Projection.test_no_private_fields) ... ok
+test_nonphysical (test_projection.Projection.test_nonphysical) ... ok
+test_signed (test_projection.Projection.test_signed) ... ok
+test_stable_sort (test_projection.Projection.test_stable_sort) ... ok
+test_unissued (test_projection.Projection.test_unissued) ... ok
+test_unit (test_projection.Projection.test_unit) ... ok
+test_unmapped (test_projection.Projection.test_unmapped) ... ok
+test_wrong_store (test_projection.Projection.test_wrong_store) ... ok
+test_wrong_tenant (test_projection.Projection.test_wrong_tenant) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.005s
+
+OK

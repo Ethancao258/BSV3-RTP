@@ -1,0 +1,2 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {compareRevision} from '../web/store.mjs';
+let a={revision:5,envelope:{payload:'A'}};test('reject rollback',()=>assert.throws(()=>compareRevision(a,{revision:4,envelope:{payload:'B'}})));test('reject equal revision mutation',()=>assert.throws(()=>compareRevision(a,{revision:5,envelope:{payload:'B'}})));test('idempotent same snapshot',()=>assert.equal(compareRevision(a,a),a));test('accept newer revision',()=>assert.equal(compareRevision(a,{revision:6,envelope:{payload:'B'}}).revision,6));

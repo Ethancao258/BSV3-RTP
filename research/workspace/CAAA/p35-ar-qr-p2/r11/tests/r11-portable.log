@@ -1,0 +1,2 @@
+PASS 3 simultaneously rendered red/yellow/green QR overlays: {'r': 870, 'g': 781, 'y': 726}
+PASS two servings, expired target excluded, sample cleared on exit, browser offline with zero HTTP requests, no JS errors
