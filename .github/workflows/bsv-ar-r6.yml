@@ -1,0 +1,66 @@
+name: BSV AR R6 QR-P3 multitenant release verification
+on:
+  push:
+    branches: ['research/CAAA/p35-ar-offline-qr-p2']
+    paths: ['research/workspace/CAAA/p35-ar-qr-p2/r6/**', '.github/workflows/bsv-ar-r6.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reconstruct R6 from immutable R5 and R6 deltas
+        run: |
+          mkdir -p "$RUNNER_TEMP/ar-r6"
+          cp -a 'research/workspace/CAAA/p35-ar-qr-p2/r5/.' "$RUNNER_TEMP/ar-r6/"
+          cp -a 'research/workspace/CAAA/p35-ar-qr-p2/r6/.' "$RUNNER_TEMP/ar-r6/"
+      - name: Install test and rendering dependencies
+        run: python -m pip install qrcode Pillow cryptography opencv-python-headless numpy playwright
+      - name: Verify locked local decoder assets
+        run: |
+          cd "$RUNNER_TEMP/ar-r6"
+          bash tools/prepare_vendor.sh
+      - name: Generate signed tenant-isolated fixtures
+        run: |
+          cd "$RUNNER_TEMP/ar-r6"
+          python tools/make_demo.py
+      - name: Protocol, multitenant, printing and signing regressions
+        run: |
+          cd "$RUNNER_TEMP/ar-r6"
+          set -o pipefail
+          bash tools/check_release.sh 2>&1 | tee tests/r6-ci-release.log
+      - name: Install browser for simulated camera verification
+        run: python -m playwright install --with-deps chromium
+      - name: Three P3 QR codes in simulated continuous video and offline cold reload
+        run: |
+          cd "$RUNNER_TEMP/ar-r6"
+          set -o pipefail
+          python tests/browser_e2e.py | tee tests/r6-ci-browser.log
+      - name: Archive tested offline build
+        run: |
+          cd "$RUNNER_TEMP/ar-r6"
+          python - <<'PY'
+          from pathlib import Path
+          import zipfile
+          with zipfile.ZipFile('BSV_AR_R6_CI_BUILT.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for p in sorted(Path('.').rglob('*')):
+                  if p.is_file() and 'build' not in p.parts and '__pycache__' not in p.parts and p.suffix!='.zip' and p.name!='camera.y4m':
+                      z.write(p,p.as_posix())
+          PY
+          sha256sum BSV_AR_R6_CI_BUILT.zip > BSV_AR_R6_CI_BUILT.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BSV-AR-R6-QR-P3-built-and-browser-tested
+          path: |
+            ${{ runner.temp }}/ar-r6/BSV_AR_R6_CI_BUILT.zip
+            ${{ runner.temp }}/ar-r6/BSV_AR_R6_CI_BUILT.sha256
+          if-no-files-found: error
