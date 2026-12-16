@@ -1,0 +1,21 @@
+{
+  "status": "BLOCKED",
+  "errors": [
+    "release commit missing",
+    "canonical HTTPS staging URL missing",
+    "app missing",
+    "automation business_paths missing PASS evidence",
+    "automation chromium missing PASS evidence",
+    "automation failure_paths missing PASS evidence",
+    "automation http_asset_gate missing PASS evidence",
+    "automation webkit missing PASS evidence",
+    "device evidence incomplete: iPhone Safari",
+    "device evidence incomplete: Android system browser",
+    "device evidence incomplete: Tablet",
+    "device evidence incomplete: iOS WeChat",
+    "device evidence incomplete: Android WeChat",
+    "production approval absent",
+    "independent review absent",
+    "rollback evidence absent"
+  ]
+}
