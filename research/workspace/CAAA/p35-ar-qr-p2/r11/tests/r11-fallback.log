@@ -1,0 +1,9 @@
+fixture type: list
+PASS unsupported context offers fallback immediately
+PASS rejects human code as QR
+PASS local image fallback actual three-code decode; never live positions
+PASS invalid image recovers; clears previous results
+PASS manual full token parse
+PASS manual SOP and return
+PASS name search, single product, clears static evidence on live training
+PASS zero HTTP and zero JS errors across fallback paths
