@@ -1,0 +1,17 @@
+{
+  "protocol": "BSV-QR-P2",
+  "state": "CANDIDATE_FROZEN_NOT_PRODUCTION_APPROVED",
+  "legacy": "^[BT]1:[A-Z2-7]{26}$",
+  "v2": "^[BT]2:[A-Z2-7]{26}:[A-Z0-9]{1,12}:[0-9A-Z]{7}:[0-9A-Z]{7}$",
+  "identity_encoding": "RFC4648 Base32 uppercase unpadded UUIDv4, 26 characters, canonical variant/version",
+  "fields": ["namespace_version", "label_uuid32", "approved_permanent_product_code", "made_at_utc_epoch_seconds_base36_width7", "expires_at_utc_epoch_seconds_base36_width7"],
+  "production_prefixes": ["B1:", "B2:"],
+  "test_prefixes": ["T1:", "T2:"],
+  "maximum_characters": 58,
+  "expiry_rule": "now_utc_seconds >= expires_at",
+  "qr": {"model":2,"version":4,"error_correction":"Q","quiet_zone_modules":4,"dots_per_module_candidates":[4,5],"total_side_dots":[164,205],"master_dots":[400,320],"dpi":203},
+  "snapshot": {"schema":"bsv.ar.snapshot.v2","signature":"ECDSA-P256-SHA256-P1363-base64url","max_valid_seconds":86400,"scope":"authorized store","rollback":"reject lower revision or equal revision changed payload"},
+  "physical_verified":false,
+  "use_authorized":false,
+  "nonfood_assets":"Preserve existing UAT identity until actual contract audited; no invented production codes."
+}
