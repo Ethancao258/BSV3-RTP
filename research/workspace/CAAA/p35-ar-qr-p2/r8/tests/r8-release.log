@@ -1,0 +1,295 @@
+reader.js: OK
+zxing_reader.wasm: OK
+TAP version 13
+# Subtest: frozen shared golden vectors
+ok 1 - frozen shared golden vectors
+  ---
+  duration_ms: 1.79627
+  type: 'test'
+  ...
+# Subtest: Python JS shared golden labels
+ok 2 - Python JS shared golden labels
+  ---
+  duration_ms: 1.382768
+  type: 'test'
+  ...
+# Subtest: maximum IDs and timestamps round trip, no JS precision loss
+ok 3 - maximum IDs and timestamps round trip, no JS precision loss
+  ---
+  duration_ms: 0.486961
+  type: 'test'
+  ...
+# Subtest: ten thousand tenants, same item and UUID, distinct wire keys
+ok 4 - ten thousand tenants, same item and UUID, distinct wire keys
+  ---
+  duration_ms: 92.14625
+  type: 'test'
+  ...
+# Subtest: foreign tenant cannot match even same UUID and product
+ok 5 - foreign tenant cannot match even same UUID and product
+  ---
+  duration_ms: 0.631419
+  type: 'test'
+  ...
+# Subtest: tenant and scope bound to signed snapshot
+ok 6 - tenant and scope bound to signed snapshot
+  ---
+  duration_ms: 9.511995
+  type: 'test'
+  ...
+# Subtest: offline printed expiry vs unverified current status
+ok 7 - offline printed expiry vs unverified current status
+  ---
+  duration_ms: 0.471058
+  type: 'test'
+  ...
+# Subtest: three simultaneous target matches, two eligible
+ok 8 - three simultaneous target matches, two eligible
+  ---
+  duration_ms: 0.381103
+  type: 'test'
+  ...
+# Subtest: known legacy identity allowed, unknown legacy has no local product assignment
+ok 9 - known legacy identity allowed, unknown legacy has no local product assignment
+  ---
+  duration_ms: 0.196085
+  type: 'test'
+  ...
+# Subtest: legacy P2 only with authoritative alias, mismatches rejected
+ok 10 - legacy P2 only with authoritative alias, mismatches rejected
+  ---
+  duration_ms: 0.572791
+  type: 'test'
+  ...
+# Subtest: changed printed time and batch block
+ok 11 - changed printed time and batch block
+  ---
+  duration_ms: 0.600632
+  type: 'test'
+  ...
+# Subtest: same identity legacy and P3 duplicate, foreign separate
+ok 12 - same identity legacy and P3 duplicate, foreign separate
+  ---
+  duration_ms: 0.820022
+  type: 'test'
+  ...
+# Subtest: reject malformed data and noncanonical pad bits
+ok 13 - reject malformed data and noncanonical pad bits
+  ---
+  duration_ms: 0.278208
+  type: 'test'
+  ...
+# Subtest: new token exact legacy identity and times
+ok 14 - new token exact legacy identity and times
+  ---
+  duration_ms: 1.17146
+  type: 'test'
+  ...
+# Subtest: legacy resolves by cache
+ok 15 - legacy resolves by cache
+  ---
+  duration_ms: 0.274032
+  type: 'test'
+  ...
+# Subtest: new label expiry without registry
+ok 16 - new label expiry without registry
+  ---
+  duration_ms: 0.300622
+  type: 'test'
+  ...
+# Subtest: exact expiry boundary
+ok 17 - exact expiry boundary
+  ---
+  duration_ms: 0.118197
+  type: 'test'
+  ...
+# Subtest: environment isolation
+ok 18 - environment isolation
+  ---
+  duration_ms: 0.19983
+  type: 'test'
+  ...
+# Subtest: stale cache does not green-light
+ok 19 - stale cache does not green-light
+  ---
+  duration_ms: 0.11988
+  type: 'test'
+  ...
+# Subtest: clock anomaly refuses classification
+ok 20 - clock anomaly refuses classification
+  ---
+  duration_ms: 0.138628
+  type: 'test'
+  ...
+# Subtest: malformed token
+ok 21 - malformed token
+  ---
+  duration_ms: 0.169094
+  type: 'test'
+  ...
+# Subtest: blocked batch even if not expired
+ok 22 - blocked batch even if not expired
+  ---
+  duration_ms: 0.43221
+  type: 'test'
+  ...
+# Subtest: same identity modified printed time blocked
+ok 23 - same identity modified printed time blocked
+  ---
+  duration_ms: 0.370847
+  type: 'test'
+  ...
+# Subtest: active asset conflict rejected
+ok 24 - active asset conflict rejected
+  ---
+  duration_ms: 0.417548
+  type: 'test'
+  ...
+# Subtest: three simultaneous targets incl expired noneligible
+ok 25 - three simultaneous targets incl expired noneligible
+  ---
+  duration_ms: 0.619601
+  type: 'test'
+  ...
+# Subtest: same identity B1 and B2 in frame duplicate
+ok 26 - same identity B1 and B2 in frame duplicate
+  ---
+  duration_ms: 0.230496
+  type: 'test'
+  ...
+# Subtest: contain camera coordinate mapping
+ok 27 - contain camera coordinate mapping
+  ---
+  duration_ms: 0.776527
+  type: 'test'
+  ...
+# Subtest: recipe units not merged
+ok 28 - recipe units not merged
+  ---
+  duration_ms: 0.143726
+  type: 'test'
+  ...
+# Subtest: signed snapshot verifies and tampered content rejects
+ok 29 - signed snapshot verifies and tampered content rejects
+  ---
+  duration_ms: 13.193518
+  type: 'test'
+  ...
+# Subtest: reject rollback
+ok 30 - reject rollback
+  ---
+  duration_ms: 0.97145
+  type: 'test'
+  ...
+# Subtest: reject equal revision mutation
+ok 31 - reject equal revision mutation
+  ---
+  duration_ms: 0.153782
+  type: 'test'
+  ...
+# Subtest: idempotent same snapshot
+ok 32 - idempotent same snapshot
+  ---
+  duration_ms: 0.177958
+  type: 'test'
+  ...
+# Subtest: accept newer revision
+ok 33 - accept newer revision
+  ---
+  duration_ms: 0.847734
+  type: 'test'
+  ...
+# Subtest: FEFO chooses exactly one per target, not expired
+ok 34 - FEFO chooses exactly one per target, not expired
+  ---
+  duration_ms: 1.868277
+  type: 'test'
+  ...
+# Subtest: missing vs expired target
+ok 35 - missing vs expired target
+  ---
+  duration_ms: 0.212158
+  type: 'test'
+  ...
+# Subtest: stale captured frame rejected even when decode just finished
+ok 36 - stale captured frame rejected even when decode just finished
+  ---
+  duration_ms: 0.293461
+  type: 'test'
+  ...
+# Subtest: geometry change invalidates overlay
+ok 37 - geometry change invalidates overlay
+  ---
+  duration_ms: 0.196185
+  type: 'test'
+  ...
+# Subtest: no old evidence before capture
+ok 38 - no old evidence before capture
+  ---
+  duration_ms: 0.135253
+  type: 'test'
+  ...
+# Subtest: historical exception stays without current coordinate
+ok 39 - historical exception stays without current coordinate
+  ---
+  duration_ms: 0.253912
+  type: 'test'
+  ...
+# Subtest: historical exception can be refreshed with later observation
+ok 40 - historical exception can be refreshed with later observation
+  ---
+  duration_ms: 0.157878
+  type: 'test'
+  ...
+# Subtest: offline ready requires controller, decoder and all assets
+ok 41 - offline ready requires controller, decoder and all assets
+  ---
+  duration_ms: 0.306941
+  type: 'test'
+  ...
+# Subtest: snapshot exact boundary
+ok 42 - snapshot exact boundary
+  ---
+  duration_ms: 0.37946
+  type: 'test'
+  ...
+1..42
+# tests 42
+# suites 0
+# pass 42
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 175.799677
+test_bad_input (test_label.LabelTests.test_bad_input) ... ok
+test_length_capacity (test_label.LabelTests.test_length_capacity) ... ok
+test_master_preserved (test_label.LabelTests.test_master_preserved) ... ok
+test_roundtrip_both_sizes (test_label.LabelTests.test_roundtrip_both_sizes) ... ok
+test_three_code_image_opencv_characterization (test_label.LabelTests.test_three_code_image_opencv_characterization) ... ok
+test_unsafe_zone_rejected (test_label.LabelTests.test_unsafe_zone_rejected) ... ok
+test_digital_overlay (test_p3_label.P3.test_digital_overlay) ... ok
+test_max_roundtrip (test_p3_label.P3.test_max_roundtrip) ... ok
+test_reject_bounds (test_p3_label.P3.test_reject_bounds) ... ok
+test_bad_product (test_p3_sign.Sign3.test_bad_product) ... ok
+test_conflicting_active_asset (test_p3_sign.Sign3.test_conflicting_active_asset) ... ok
+test_only_authorized_fields (test_p3_sign.Sign3.test_only_authorized_fields) ... ok
+test_tenant_wrong (test_p3_sign.Sign3.test_tenant_wrong) ... ok
+test_sign_and_minimize (test_sign.TestSign.test_sign_and_minimize) ... ok
+test_stale (test_sign.TestSign.test_stale) ... ok
+test_wrong_scope (test_sign.TestSign.test_wrong_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.254s
+
+OK
+OpenCV characterization (not product decoder): 3/3 correct; mandatory ZXing WASM gate runs separately
+{
+  "engine": "3.1.4",
+  "cases": 41,
+  "complete": 41,
+  "misses": [],
+  "wrong": 0,
+  "p95_ms": 7,
+  "note": "synthetic images on Node, not mobile performance"
+}
