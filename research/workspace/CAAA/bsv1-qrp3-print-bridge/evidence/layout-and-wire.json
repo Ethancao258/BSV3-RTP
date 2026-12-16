@@ -1,0 +1,29 @@
+{
+  "scope": "DIGITAL_ONLY",
+  "source_release": "P35.3A archived distribution verified",
+  "archived_actual_master_count": 37,
+  "old_qr_zone_side_dots": 116,
+  "largest_common_empty_square_in_printable_area": 117,
+  "new_qr_sides_dots": [
+    164,
+    205
+  ],
+  "new_qr_with_exterior_margin_dots": [
+    188,
+    229
+  ],
+  "protected_black_pixels_if_extend_up_left": {
+    "min": 2065,
+    "max": 2505
+  },
+  "layout_blocked_count": 37,
+  "golden_vectors_python": 3,
+  "golden_vectors_independent_javascript": 3,
+  "raster_rotation_checks": 24,
+  "synthetic_tenant_encodings": 10000,
+  "python_test_groups": 7,
+  "legacy_regression_executions": 4,
+  "live_runtime_verified": false,
+  "physical_verified": false,
+  "production_go": false
+}
