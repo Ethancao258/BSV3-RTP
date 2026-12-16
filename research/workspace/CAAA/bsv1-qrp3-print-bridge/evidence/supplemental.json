@@ -1,0 +1,17 @@
+{
+  "scope": "DIGITAL_ONLY_SUPPLEMENT",
+  "bridge_blob_sha": "3792ff34ad81d728f6b21746158ab8de6494e7fe",
+  "mapping_and_legacy_test_groups": 2,
+  "isolated_database_records_read": 2,
+  "source_database_bytes_changed": false,
+  "distinct_uuid_preserved": true,
+  "synthetic_snapshot_signature_test_groups": 3,
+  "pinned_upstream_js_golden_vectors": 3,
+  "fresh_render_count": 37,
+  "fresh_render_layout_blocked": 37,
+  "signer_blob_sha": "01f6d6dbcbab991b61d1a2aa257ab816cd3cda66",
+  "private_key_persisted": false,
+  "actual_mapping_allocated": false,
+  "actual_snapshot_api_installed": false,
+  "production_go": false
+}
