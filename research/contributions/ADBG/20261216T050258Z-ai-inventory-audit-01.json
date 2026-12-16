@@ -1,0 +1,101 @@
+{
+  "record_id": "20261216T050258Z-ai-inventory-audit-01",
+  "node_id": "ADBG",
+  "author": "ChatGPT research execution unit (self-tested; independent review pending)",
+  "base_commit": "c5fbd0ee0c8147edfd97a28a11abf74ab178be82",
+  "question": "Can the existing MultiQR MVP guide missed-item rescan against expected inventory without changing stock or granting use?",
+  "upstreams": [
+    {
+      "url": "https://docs.opencv.org/4.13.0/d7/d90/classcv_1_1GraphicalCodeDetector.html",
+      "revision": "OpenCV 4.13.0; installed wheel 4.13.0.92",
+      "license_status": "OpenCV project Apache-2.0; dependency notices and distribution rights require review"
+    }
+  ],
+  "candidate": "UNASSIGNED",
+  "relations": [
+    {
+      "type": "candidate",
+      "target": "BDAA",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "BCBA",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CAAA",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CAAC",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DDAA",
+      "verified": false
+    }
+  ],
+  "contract": {
+    "inputs": [
+      "synthetic objects table",
+      "registered container code",
+      "explicit site-local date",
+      "decoded QR frame or image bytes"
+    ],
+    "outputs": [
+      "expected/observed/missing/unexpected IDs",
+      "duplicate/foreign/unknown/other container flags",
+      "stale snapshot",
+      "expiry holds",
+      "identity_status; physical_inventory_verified=false; use_authorized=false"
+    ],
+    "units_frames": [
+      "date: ISO YYYY-MM-DD",
+      "identity sets; no pose or physical units"
+    ],
+    "preconditions": [
+      "isolated synthetic database",
+      "existing core decoder installed"
+    ],
+    "postconditions": [
+      "zero stock writes in audit",
+      "review required for mismatch/empty expected set"
+    ],
+    "failure_modes": [
+      "duplicate across frames undetectable",
+      "DB state may omit physical movements",
+      "untrusted image/clock",
+      "no authenticated evidence binding"
+    ]
+  },
+  "experiment": {
+    "status": "PASS",
+    "environment": "Python 3.13.5, OpenCV 4.13.0, NumPy 2.3.5, Pillow 12.3.0, qrcode 8.2; generated QR images and SQLite memory DB",
+    "command": "python -m unittest -v test_core test_inventory_audit",
+    "result": "18/18 local software tests passed; 6 existing + 12 new; 0 physical tests; no independent review",
+    "artifacts": [
+      "research/workspace/ADBG/inventory-audit-20261216/regression.log",
+      "research/workspace/ADBG/inventory-audit-20261216/core.py",
+      "research/workspace/ADBG/inventory-audit-20261216/inventory_audit.py",
+      "research/workspace/ADBG/inventory-audit-20261216/test_core.py",
+      "research/workspace/ADBG/inventory-audit-20261216/test_inventory_audit.py"
+    ]
+  },
+  "evidence_level": "R3",
+  "limitations": [
+    "Synthetic namespace not existing production identity",
+    "No actual phone, refrigerator, or robot; no WAN cold-start test",
+    "No proof of all inventory or food fitness",
+    "Date-only expiry, no authenticated session or monotonic revision"
+  ],
+  "risks": [
+    "Do not connect legacy mutation function to production",
+    "Incomplete or stale stock record; identity matching does not authorize use"
+  ],
+  "next_step": "Bind authenticated read-only sessions to authoritative stock-event versions, then integrate real phone capture and compare local ZXing on the same hardware; independently review software scope.",
+  "supersedes": []
+}
