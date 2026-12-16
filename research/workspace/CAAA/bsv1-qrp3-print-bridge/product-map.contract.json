@@ -1,0 +1,36 @@
+{
+  "schema": "bsv.qrp3.product-map.contract.v1",
+  "status": "CANDIDATE_NOT_PRODUCTION_APPROVED",
+  "wire_protocol": {
+    "name": "BSV-QR-P3",
+    "version": "3.0.0",
+    "source_commit": "3aa9553d1da91107b0baf7abc09a6d8e97159dfc",
+    "normative_path": "research/workspace/CAAA/p35-ar-qr-p2/r6/contracts/qr-p3.json",
+    "blob_sha": "1bd051008c37a390763def3b87e00f803c9283ae"
+  },
+  "fields": {
+    "environment": "production or demo; immutable issuance namespace",
+    "tenant_id": "canonical decimal string uint64 nonzero; platform allocated",
+    "product_id": "canonical decimal string uint32 nonzero; tenant-allocated",
+    "original_product_id": "opaque authoritative product/material master key",
+    "legacy_sku": "existing immutable human/business SKU if any",
+    "human_code": "existing human display code",
+    "product_name": "display attribute; changes do not change identity",
+    "category": "display attribute",
+    "status": "ACTIVE or RETIRED",
+    "created_at": "UTC timestamp of original allocation"
+  },
+  "constraints": [
+    "primary identity (tenant_id, product_id) within the allocated tenant",
+    "permanent one-to-one original_product_id mapping within tenant; no reassignment or retirement reuse",
+    "environment separated; demo registration cannot authorize production",
+    "tenant_id must be allocated by platform registry, never derived from name or hash",
+    "PostgreSQL uint64 via NUMERIC(20,0) with bounds; uint32 via BIGINT with bounds",
+    "label_uuid globally unique UUIDv4; reuse same 16 bytes for B1:/T1: index",
+    "time fields and printed timestamps from same approved immutable issuance record",
+    "migration and event logs belong to existing authoritative domains; no separate stock truth",
+    "only exact authorized historical ownership; no automatic attribution by scanned context"
+  ],
+  "actual_mapping_public": false,
+  "production_go": false
+}
