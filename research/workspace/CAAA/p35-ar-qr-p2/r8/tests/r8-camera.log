@@ -1,0 +1,4 @@
+PASS permission denied -> actionable message + fallback + retry
+PASS camera busy -> specific guidance
+PASS cancel permission wait -> late camera tracks stopped
+PASS no stale AR evidence or JS errors after failures
