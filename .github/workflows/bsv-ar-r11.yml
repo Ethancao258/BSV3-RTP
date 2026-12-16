@@ -1,0 +1,79 @@
+name: BSV AR R11 cross-device web release gate
+on:
+  push:
+    branches: ['research/CAAA/p35-ar-offline-qr-p2']
+    paths: ['research/workspace/CAAA/p35-ar-qr-p2/r11/**', '.github/workflows/bsv-ar-r11.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reconstruct latest app and bridge
+        run: |
+          mkdir -p "$RUNNER_TEMP/ar-r11/bsv1-bridge"
+          for r in r5 r6 r7 r8 r9 r11; do cp -a 'research/workspace/CAAA/p35-ar-qr-p2/'"$r"/. "$RUNNER_TEMP/ar-r11/"; done
+          cp -a 'research/workspace/CAAA/p35-ar-qr-p2/r10/.' "$RUNNER_TEMP/ar-r11/bsv1-bridge/"
+      - name: Install test dependencies
+        run: python -m pip install qrcode Pillow cryptography opencv-python-headless numpy playwright
+      - name: Verify decoder and all data/QR regressions
+        run: |
+          cd "$RUNNER_TEMP/ar-r11"
+          bash tools/prepare_vendor.sh
+          python tools/make_demo.py
+          python tools/make_scene.py
+          python tools/build_portable.py /tmp/staff.html
+          bash tools/check_release.sh
+          python -m unittest discover -s compatibility -v
+          (cd bsv1-bridge && python -m unittest discover -s tests -p 'test_*.py' -v)
+          if python compatibility/verify_release_evidence.py compatibility/acceptance.template.json; then exit 1; fi
+      - name: Inspect actual locally served HTTP assets
+        run: |
+          cd "$RUNNER_TEMP/ar-r11"
+          python -m http.server 8098 --bind 127.0.0.1 --directory web >/tmp/ar-http.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" || true' EXIT
+          sleep 1
+          python compatibility/web_release_gate.py http://127.0.0.1:8098/ --allow-local --assets '[["protocol.mjs","js"],["p3.mjs","js"],["legacy-protocol.mjs","js"],["workflow.mjs","js"],["store.mjs","js"],["data-package.mjs","js"],["decoder.mjs","js"],["decoder-worker.js","js"],["config.mjs","js"],["demo-scene.mjs","js"],["vendor/reader.js","js"],["vendor/zxing_reader.wasm","wasm"],["sw.js","js"]]'
+      - name: Install Chromium and WebKit
+        run: python -m playwright install --with-deps chromium webkit
+      - name: Verify Chromium and WebKit layouts, missing scripts and staff operations
+        run: |
+          cd "$RUNNER_TEMP/ar-r11"
+          export CHROMIUM_PATH="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+          python tests/staff_compat_e2e.py /tmp/staff.html
+          BSV_ENGINE=webkit python tests/staff_compat_e2e.py /tmp/staff.html
+          python tests/portable_e2e.py /tmp/staff.html
+          python tests/staff_camera_e2e.py /tmp/staff.html
+          python tests/staff_fallback_e2e.py /tmp/staff.html
+          python tests/staff_data_e2e.py
+          python tests/staff_package_e2e.py
+          python tests/browser_e2e.py
+      - name: Archive software candidate only (physical release gate remains separate)
+        run: |
+          cd "$RUNNER_TEMP/ar-r11"
+          python - <<'PY'
+          from pathlib import Path
+          import zipfile
+          with zipfile.ZipFile('BSV_AR_R11_CI.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for p in sorted(Path('.').rglob('*')):
+                  if p.is_file() and 'build' not in p.parts and '__pycache__' not in p.parts and p.suffix!='.zip' and p.name!='camera.y4m':
+                      z.write(p,p.as_posix())
+          PY
+          sha256sum BSV_AR_R11_CI.zip > BSV_AR_R11_CI.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BSV-AR-R11-software-candidate
+          path: |
+            ${{ runner.temp }}/ar-r11/BSV_AR_R11_CI.zip
+            ${{ runner.temp }}/ar-r11/BSV_AR_R11_CI.sha256
+          if-no-files-found: error
