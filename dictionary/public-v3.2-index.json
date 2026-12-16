@@ -1,0 +1,8108 @@
+{
+  "version": "RTP-DICT V3.2",
+  "source": "Original V3.2 dictionary, 18040-line indexed text recovered and parsed; public projection, not byte-identical original or R025 evidence archive.",
+  "restore_status": "PUBLIC_BASELINE_INDEX_ONLY",
+  "counts": {
+    "A": 184,
+    "B": 66,
+    "C": 76,
+    "D": 56
+  },
+  "groups": [
+    {
+      "prefix": "AAA",
+      "domain": "班次与门店",
+      "group": "到岗门禁",
+      "count": 5,
+      "entry": [
+        "AAAA",
+        "AAAB",
+        "AAAC",
+        "AAAD",
+        "AAAE"
+      ]
+    },
+    {
+      "prefix": "AAB",
+      "domain": "班次与门店",
+      "group": "营业准备与终检",
+      "count": 8,
+      "entry": [
+        "AABA",
+        "AABB",
+        "AABC",
+        "AABD",
+        "AABE",
+        "AABF",
+        "AABG",
+        "AABH"
+      ]
+    },
+    {
+      "prefix": "AAC",
+      "domain": "班次与门店",
+      "group": "交接及运营",
+      "count": 5,
+      "entry": [
+        "AACA",
+        "AACB",
+        "AACC",
+        "AACD",
+        "AACE"
+      ]
+    },
+    {
+      "prefix": "ABA",
+      "domain": "顾客服务",
+      "group": "到店与需求",
+      "count": 7,
+      "entry": [
+        "ABAA",
+        "ABAB",
+        "ABAC",
+        "ABAD",
+        "ABAE",
+        "ABAF",
+        "ABAG"
+      ]
+    },
+    {
+      "prefix": "ABB",
+      "domain": "顾客服务",
+      "group": "履约与巡台",
+      "count": 6,
+      "entry": [
+        "ABBA",
+        "ABBB",
+        "ABBC",
+        "ABBD",
+        "ABBE",
+        "ABBF"
+      ]
+    },
+    {
+      "prefix": "ABC",
+      "domain": "顾客服务",
+      "group": "特殊与经营",
+      "count": 4,
+      "entry": [
+        "ABCA",
+        "ABCB",
+        "ABCC",
+        "ABCD"
+      ]
+    },
+    {
+      "prefix": "ABD",
+      "domain": "顾客服务",
+      "group": "附加场景",
+      "count": 3,
+      "entry": [
+        "ABDA",
+        "ABDB",
+        "ABDC"
+      ]
+    },
+    {
+      "prefix": "ACA",
+      "domain": "订单与交易",
+      "group": "订单生命周期",
+      "count": 5,
+      "entry": [
+        "ACAA",
+        "ACAB",
+        "ACAC",
+        "ACAD",
+        "ACAE"
+      ]
+    },
+    {
+      "prefix": "ACB",
+      "domain": "订单与交易",
+      "group": "核销结算",
+      "count": 6,
+      "entry": [
+        "ACBA",
+        "ACBB",
+        "ACBC",
+        "ACBD",
+        "ACBE",
+        "ACBF"
+      ]
+    },
+    {
+      "prefix": "ACE",
+      "domain": "订单与交易",
+      "group": "营业前后交易准备",
+      "count": 3,
+      "entry": [
+        "ACEA",
+        "ACEB",
+        "ACEC"
+      ]
+    },
+    {
+      "prefix": "ADA",
+      "domain": "物料与备货",
+      "group": "开班补齐",
+      "count": 7,
+      "entry": [
+        "ADAA",
+        "ADAB",
+        "ADAC",
+        "ADAD",
+        "ADAE",
+        "ADAF",
+        "ADAG"
+      ]
+    },
+    {
+      "prefix": "ADB",
+      "domain": "物料与备货",
+      "group": "收货与库存",
+      "count": 9,
+      "entry": [
+        "ADBA",
+        "ADBB",
+        "ADBC",
+        "ADBD",
+        "ADBE",
+        "ADBF",
+        "ADBG",
+        "ADBH",
+        "ADBI"
+      ]
+    },
+    {
+      "prefix": "ADC",
+      "domain": "物料与备货",
+      "group": "中央生产配送",
+      "count": 12,
+      "entry": [
+        "ADCA",
+        "ADCB",
+        "ADCC",
+        "ADCD",
+        "ADCE",
+        "ADCF",
+        "ADCG",
+        "ADCH",
+        "ADCI",
+        "ADCJ",
+        "ADCK",
+        "ADCL"
+      ]
+    },
+    {
+      "prefix": "ADE",
+      "domain": "物料与备货",
+      "group": "周期及供应链",
+      "count": 4,
+      "entry": [
+        "ADEA",
+        "ADEB",
+        "ADEC",
+        "ADED"
+      ]
+    },
+    {
+      "prefix": "AEA",
+      "domain": "饮品制作",
+      "group": "配方与准备",
+      "count": 5,
+      "entry": [
+        "AEAA",
+        "AEAB",
+        "AEAC",
+        "AEAD",
+        "AEAE"
+      ]
+    },
+    {
+      "prefix": "AEB",
+      "domain": "饮品制作",
+      "group": "调制方法",
+      "count": 8,
+      "entry": [
+        "AEBA",
+        "AEBB",
+        "AEBC",
+        "AEBD",
+        "AEBE",
+        "AEBF",
+        "AEBG",
+        "AEBH"
+      ]
+    },
+    {
+      "prefix": "AEC",
+      "domain": "饮品制作",
+      "group": "其他出品",
+      "count": 7,
+      "entry": [
+        "AECA",
+        "AECB",
+        "AECC",
+        "AECD",
+        "AECE",
+        "AECF",
+        "AECG"
+      ]
+    },
+    {
+      "prefix": "AFA",
+      "domain": "清洗卫生",
+      "group": "杯具与器具",
+      "count": 9,
+      "entry": [
+        "AFAA",
+        "AFAB",
+        "AFAC",
+        "AFAD",
+        "AFAE",
+        "AFAF",
+        "AFAG",
+        "AFAH",
+        "AFAI"
+      ]
+    },
+    {
+      "prefix": "AFB",
+      "domain": "清洗卫生",
+      "group": "吧台及设备清洁",
+      "count": 10,
+      "entry": [
+        "AFBA",
+        "AFBB",
+        "AFBC",
+        "AFBD",
+        "AFBE",
+        "AFBF",
+        "AFBG",
+        "AFBH",
+        "AFBI",
+        "AFBJ"
+      ]
+    },
+    {
+      "prefix": "AFC",
+      "domain": "清洗卫生",
+      "group": "客区地面与布草",
+      "count": 11,
+      "entry": [
+        "AFCA",
+        "AFCB",
+        "AFCC",
+        "AFCD",
+        "AFCE",
+        "AFCF",
+        "AFCG",
+        "AFCH",
+        "AFCI",
+        "AFCJ",
+        "AFCK"
+      ]
+    },
+    {
+      "prefix": "AFD",
+      "domain": "清洗卫生",
+      "group": "水与废弃物",
+      "count": 11,
+      "entry": [
+        "AFDA",
+        "AFDB",
+        "AFDC",
+        "AFDD",
+        "AFDE",
+        "AFDF",
+        "AFDG",
+        "AFDH",
+        "AFDI",
+        "AFDJ",
+        "AFDK"
+      ]
+    },
+    {
+      "prefix": "AFE",
+      "domain": "清洗卫生",
+      "group": "周期保洁",
+      "count": 5,
+      "entry": [
+        "AFEA",
+        "AFEB",
+        "AFEC",
+        "AFED",
+        "AFEE"
+      ]
+    },
+    {
+      "prefix": "AGA",
+      "domain": "设施与设备",
+      "group": "场景与环境",
+      "count": 7,
+      "entry": [
+        "AGAA",
+        "AGAB",
+        "AGAC",
+        "AGAD",
+        "AGAE",
+        "AGAF",
+        "AGAG"
+      ]
+    },
+    {
+      "prefix": "AGB",
+      "domain": "设施与设备",
+      "group": "设备与能源",
+      "count": 7,
+      "entry": [
+        "AGBA",
+        "AGBB",
+        "AGBC",
+        "AGBD",
+        "AGBE",
+        "AGBF",
+        "AGBG"
+      ]
+    },
+    {
+      "prefix": "AGC",
+      "domain": "设施与设备",
+      "group": "机器人班次保障",
+      "count": 5,
+      "entry": [
+        "AGCA",
+        "AGCB",
+        "AGCC",
+        "AGCD",
+        "AGCE"
+      ]
+    },
+    {
+      "prefix": "AHA",
+      "domain": "异常与责任",
+      "group": "食品与物理事件",
+      "count": 8,
+      "entry": [
+        "AHAA",
+        "AHAB",
+        "AHAC",
+        "AHAD",
+        "AHAE",
+        "AHAF",
+        "AHAG",
+        "AHAH"
+      ]
+    },
+    {
+      "prefix": "AHB",
+      "domain": "异常与责任",
+      "group": "客户与系统事件",
+      "count": 7,
+      "entry": [
+        "AHBA",
+        "AHBB",
+        "AHBC",
+        "AHBD",
+        "AHBE",
+        "AHBF",
+        "AHBG"
+      ]
+    },
+    {
+      "prefix": "BAA",
+      "domain": "实体对象",
+      "group": "原料与消耗物",
+      "count": 7,
+      "entry": [
+        "BAAA",
+        "BAAB",
+        "BAAC",
+        "BAAD",
+        "BAAE",
+        "BAAF",
+        "BAAG"
+      ]
+    },
+    {
+      "prefix": "BAB",
+      "domain": "实体对象",
+      "group": "容器与工具",
+      "count": 8,
+      "entry": [
+        "BABA",
+        "BABB",
+        "BABC",
+        "BABD",
+        "BABE",
+        "BABF",
+        "BABG",
+        "BABH"
+      ]
+    },
+    {
+      "prefix": "BBA",
+      "domain": "设备设施",
+      "group": "饮品与清洗设备",
+      "count": 7,
+      "entry": [
+        "BBAA",
+        "BBAB",
+        "BBAC",
+        "BBAD",
+        "BBAE",
+        "BBAF",
+        "BBAG"
+      ]
+    },
+    {
+      "prefix": "BBB",
+      "domain": "设备设施",
+      "group": "公用系统",
+      "count": 11,
+      "entry": [
+        "BBBA",
+        "BBBB",
+        "BBBC",
+        "BBBD",
+        "BBBE",
+        "BBBF",
+        "BBBG",
+        "BBBH",
+        "BBBI",
+        "BBBJ",
+        "BBBK"
+      ]
+    },
+    {
+      "prefix": "BCA",
+      "domain": "空间与关系",
+      "group": "位置与几何",
+      "count": 7,
+      "entry": [
+        "BCAA",
+        "BCAB",
+        "BCAC",
+        "BCAD",
+        "BCAE",
+        "BCAF",
+        "BCAG"
+      ]
+    },
+    {
+      "prefix": "BCB",
+      "domain": "空间与关系",
+      "group": "对象关系",
+      "count": 5,
+      "entry": [
+        "BCBA",
+        "BCBB",
+        "BCBC",
+        "BCBD",
+        "BCBE"
+      ]
+    },
+    {
+      "prefix": "BDA",
+      "domain": "可观测状态",
+      "group": "身份和物性",
+      "count": 6,
+      "entry": [
+        "BDAA",
+        "BDAB",
+        "BDAC",
+        "BDAD",
+        "BDAE",
+        "BDAF"
+      ]
+    },
+    {
+      "prefix": "BDB",
+      "domain": "可观测状态",
+      "group": "动态状态",
+      "count": 8,
+      "entry": [
+        "BDBA",
+        "BDBB",
+        "BDBC",
+        "BDBD",
+        "BDBE",
+        "BDBF",
+        "BDBG",
+        "BDBH"
+      ]
+    },
+    {
+      "prefix": "BEB",
+      "domain": "环境与危险源",
+      "group": "环境状态",
+      "count": 7,
+      "entry": [
+        "BEBA",
+        "BEBB",
+        "BEBC",
+        "BEBD",
+        "BEBE",
+        "BEBF",
+        "BEBG"
+      ]
+    },
+    {
+      "prefix": "CAA",
+      "domain": "感知与定位",
+      "group": "身份与语义",
+      "count": 5,
+      "entry": [
+        "CAAA",
+        "CAAB",
+        "CAAC",
+        "CAAD",
+        "CAAE"
+      ]
+    },
+    {
+      "prefix": "CAB",
+      "domain": "感知与定位",
+      "group": "几何与物理",
+      "count": 8,
+      "entry": [
+        "CABA",
+        "CABB",
+        "CABC",
+        "CABD",
+        "CABE",
+        "CABF",
+        "CABG",
+        "CABH"
+      ]
+    },
+    {
+      "prefix": "CBA",
+      "domain": "移动与操作",
+      "group": "移动与全身",
+      "count": 5,
+      "entry": [
+        "CBAA",
+        "CBAB",
+        "CBAC",
+        "CBAD",
+        "CBAE"
+      ]
+    },
+    {
+      "prefix": "CBB",
+      "domain": "移动与操作",
+      "group": "精细操作",
+      "count": 9,
+      "entry": [
+        "CBBA",
+        "CBBB",
+        "CBBC",
+        "CBBD",
+        "CBBE",
+        "CBBF",
+        "CBBG",
+        "CBBH",
+        "CBBI"
+      ]
+    },
+    {
+      "prefix": "CCA",
+      "domain": "材料处理",
+      "group": "定量流体",
+      "count": 8,
+      "entry": [
+        "CCAA",
+        "CCAB",
+        "CCAC",
+        "CCAD",
+        "CCAE",
+        "CCAF",
+        "CCAG",
+        "CCAH"
+      ]
+    },
+    {
+      "prefix": "CCB",
+      "domain": "材料处理",
+      "group": "调制及加工",
+      "count": 7,
+      "entry": [
+        "CCBA",
+        "CCBB",
+        "CCBC",
+        "CCBD",
+        "CCBE",
+        "CCBF",
+        "CCBG"
+      ]
+    },
+    {
+      "prefix": "CDA",
+      "domain": "卫生与维护",
+      "group": "湿区作业",
+      "count": 12,
+      "entry": [
+        "CDAA",
+        "CDAB",
+        "CDAC",
+        "CDAD",
+        "CDAE",
+        "CDAF",
+        "CDAG",
+        "CDAH",
+        "CDAI",
+        "CDAJ",
+        "CDAK",
+        "CDAL"
+      ]
+    },
+    {
+      "prefix": "CDB",
+      "domain": "卫生与维护",
+      "group": "湿区专用能力",
+      "count": 5,
+      "entry": [
+        "CDBA",
+        "CDBB",
+        "CDBC",
+        "CDBD",
+        "CDBE"
+      ]
+    },
+    {
+      "prefix": "CEA",
+      "domain": "交互与接口",
+      "group": "设备与人员",
+      "count": 5,
+      "entry": [
+        "CEAA",
+        "CEAB",
+        "CEAC",
+        "CEAD",
+        "CEAE"
+      ]
+    },
+    {
+      "prefix": "CEC",
+      "domain": "交互与接口",
+      "group": "人机业务端",
+      "count": 4,
+      "entry": [
+        "CECA",
+        "CECB",
+        "CECC",
+        "CECD"
+      ]
+    },
+    {
+      "prefix": "CFA",
+      "domain": "控制与学习",
+      "group": "运动与策略",
+      "count": 8,
+      "entry": [
+        "CFAA",
+        "CFAB",
+        "CFAC",
+        "CFAD",
+        "CFAE",
+        "CFAF",
+        "CFAG",
+        "CFAH"
+      ]
+    },
+    {
+      "prefix": "DAA",
+      "domain": "任务系统",
+      "group": "语义编排",
+      "count": 8,
+      "entry": [
+        "DAAA",
+        "DAAB",
+        "DAAC",
+        "DAAD",
+        "DAAE",
+        "DAAF",
+        "DAAG",
+        "DAAH"
+      ]
+    },
+    {
+      "prefix": "DBA",
+      "domain": "跨厂商系统",
+      "group": "接入与能力",
+      "count": 7,
+      "entry": [
+        "DBAA",
+        "DBAB",
+        "DBAC",
+        "DBAD",
+        "DBAE",
+        "DBAF",
+        "DBAG"
+      ]
+    },
+    {
+      "prefix": "DCA",
+      "domain": "安全系统",
+      "group": "独立防护",
+      "count": 10,
+      "entry": [
+        "DCAA",
+        "DCAB",
+        "DCAC",
+        "DCAD",
+        "DCAE",
+        "DCAF",
+        "DCAG",
+        "DCAH",
+        "DCAI",
+        "DCAJ"
+      ]
+    },
+    {
+      "prefix": "DCE",
+      "domain": "安全系统",
+      "group": "部署与防护验证",
+      "count": 5,
+      "entry": [
+        "DCEA",
+        "DCEB",
+        "DCEC",
+        "DCED",
+        "DCEE"
+      ]
+    },
+    {
+      "prefix": "DDA",
+      "domain": "质量与证据",
+      "group": "结果验证",
+      "count": 9,
+      "entry": [
+        "DDAA",
+        "DDAB",
+        "DDAC",
+        "DDAD",
+        "DDAE",
+        "DDAF",
+        "DDAG",
+        "DDAH",
+        "DDAI"
+      ]
+    },
+    {
+      "prefix": "DEA",
+      "domain": "数据与研发",
+      "group": "数据资产",
+      "count": 8,
+      "entry": [
+        "DEAA",
+        "DEAB",
+        "DEAC",
+        "DEAD",
+        "DEAE",
+        "DEAF",
+        "DEAG",
+        "DEAH"
+      ]
+    },
+    {
+      "prefix": "DFA",
+      "domain": "验证与交付",
+      "group": "工程化与壁垒",
+      "count": 9,
+      "entry": [
+        "DFAA",
+        "DFAB",
+        "DFAC",
+        "DFAD",
+        "DFAE",
+        "DFAF",
+        "DFAG",
+        "DFAH",
+        "DFAI"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "code": "AAAA",
+      "root": "业务任务（做什么）",
+      "domain": "班次与门店",
+      "group": "到岗门禁",
+      "function": "接受排班与任务授权",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AAAA-001",
+      "related_candidates": [
+        "BDBH",
+        "BBBI",
+        "BCAA",
+        "CBBG",
+        "CECD",
+        "DBAE",
+        "DDAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AAAB",
+      "root": "业务任务（做什么）",
+      "domain": "班次与门店",
+      "group": "到岗门禁",
+      "function": "到达门店并开锁入场",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AAAB-001",
+      "related_candidates": [
+        "BDBH",
+        "BBBI",
+        "BCAA",
+        "CBBG",
+        "CECD",
+        "DBAE",
+        "DDAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AAAC",
+      "root": "业务任务（做什么）",
+      "domain": "班次与门店",
+      "group": "到岗门禁",
+      "function": "归置钥匙及个人或随身物品",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AAAC-001",
+      "related_candidates": [
+        "BDBH",
+        "BBBI",
+        "BCAA",
+        "CBBG",
+        "CECD",
+        "DBAE",
+        "DDAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AAAD",
+      "root": "业务任务（做什么）",
+      "domain": "班次与门店",
+      "group": "到岗门禁",
+      "function": "完成班次签到与状态报告",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AAAD-001",
+      "related_candidates": [
+        "BDBH",
+        "BBBI",
+        "BCAA",
+        "CBBG",
+        "CECD",
+        "DBAE",
+        "DDAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AAAE",
+      "root": "业务任务（做什么）",
+      "domain": "班次与门店",
+      "group": "到岗门禁",
+      "function": "完成执行主体卫生和自检",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AAAE-001",
+      "related_candidates": [
+        "BDBH",
+        "BBBI",
+        "BCAA",
+        "CBBG",
+        "CECD",
+        "DBAE",
+        "DDAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AABA",
+      "root": "业务任务（做什么）",
+      "domain": "班次与门店",
+      "group": "营业准备与终检",
+      "function": "检查上一班遗留设备状态",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AABA-001",
+      "related_candidates": [
+        "BDBC",
+        "BDBD",
+        "BDBH",
+        "BBBF",
+        "CAAE",
+        "CDBD",
+        "DDAF",
+        "DDAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AABB",
+      "root": "业务任务（做什么）",
+      "domain": "班次与门店",
+      "group": "营业准备与终检",
+      "function": "完成营业条件总检",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AABB-001",
+      "related_candidates": [
+        "BDBC",
+        "BDBD",
+        "BDBH",
+        "BBBF",
+        "CAAE",
+        "CDBD",
+        "DDAF",
+        "DDAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AABC",
+      "root": "业务任务（做什么）",
+      "domain": "班次与门店",
+      "group": "营业准备与终检",
+      "function": "结束点单并提醒客人",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AABC-001",
+      "related_candidates": [
+        "BDBC",
+        "BDBD",
+        "BDBH",
+        "BBBF",
+        "CAAE",
+        "CDBD",
+        "DDAF",
+        "DDAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AABD",
+      "root": "业务任务（做什么）",
+      "domain": "班次与门店",
+      "group": "营业准备与终检",
+      "function": "清场确认人员离场X",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AABD-001",
+      "related_candidates": [
+        "BDBC",
+        "BDBD",
+        "BDBH",
+        "BBBF",
+        "CAAE",
+        "CDBD",
+        "DDAF",
+        "DDAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AABE",
+      "root": "业务任务（做什么）",
+      "domain": "班次与门店",
+      "group": "营业准备与终检",
+      "function": "确认水路安全N",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AABE-001",
+      "related_candidates": [
+        "BDBC",
+        "BDBD",
+        "BDBH",
+        "BBBF",
+        "CAAE",
+        "CDBD",
+        "DDAF",
+        "DDAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AABF",
+      "root": "业务任务（做什么）",
+      "domain": "班次与门店",
+      "group": "营业准备与终检",
+      "function": "确认电器及常电安全L",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AABF-001",
+      "related_candidates": [
+        "BDBC",
+        "BDBD",
+        "BDBH",
+        "BBBF",
+        "CAAE",
+        "CDBD",
+        "DDAF",
+        "DDAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AABG",
+      "root": "业务任务（做什么）",
+      "domain": "班次与门店",
+      "group": "营业准备与终检",
+      "function": "锁门并实际拉门核验",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AABG-001",
+      "related_candidates": [
+        "BBBI",
+        "AABD",
+        "AABE",
+        "AABF",
+        "CBBG",
+        "DDAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AABH",
+      "root": "业务任务（做什么）",
+      "domain": "班次与门店",
+      "group": "营业准备与终检",
+      "function": "完成下班记录及异常交接",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AABH-001",
+      "related_candidates": [
+        "BDBC",
+        "BDBD",
+        "BDBH",
+        "BBBF",
+        "CAAE",
+        "CDBD",
+        "DDAF",
+        "DDAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AACA",
+      "root": "业务任务（做什么）",
+      "domain": "班次与门店",
+      "group": "交接及运营",
+      "function": "交接未完成订单及特殊要求",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AACA-001",
+      "related_candidates": [
+        "BDBB",
+        "BDBF",
+        "BDBG",
+        "CECC",
+        "CECD",
+        "DEAC",
+        "DEAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AACB",
+      "root": "业务任务（做什么）",
+      "domain": "班次与门店",
+      "group": "交接及运营",
+      "function": "交接物料效期与缺货",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AACB-001",
+      "related_candidates": [
+        "BDBB",
+        "BDBF",
+        "BDBG",
+        "CECC",
+        "CECD",
+        "DEAC",
+        "DEAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AACC",
+      "root": "业务任务（做什么）",
+      "domain": "班次与门店",
+      "group": "交接及运营",
+      "function": "交接设备故障与停用",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AACC-001",
+      "related_candidates": [
+        "BDBB",
+        "BDBF",
+        "BDBG",
+        "CECC",
+        "CECD",
+        "DEAC",
+        "DEAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AACD",
+      "root": "业务任务（做什么）",
+      "domain": "班次与门店",
+      "group": "交接及运营",
+      "function": "交接报损及责任待办",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AACD-001",
+      "related_candidates": [
+        "BDBB",
+        "BDBF",
+        "BDBG",
+        "CECC",
+        "CECD",
+        "DEAC",
+        "DEAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AACE",
+      "root": "业务任务（做什么）",
+      "domain": "班次与门店",
+      "group": "交接及运营",
+      "function": "记录巡店与经营状态",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AACE-001",
+      "related_candidates": [
+        "BDBB",
+        "BDBF",
+        "BDBG",
+        "CECC",
+        "CECD",
+        "DEAC",
+        "DEAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ABAA",
+      "root": "业务任务（做什么）",
+      "domain": "顾客服务",
+      "group": "到店与需求",
+      "function": "回应到店顾客",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ABAA-001",
+      "related_candidates": [
+        "BCBD",
+        "BDBH",
+        "CAAD",
+        "CABD",
+        "CEAC",
+        "DCAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ABAB",
+      "root": "业务任务（做什么）",
+      "domain": "顾客服务",
+      "group": "到店与需求",
+      "function": "确认人数并安排座位",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ABAB-001",
+      "related_candidates": [
+        "BCBD",
+        "BDBH",
+        "CAAD",
+        "CABD",
+        "CEAC",
+        "DCAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ABAC",
+      "root": "业务任务（做什么）",
+      "domain": "顾客服务",
+      "group": "到店与需求",
+      "function": "提供菜单及说明",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ABAC-001",
+      "related_candidates": [
+        "BCBD",
+        "BDBH",
+        "CAAD",
+        "CABD",
+        "CEAC",
+        "DCAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ABAD",
+      "root": "业务任务（做什么）",
+      "domain": "顾客服务",
+      "group": "到店与需求",
+      "function": "提供饮水及欢迎权益",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ABAD-001",
+      "related_candidates": [
+        "BCBD",
+        "BDBH",
+        "CAAD",
+        "CABD",
+        "CEAC",
+        "DCAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ABAE",
+      "root": "业务任务（做什么）",
+      "domain": "顾客服务",
+      "group": "到店与需求",
+      "function": "确认口味预算过敏及忌口",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ABAE-001",
+      "related_candidates": [
+        "BCBD",
+        "BDBH",
+        "CAAD",
+        "CABD",
+        "CEAC",
+        "DCAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ABAF",
+      "root": "业务任务（做什么）",
+      "domain": "顾客服务",
+      "group": "到店与需求",
+      "function": "推荐商品及核对权益",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ABAF-001",
+      "related_candidates": [
+        "BCBD",
+        "BDBH",
+        "CAAD",
+        "CABD",
+        "CEAC",
+        "DCAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ABAG",
+      "root": "业务任务（做什么）",
+      "domain": "顾客服务",
+      "group": "到店与需求",
+      "function": "报告等待时间",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ABAG-001",
+      "related_candidates": [
+        "BCBD",
+        "BDBH",
+        "CAAD",
+        "CABD",
+        "CEAC",
+        "DCAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ABBA",
+      "root": "业务任务（做什么）",
+      "domain": "顾客服务",
+      "group": "履约与巡台",
+      "function": "确认桌号并交付饮品",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ABBA-001",
+      "related_candidates": [
+        "BABB",
+        "BCBD",
+        "CBAB",
+        "CBAE",
+        "CBBA",
+        "DDAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ABBB",
+      "root": "业务任务（做什么）",
+      "domain": "顾客服务",
+      "group": "履约与巡台",
+      "function": "配酒小吃与杯垫交付",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ABBB-001",
+      "related_candidates": [
+        "BABB",
+        "BCBD",
+        "CBAB",
+        "CBAE",
+        "CBBA",
+        "DDAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ABBC",
+      "root": "业务任务（做什么）",
+      "domain": "顾客服务",
+      "group": "履约与巡台",
+      "function": "巡台及饮水补充",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ABBC-001",
+      "related_candidates": [
+        "BABB",
+        "BCBD",
+        "CBAB",
+        "CBAE",
+        "CBBA",
+        "DDAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ABBD",
+      "root": "业务任务（做什么）",
+      "domain": "顾客服务",
+      "group": "履约与巡台",
+      "function": "回收空杯与已用器具",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ABBD-001",
+      "related_candidates": [
+        "BABB",
+        "BCBD",
+        "CBAB",
+        "CBAE",
+        "CBBA",
+        "DDAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ABBE",
+      "root": "业务任务（做什么）",
+      "domain": "顾客服务",
+      "group": "履约与巡台",
+      "function": "确认续单需求",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ABBE-001",
+      "related_candidates": [
+        "BABB",
+        "BCBD",
+        "CBAB",
+        "CBAE",
+        "CBBA",
+        "DDAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ABBF",
+      "root": "业务任务（做什么）",
+      "domain": "顾客服务",
+      "group": "履约与巡台",
+      "function": "送客并复位座位",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ABBF-001",
+      "related_candidates": [
+        "BABB",
+        "BCBD",
+        "CBAB",
+        "CBAE",
+        "CBBA",
+        "DDAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ABCA",
+      "root": "业务任务（做什么）",
+      "domain": "顾客服务",
+      "group": "特殊与经营",
+      "function": "处理自带酒水及额外权益咨询",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ABCA-001",
+      "related_candidates": [
+        "BCBD",
+        "CEAC",
+        "CECC",
+        "DCAJ",
+        "DEAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ABCB",
+      "root": "业务任务（做什么）",
+      "domain": "顾客服务",
+      "group": "特殊与经营",
+      "function": "接收投诉并授权转交",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ABCB-001",
+      "related_candidates": [
+        "BCBD",
+        "CEAC",
+        "CECC",
+        "DCAJ",
+        "DEAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ABCC",
+      "root": "业务任务（做什么）",
+      "domain": "顾客服务",
+      "group": "特殊与经营",
+      "function": "登记授权获客活动与反馈",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ABCC-001",
+      "related_candidates": [
+        "BCBD",
+        "CEAC",
+        "CECC",
+        "DCAJ",
+        "DEAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ABCD",
+      "root": "业务任务（做什么）",
+      "domain": "顾客服务",
+      "group": "特殊与经营",
+      "function": "处理遗留物品及隐私",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ABCD-001",
+      "related_candidates": [
+        "BCBD",
+        "CEAC",
+        "CECC",
+        "DCAJ",
+        "DEAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ABDA",
+      "root": "业务任务（做什么）",
+      "domain": "顾客服务",
+      "group": "附加场景",
+      "function": "处理预约及候位（适用时）",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ABDA-001",
+      "related_candidates": [
+        "BCBD",
+        "CABG",
+        "CEAC",
+        "DCAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ABDB",
+      "root": "业务任务（做什么）",
+      "domain": "顾客服务",
+      "group": "附加场景",
+      "function": "交付热毛巾并核验温度（适用时）",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ABDB-001",
+      "related_candidates": [
+        "BCBD",
+        "CABG",
+        "CEAC",
+        "DCAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ABDC",
+      "root": "业务任务（做什么）",
+      "domain": "顾客服务",
+      "group": "附加场景",
+      "function": "处理授权活动及包场（适用时）",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ABDC-001",
+      "related_candidates": [
+        "BCBD",
+        "CABG",
+        "CEAC",
+        "DCAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ACAA",
+      "root": "业务任务（做什么）",
+      "domain": "订单与交易",
+      "group": "订单生命周期",
+      "function": "复述订单品名规格价格数量桌号",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ACAA-001",
+      "related_candidates": [
+        "BCBD",
+        "CAAD",
+        "CEAB",
+        "CEAC",
+        "DAAE",
+        "DEAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ACAB",
+      "root": "业务任务（做什么）",
+      "domain": "订单与交易",
+      "group": "订单生命周期",
+      "function": "录入并传达订单",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ACAB-001",
+      "related_candidates": [
+        "BCBD",
+        "CAAD",
+        "CEAB",
+        "CEAC",
+        "DAAE",
+        "DEAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ACAC",
+      "root": "业务任务（做什么）",
+      "domain": "订单与交易",
+      "group": "订单生命周期",
+      "function": "变更撤销与缺货处理",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ACAC-001",
+      "related_candidates": [
+        "BCBD",
+        "CAAD",
+        "CEAB",
+        "CEAC",
+        "DAAE",
+        "DEAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ACAD",
+      "root": "业务任务（做什么）",
+      "domain": "订单与交易",
+      "group": "订单生命周期",
+      "function": "维护多订单进度",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ACAD-001",
+      "related_candidates": [
+        "BCBD",
+        "CAAD",
+        "CEAB",
+        "CEAC",
+        "DAAE",
+        "DEAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ACAE",
+      "root": "业务任务（做什么）",
+      "domain": "订单与交易",
+      "group": "订单生命周期",
+      "function": "管理畅饮计时及权益",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ACAE-001",
+      "related_candidates": [
+        "BCBD",
+        "CAAD",
+        "CEAB",
+        "CEAC",
+        "DAAE",
+        "DEAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ACBA",
+      "root": "业务任务（做什么）",
+      "domain": "订单与交易",
+      "group": "核销结算",
+      "function": "核对美团券及权益并查询结果",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ACBA-001",
+      "related_candidates": [
+        "BBBJ",
+        "CEAB",
+        "CECB",
+        "DEAD",
+        "DDAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ACBB",
+      "root": "业务任务（做什么）",
+      "domain": "订单与交易",
+      "group": "核销结算",
+      "function": "核对抖音券及权益并查询结果",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ACBB-001",
+      "related_candidates": [
+        "BBBJ",
+        "CEAB",
+        "CECB",
+        "DDAH",
+        "DEAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ACBC",
+      "root": "业务任务（做什么）",
+      "domain": "订单与交易",
+      "group": "核销结算",
+      "function": "发起授权收款并确认结果",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ACBC-001",
+      "related_candidates": [
+        "BBBJ",
+        "CEAB",
+        "CECB",
+        "DDAH",
+        "DEAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ACBD",
+      "root": "业务任务（做什么）",
+      "domain": "订单与交易",
+      "group": "核销结算",
+      "function": "核对未收款及账单",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ACBD-001",
+      "related_candidates": [
+        "BBBJ",
+        "CEAB",
+        "CECB",
+        "DDAH",
+        "DEAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ACBE",
+      "root": "业务任务（做什么）",
+      "domain": "订单与交易",
+      "group": "核销结算",
+      "function": "处理授权退款与重复交易异常",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ACBE-001",
+      "related_candidates": [
+        "BBBJ",
+        "CEAB",
+        "CECB",
+        "DDAH",
+        "DEAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ACBF",
+      "root": "业务任务（做什么）",
+      "domain": "订单与交易",
+      "group": "核销结算",
+      "function": "日终对账及现金交接（如适用）",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ACBF-001",
+      "related_candidates": [
+        "BBBJ",
+        "CEAB",
+        "CECB",
+        "DDAH",
+        "DEAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ACEA",
+      "root": "业务任务（做什么）",
+      "domain": "订单与交易",
+      "group": "营业前后交易准备",
+      "function": "开启并检查点单系统商品可售状态",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ACEA-001",
+      "related_candidates": [
+        "BBBJ",
+        "CAAE",
+        "CEAB",
+        "CECB",
+        "DDAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ACEB",
+      "root": "业务任务（做什么）",
+      "domain": "订单与交易",
+      "group": "营业前后交易准备",
+      "function": "核对备用金及找零（适用时）",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ACEB-001",
+      "related_candidates": [
+        "BBBJ",
+        "CAAE",
+        "CEAB",
+        "CECB",
+        "DDAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ACEC",
+      "root": "业务任务（做什么）",
+      "domain": "订单与交易",
+      "group": "营业前后交易准备",
+      "function": "关闭营业订单及生成交接记录",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ACEC-001",
+      "related_candidates": [
+        "BBBJ",
+        "CAAE",
+        "CEAB",
+        "CECB",
+        "DDAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADAA",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "开班补齐",
+      "function": "补充方冰科林冰摇冰及机制冰",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADAA-001",
+      "related_candidates": [
+        "BAAD",
+        "BAAE",
+        "BAAB",
+        "BBAB",
+        "CCAF",
+        "CBBA",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADAB",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "开班补齐",
+      "function": "放置冰板及储槽准备",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADAB-001",
+      "related_candidates": [
+        "BAAD",
+        "BAAE",
+        "BAAB",
+        "BBAB",
+        "CCAF",
+        "CBBA",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADAC",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "开班补齐",
+      "function": "按需取出果汁和预调",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADAC-001",
+      "related_candidates": [
+        "BAAD",
+        "BAAE",
+        "BAAB",
+        "BBAB",
+        "CCAF",
+        "CBBA",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADAD",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "开班补齐",
+      "function": "补齐饮用水",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADAD-001",
+      "related_candidates": [
+        "BAAD",
+        "BAAE",
+        "BAAB",
+        "BBAB",
+        "CCAF",
+        "CBBA",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADAE",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "开班补齐",
+      "function": "核对欢迎酒及预调存量",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADAE-001",
+      "related_candidates": [
+        "BAAD",
+        "BAAE",
+        "BAAB",
+        "BBAB",
+        "CCAF",
+        "CBBA",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADAF",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "开班补齐",
+      "function": "补齐酒架及易耗品",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADAF-001",
+      "related_candidates": [
+        "BAAD",
+        "BAAE",
+        "BAAB",
+        "BBAB",
+        "CCAF",
+        "CBBA",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADAG",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "开班补齐",
+      "function": "备齐清洁合格杯具及工具",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADAG-001",
+      "related_candidates": [
+        "BAAD",
+        "BAAE",
+        "BAAB",
+        "BBAB",
+        "CCAF",
+        "CBBA",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADBA",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "收货与库存",
+      "function": "核对快递归属并拆箱",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADBA-001",
+      "related_candidates": [
+        "BDAA",
+        "BDBB",
+        "BDBF",
+        "CAAA",
+        "CAAC",
+        "CABG",
+        "CEAD",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADBB",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "收货与库存",
+      "function": "核验收货数量质量批次温度",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADBB-001",
+      "related_candidates": [
+        "BDAA",
+        "BDBB",
+        "BDBF",
+        "CAAA",
+        "CAAC",
+        "CABG",
+        "CEAD",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADBC",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "收货与库存",
+      "function": "拍照并发送收货记录",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADBC-001",
+      "related_candidates": [
+        "BDAA",
+        "BDBB",
+        "BDBF",
+        "CAAA",
+        "CAAC",
+        "CABG",
+        "CEAD",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADBD",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "收货与库存",
+      "function": "分类入库及复位",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADBD-001",
+      "related_candidates": [
+        "BDAA",
+        "BDBB",
+        "BDBF",
+        "CAAA",
+        "CAAC",
+        "CABG",
+        "CEAD",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADBE",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "收货与库存",
+      "function": "按效期检查及先进先出或先到期先用",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADBE-001",
+      "related_candidates": [
+        "BDAA",
+        "BDBB",
+        "BDBF",
+        "CAAA",
+        "CAAC",
+        "CABG",
+        "CEAD",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADBF",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "收货与库存",
+      "function": "隔离过期无签或污染物料",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADBF-001",
+      "related_candidates": [
+        "BDAA",
+        "BDBB",
+        "BDBF",
+        "CAAA",
+        "CAAC",
+        "CABG",
+        "CEAD",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADBG",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "收货与库存",
+      "function": "盘点库存及差异",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADBG-001",
+      "related_candidates": [
+        "BDAA",
+        "BDBB",
+        "BDBF",
+        "CAAA",
+        "CAAC",
+        "CABG",
+        "CEAD",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADBH",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "收货与库存",
+      "function": "提交补货需求",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADBH-001",
+      "related_candidates": [
+        "BDAA",
+        "BDBB",
+        "BDBF",
+        "CAAA",
+        "CAAC",
+        "CABG",
+        "CEAD",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADBI",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "收货与库存",
+      "function": "记录报损及实际发送",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADBI-001",
+      "related_candidates": [
+        "BDAA",
+        "BDBB",
+        "BDBF",
+        "CAAA",
+        "CAAC",
+        "CABG",
+        "CEAD",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADCA",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "中央生产配送",
+      "function": "领取批准配方及生产指令",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADCA-001",
+      "related_candidates": [
+        "BAAB",
+        "BABA",
+        "BDAE",
+        "CCAA",
+        "CCAB",
+        "CCAC",
+        "CCAG",
+        "CCAH",
+        "DDAB",
+        "DDAI",
+        "DCAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADCB",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "中央生产配送",
+      "function": "核验原料批次和生产容器",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADCB-001",
+      "related_candidates": [
+        "BAAB",
+        "BABA",
+        "BDAE",
+        "CCAA",
+        "CCAB",
+        "CCAC",
+        "CCAG",
+        "CCAH",
+        "DDAB",
+        "DDAI",
+        "DCAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADCC",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "中央生产配送",
+      "function": "计算生产批量及用量",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADCC-001",
+      "related_candidates": [
+        "BAAB",
+        "BABA",
+        "BDAE",
+        "CCAA",
+        "CCAB",
+        "CCAC",
+        "CCAG",
+        "CCAH",
+        "DDAB",
+        "DDAI",
+        "DCAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADCD",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "中央生产配送",
+      "function": "清洗切配压榨原料",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADCD-001",
+      "related_candidates": [
+        "BAAB",
+        "BABA",
+        "BDAE",
+        "CCAA",
+        "CCAB",
+        "CCAC",
+        "CCAG",
+        "CCAH",
+        "DDAB",
+        "DDAI",
+        "DCAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADCE",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "中央生产配送",
+      "function": "按配方逐项定量混合",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADCE-001",
+      "related_candidates": [
+        "BAAB",
+        "BABA",
+        "BDAE",
+        "CCAA",
+        "CCAB",
+        "CCAC",
+        "CAAC",
+        "DAAC",
+        "DDAA",
+        "DDAB",
+        "DCAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADCF",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "中央生产配送",
+      "function": "核验混合状态及批次质量",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADCF-001",
+      "related_candidates": [
+        "BAAB",
+        "BABA",
+        "BDAE",
+        "CCAA",
+        "CCAB",
+        "CCAC",
+        "CCAG",
+        "CCAH",
+        "DDAB",
+        "DDAI",
+        "DCAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADCG",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "中央生产配送",
+      "function": "分装封口",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADCG-001",
+      "related_candidates": [
+        "BAAB",
+        "BABA",
+        "BDAE",
+        "CCAA",
+        "CCAB",
+        "CCAC",
+        "CCAG",
+        "CCAH",
+        "DDAB",
+        "DDAI",
+        "DCAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADCH",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "中央生产配送",
+      "function": "打印并绑定批次效期标签",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADCH-001",
+      "related_candidates": [
+        "BAAB",
+        "BABA",
+        "BDAE",
+        "CCAA",
+        "CCAB",
+        "CCAC",
+        "CCAG",
+        "CCAH",
+        "DDAB",
+        "DDAI",
+        "DCAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADCI",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "中央生产配送",
+      "function": "成品入库及留痕",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADCI-001",
+      "related_candidates": [
+        "BAAB",
+        "BABA",
+        "BDAE",
+        "CCAA",
+        "CCAB",
+        "CCAC",
+        "CCAG",
+        "CCAH",
+        "DDAB",
+        "DDAI",
+        "DCAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADCJ",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "中央生产配送",
+      "function": "按条件包装出库配送",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADCJ-001",
+      "related_candidates": [
+        "BAAB",
+        "BABA",
+        "BDAE",
+        "CCAA",
+        "CCAB",
+        "CCAC",
+        "CCAG",
+        "CCAH",
+        "DDAB",
+        "DDAI",
+        "DCAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADCK",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "中央生产配送",
+      "function": "门店签收与冷链交接",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADCK-001",
+      "related_candidates": [
+        "BAAB",
+        "BABA",
+        "BDAE",
+        "CCAA",
+        "CCAB",
+        "CCAC",
+        "CCAG",
+        "CCAH",
+        "DDAB",
+        "DDAI",
+        "DCAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADCL",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "中央生产配送",
+      "function": "清理生产工位及工具",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADCL-001",
+      "related_candidates": [
+        "BAAB",
+        "BABA",
+        "BDAE",
+        "CCAA",
+        "CCAB",
+        "CCAC",
+        "CCAG",
+        "CCAH",
+        "DDAB",
+        "DDAI",
+        "DCAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADEA",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "周期及供应链",
+      "function": "核验供应商与进货凭证",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADEA-001",
+      "related_candidates": [
+        "BDAA",
+        "BDBF",
+        "CEAD",
+        "DEAC",
+        "DAAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADEB",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "周期及供应链",
+      "function": "按库存消耗预测采购需求",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADEB-001",
+      "related_candidates": [
+        "BDAA",
+        "BDBF",
+        "CEAD",
+        "DEAC",
+        "DAAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADEC",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "周期及供应链",
+      "function": "检查交付数量及退货处理",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADEC-001",
+      "related_candidates": [
+        "BDAA",
+        "BDBF",
+        "CEAD",
+        "DEAC",
+        "DAAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "ADED",
+      "root": "业务任务（做什么）",
+      "domain": "物料与备货",
+      "group": "周期及供应链",
+      "function": "生产和库存批次召回追踪",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-ADED-001",
+      "related_candidates": [
+        "BDAA",
+        "BDBF",
+        "CEAD",
+        "DEAC",
+        "DAAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AEAA",
+      "root": "业务任务（做什么）",
+      "domain": "饮品制作",
+      "group": "配方与准备",
+      "function": "查现行产品卡版本及授权替代做法",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AEAA-001",
+      "related_candidates": [
+        "BAAE",
+        "BABB",
+        "BABC",
+        "CAAA",
+        "CAAC",
+        "CCAF",
+        "CCAA",
+        "DAAC",
+        "DDAB"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AEAB",
+      "root": "业务任务（做什么）",
+      "domain": "饮品制作",
+      "group": "配方与准备",
+      "function": "准备指定杯型及器具",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AEAB-001",
+      "related_candidates": [
+        "BAAE",
+        "BABB",
+        "BABC",
+        "CAAA",
+        "CAAC",
+        "CCAF",
+        "CCAA",
+        "DAAC",
+        "DDAB"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AEAC",
+      "root": "业务任务（做什么）",
+      "domain": "饮品制作",
+      "group": "配方与准备",
+      "function": "核对原料身份效期和储存状态",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AEAC-001",
+      "related_candidates": [
+        "BAAE",
+        "BABB",
+        "BABC",
+        "CAAA",
+        "CAAC",
+        "CCAF",
+        "CCAA",
+        "DAAC",
+        "DDAB"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AEAD",
+      "root": "业务任务（做什么）",
+      "domain": "饮品制作",
+      "group": "配方与准备",
+      "function": "取指定制作冰与出品冰",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AEAD-001",
+      "related_candidates": [
+        "BAAE",
+        "BABB",
+        "BABC",
+        "CAAA",
+        "CAAC",
+        "CCAF",
+        "CCAA",
+        "DAAC",
+        "DDAB"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AEAE",
+      "root": "业务任务（做什么）",
+      "domain": "饮品制作",
+      "group": "配方与准备",
+      "function": "逐项量取并记录已添加原料",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AEAE-001",
+      "related_candidates": [
+        "BAAE",
+        "BABB",
+        "BABC",
+        "CAAA",
+        "CAAC",
+        "CCAF",
+        "CCAA",
+        "DAAC",
+        "DDAB"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AEBA",
+      "root": "业务任务（做什么）",
+      "domain": "饮品制作",
+      "group": "调制方法",
+      "function": "执行Shake摇和",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AEBA-001",
+      "related_candidates": [
+        "BABC",
+        "BAAE",
+        "AEAA",
+        "AEAE",
+        "CCBB",
+        "CBBD",
+        "DDAA",
+        "DDAB",
+        "DDAD",
+        "DCAB"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AEBB",
+      "root": "业务任务（做什么）",
+      "domain": "饮品制作",
+      "group": "调制方法",
+      "function": "执行Stir搅拌",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AEBB-001",
+      "related_candidates": [
+        "BABC",
+        "BABD",
+        "CCBB",
+        "CCBC",
+        "CCBD",
+        "CCBE",
+        "CCBF",
+        "CCBG",
+        "CFAC",
+        "DDAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AEBC",
+      "root": "业务任务（做什么）",
+      "domain": "饮品制作",
+      "group": "调制方法",
+      "function": "执行Build直调",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AEBC-001",
+      "related_candidates": [
+        "BABC",
+        "BABD",
+        "CCBB",
+        "CCBC",
+        "CCBD",
+        "CCBE",
+        "CCBF",
+        "CCBG",
+        "CFAC",
+        "DDAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AEBD",
+      "root": "业务任务（做什么）",
+      "domain": "饮品制作",
+      "group": "调制方法",
+      "function": "执行Rolling滚调",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AEBD-001",
+      "related_candidates": [
+        "BABC",
+        "BABD",
+        "CCBB",
+        "CCBC",
+        "CCBD",
+        "CCBE",
+        "CCBF",
+        "CCBG",
+        "CFAC",
+        "DDAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AEBE",
+      "root": "业务任务（做什么）",
+      "domain": "饮品制作",
+      "group": "调制方法",
+      "function": "执行Throwing拉酒（能力合格才允许）",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AEBE-001",
+      "related_candidates": [
+        "BABC",
+        "BABD",
+        "CCBB",
+        "CCBC",
+        "CCBD",
+        "CCBE",
+        "CCBF",
+        "CCBG",
+        "CFAC",
+        "DDAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AEBF",
+      "root": "业务任务（做什么）",
+      "domain": "饮品制作",
+      "group": "调制方法",
+      "function": "捣压食材",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AEBF-001",
+      "related_candidates": [
+        "BABC",
+        "BABD",
+        "CCBB",
+        "CCBC",
+        "CCBD",
+        "CCBE",
+        "CCBF",
+        "CCBG",
+        "CFAC",
+        "DDAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AEBG",
+      "root": "业务任务（做什么）",
+      "domain": "饮品制作",
+      "group": "调制方法",
+      "function": "过滤及双重过滤",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AEBG-001",
+      "related_candidates": [
+        "BABC",
+        "BABD",
+        "CCBB",
+        "CCBC",
+        "CCBD",
+        "CCBE",
+        "CCBF",
+        "CCBG",
+        "CFAC",
+        "DDAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AEBH",
+      "root": "业务任务（做什么）",
+      "domain": "饮品制作",
+      "group": "调制方法",
+      "function": "装饰及杯口处理",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AEBH-001",
+      "related_candidates": [
+        "BABC",
+        "BABD",
+        "CCBB",
+        "CCBC",
+        "CCBD",
+        "CCBE",
+        "CCBF",
+        "CCBG",
+        "CFAC",
+        "DDAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AECA",
+      "root": "业务任务（做什么）",
+      "domain": "饮品制作",
+      "group": "其他出品",
+      "function": "啤酒机取指定酒款及泡沫控制",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AECA-001",
+      "related_candidates": [
+        "BBAD",
+        "BAAC",
+        "CCAC",
+        "CCAG",
+        "CCBG",
+        "CABG",
+        "DDAD",
+        "DCAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AECB",
+      "root": "业务任务（做什么）",
+      "domain": "饮品制作",
+      "group": "其他出品",
+      "function": "瓶装罐装饮品开封与交付",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AECB-001",
+      "related_candidates": [
+        "BBAD",
+        "BAAC",
+        "CCAC",
+        "CCAG",
+        "CCBG",
+        "CABG",
+        "DDAD",
+        "DCAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AECC",
+      "root": "业务任务（做什么）",
+      "domain": "饮品制作",
+      "group": "其他出品",
+      "function": "桶类和多人套餐分装",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AECC-001",
+      "related_candidates": [
+        "BBAD",
+        "BAAC",
+        "CCAC",
+        "CCAG",
+        "CCBG",
+        "CABG",
+        "DDAD",
+        "DCAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AECD",
+      "root": "业务任务（做什么）",
+      "domain": "饮品制作",
+      "group": "其他出品",
+      "function": "制备无酒精饮品及热饮（如适用）",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AECD-001",
+      "related_candidates": [
+        "BBAD",
+        "BAAC",
+        "CCAC",
+        "CCAG",
+        "CCBG",
+        "CABG",
+        "DDAD",
+        "DCAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AECE",
+      "root": "业务任务（做什么）",
+      "domain": "饮品制作",
+      "group": "其他出品",
+      "function": "准备配酒小食（如适用）",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AECE-001",
+      "related_candidates": [
+        "BBAD",
+        "BAAC",
+        "CCAC",
+        "CCAG",
+        "CCBG",
+        "CABG",
+        "DDAD",
+        "DCAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AECF",
+      "root": "业务任务（做什么）",
+      "domain": "饮品制作",
+      "group": "其他出品",
+      "function": "验证出品及桌号",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AECF-001",
+      "related_candidates": [
+        "BBAD",
+        "BAAC",
+        "CCAC",
+        "CCAG",
+        "CCBG",
+        "CABG",
+        "DDAD",
+        "DCAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AECG",
+      "root": "业务任务（做什么）",
+      "domain": "饮品制作",
+      "group": "其他出品",
+      "function": "归位剩余物料及工具",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AECG-001",
+      "related_candidates": [
+        "BBAD",
+        "BAAC",
+        "CCAC",
+        "CCAG",
+        "CCBG",
+        "CABG",
+        "DDAD",
+        "DCAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFAA",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "杯具与器具",
+      "function": "回收并净污分流",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFAA-001",
+      "related_candidates": [
+        "BABB",
+        "BBAE",
+        "BDBA",
+        "CBBB",
+        "CDAB",
+        "CDAD",
+        "CDAE",
+        "CDAF",
+        "DDAC",
+        "DCAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFAB",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "杯具与器具",
+      "function": "清除液体及固体残渣",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFAB-001",
+      "related_candidates": [
+        "BABB",
+        "BBAE",
+        "BDBA",
+        "CBBB",
+        "CDAB",
+        "CDAD",
+        "CDAE",
+        "CDAF",
+        "DDAC",
+        "DCAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFAC",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "杯具与器具",
+      "function": "刷洗杯口内外壁及底部",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFAC-001",
+      "related_candidates": [
+        "BABB",
+        "BBAE",
+        "BDBA",
+        "CBBB",
+        "CDAB",
+        "CDAD",
+        "CDAE",
+        "CDAF",
+        "DDAC",
+        "DCAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFAD",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "杯具与器具",
+      "function": "冲洗并避免碎杯",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFAD-001",
+      "related_candidates": [
+        "BABB",
+        "BBBB",
+        "BBBC",
+        "BDBD",
+        "CBBB",
+        "CABF",
+        "CABH",
+        "CDAA",
+        "CDAD",
+        "CDBA",
+        "CDBB",
+        "DCAC",
+        "DCAD",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFAE",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "杯具与器具",
+      "function": "按合规程序消毒",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFAE-001",
+      "related_candidates": [
+        "BAAF",
+        "BABB",
+        "BDBA",
+        "CDAE",
+        "DCAG",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFAF",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "杯具与器具",
+      "function": "洁净区沥干或干燥",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFAF-001",
+      "related_candidates": [
+        "BABB",
+        "BBAE",
+        "BDBA",
+        "CBBB",
+        "CDAB",
+        "CDAD",
+        "CDAE",
+        "CDAF",
+        "DDAC",
+        "DCAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFAG",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "杯具与器具",
+      "function": "抛光并检查裂损水渍",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFAG-001",
+      "related_candidates": [
+        "BABB",
+        "BBAE",
+        "BDBA",
+        "CBBB",
+        "CDAB",
+        "CDAD",
+        "CDAE",
+        "CDAF",
+        "DDAC",
+        "DCAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFAH",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "杯具与器具",
+      "function": "净杯归位",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFAH-001",
+      "related_candidates": [
+        "BABB",
+        "BBAE",
+        "BDBA",
+        "CBBB",
+        "CDAB",
+        "CDAD",
+        "CDAE",
+        "CDAF",
+        "DDAC",
+        "DCAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFAI",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "杯具与器具",
+      "function": "清洗滤具量具刀具等器具",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFAI-001",
+      "related_candidates": [
+        "BABB",
+        "BBAE",
+        "BDBA",
+        "CBBB",
+        "CDAB",
+        "CDAD",
+        "CDAE",
+        "CDAF",
+        "DDAC",
+        "DCAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFBA",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "吧台及设备清洁",
+      "function": "清空主副台储槽及冰块",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFBA-001",
+      "related_candidates": [
+        "BABG",
+        "BBAC",
+        "BBBC",
+        "CBBH",
+        "CDAC",
+        "CDAG",
+        "CDAE",
+        "DCAH",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFBB",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "吧台及设备清洁",
+      "function": "冲洗消毒储槽",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFBB-001",
+      "related_candidates": [
+        "BABG",
+        "BBAC",
+        "BBBC",
+        "CBBH",
+        "CDAC",
+        "CDAG",
+        "CDAE",
+        "DCAH",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFBC",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "吧台及设备清洁",
+      "function": "清洁吧台面及吧台1–8",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFBC-001",
+      "related_candidates": [
+        "BABG",
+        "BBAC",
+        "BBBC",
+        "CBBH",
+        "CDAC",
+        "CDAG",
+        "CDAE",
+        "DCAH",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFBD",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "吧台及设备清洁",
+      "function": "拆洗消毒复位沥水板",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFBD-001",
+      "related_candidates": [
+        "BABG",
+        "BBAC",
+        "BBBC",
+        "CBBH",
+        "CDAC",
+        "CDAG",
+        "CDAE",
+        "DCAH",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFBE",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "吧台及设备清洁",
+      "function": "清洁酒槽及重组",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFBE-001",
+      "related_candidates": [
+        "BABG",
+        "BBAC",
+        "BBBC",
+        "CBBH",
+        "CDAC",
+        "CDAG",
+        "CDAE",
+        "DCAH",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFBF",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "吧台及设备清洁",
+      "function": "榨汁机安全断电拆洗复装",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFBF-001",
+      "related_candidates": [
+        "BABG",
+        "BBAC",
+        "BBBC",
+        "CBBH",
+        "CDAC",
+        "CDAG",
+        "CDAE",
+        "DCAH",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFBG",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "吧台及设备清洁",
+      "function": "清洁水池更换滤网及归位刀剪",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFBG-001",
+      "related_candidates": [
+        "BABG",
+        "BBAC",
+        "BBBC",
+        "CBBH",
+        "CDAC",
+        "CDAG",
+        "CDAE",
+        "DCAH",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFBH",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "吧台及设备清洁",
+      "function": "制冰机清空清洁关机",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFBH-001",
+      "related_candidates": [
+        "BABG",
+        "BBAC",
+        "BBBC",
+        "CBBH",
+        "CDAC",
+        "CDAG",
+        "CDAE",
+        "DCAH",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFBI",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "吧台及设备清洁",
+      "function": "啤酒酒头接液盘及酒路计划清洗（授权）",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFBI-001",
+      "related_candidates": [
+        "BABG",
+        "BBAC",
+        "BBBC",
+        "CBBH",
+        "CDAC",
+        "CDAG",
+        "CDAE",
+        "DCAH",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFBJ",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "吧台及设备清洁",
+      "function": "冷柜及货架周期清洁",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFBJ-001",
+      "related_candidates": [
+        "BABG",
+        "BBAC",
+        "BBBC",
+        "CBBH",
+        "CDAC",
+        "CDAG",
+        "CDAE",
+        "DCAH",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFCA",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "客区地面与布草",
+      "function": "清洁U形软包及吧台椅",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFCA-001",
+      "related_candidates": [
+        "BABF",
+        "BCAB",
+        "CBBC",
+        "CBBI",
+        "CDAC",
+        "CDAI",
+        "CDAK",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFCB",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "客区地面与布草",
+      "function": "清洁卡座原吸烟区桌椅",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFCB-001",
+      "related_candidates": [
+        "BABF",
+        "BCAB",
+        "CBBC",
+        "CBBI",
+        "CDAC",
+        "CDAI",
+        "CDAK",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFCC",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "客区地面与布草",
+      "function": "菜单推广单及椅桌复位",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFCC-001",
+      "related_candidates": [
+        "BABF",
+        "BCAB",
+        "CBBC",
+        "CBBI",
+        "CDAC",
+        "CDAI",
+        "CDAK",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFCD",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "客区地面与布草",
+      "function": "移动家具清洁遮挡区域",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFCD-001",
+      "related_candidates": [
+        "BABF",
+        "BCAB",
+        "CBBC",
+        "CBBI",
+        "CDAC",
+        "CDAI",
+        "CDAK",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFCE",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "客区地面与布草",
+      "function": "清洁调酒区及台底地面",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFCE-001",
+      "related_candidates": [
+        "BABF",
+        "BCAB",
+        "CBBC",
+        "CBBI",
+        "CDAC",
+        "CDAI",
+        "CDAK",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFCF",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "客区地面与布草",
+      "function": "清洁卡座吧台及其余地面",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFCF-001",
+      "related_candidates": [
+        "BABF",
+        "BCAB",
+        "CBBC",
+        "CBBI",
+        "CDAC",
+        "CDAI",
+        "CDAK",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFCG",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "客区地面与布草",
+      "function": "卫生间及公区清洁（仅适用门店）",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFCG-001",
+      "related_candidates": [
+        "BABF",
+        "BCAB",
+        "CBBC",
+        "CBBI",
+        "CDAC",
+        "CDAI",
+        "CDAK",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFCH",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "客区地面与布草",
+      "function": "红边布纯水洗净拧干并准备",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFCH-001",
+      "related_candidates": [
+        "BABF",
+        "BCAB",
+        "CBBC",
+        "CBBI",
+        "CDAC",
+        "CDAI",
+        "CDAK",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFCI",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "客区地面与布草",
+      "function": "两类布草分桶按标签消毒",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFCI-001",
+      "related_candidates": [
+        "BABF",
+        "BCAB",
+        "CBBC",
+        "CBBI",
+        "CDAC",
+        "CDAI",
+        "CDAK",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFCJ",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "客区地面与布草",
+      "function": "布草分别冲洗拧干晾挂",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFCJ-001",
+      "related_candidates": [
+        "BABF",
+        "BCAB",
+        "CBBC",
+        "CBBI",
+        "CDAC",
+        "CDAI",
+        "CDAK",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFCK",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "客区地面与布草",
+      "function": "执行接触食品前及清洁后卫生程序",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFCK-001",
+      "related_candidates": [
+        "BABF",
+        "BCAB",
+        "CBBC",
+        "CBBI",
+        "CDAC",
+        "CDAI",
+        "CDAK",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFDA",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "水与废弃物",
+      "function": "检查主副水池滤网及排水",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFDA-001",
+      "related_candidates": [
+        "BBBB",
+        "BBBC",
+        "BBBD",
+        "BBBE",
+        "BDBD",
+        "CDAA",
+        "CDAH",
+        "CDBB",
+        "CDBD",
+        "DCAD",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFDB",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "水与废弃物",
+      "function": "配制经核准的消毒液",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFDB-001",
+      "related_candidates": [
+        "BBBB",
+        "BBBC",
+        "BBBD",
+        "BBBE",
+        "BDBD",
+        "CDAA",
+        "CDAH",
+        "CDBB",
+        "CDBD",
+        "DCAD",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFDC",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "水与废弃物",
+      "function": "准备洗地机清水箱及适用清洁剂",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFDC-001",
+      "related_candidates": [
+        "BBBB",
+        "BBBC",
+        "BBBD",
+        "BBBE",
+        "BDBD",
+        "CDAA",
+        "CDAH",
+        "CDBB",
+        "CDBD",
+        "DCAD",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFDD",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "水与废弃物",
+      "function": "洗地机污水排放至指定库房水池",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFDD-001",
+      "related_candidates": [
+        "BBBB",
+        "BBBC",
+        "BBBD",
+        "BBBE",
+        "BDBD",
+        "CDAA",
+        "CDAH",
+        "CDBB",
+        "CDBD",
+        "DCAD",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFDE",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "水与废弃物",
+      "function": "洗地机水槽污水箱清洗更换滤网",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFDE-001",
+      "related_candidates": [
+        "BBBB",
+        "BBBC",
+        "BBBD",
+        "BBBE",
+        "BDBD",
+        "CDAA",
+        "CDAH",
+        "CDBB",
+        "CDBD",
+        "DCAD",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFDF",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "水与废弃物",
+      "function": "闭店基站自清洁（营业时禁止触发）",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFDF-001",
+      "related_candidates": [
+        "BBBB",
+        "BBBC",
+        "BBBD",
+        "BBBE",
+        "BDBD",
+        "CDAA",
+        "CDAH",
+        "CDBB",
+        "CDBD",
+        "DCAD",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFDG",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "水与废弃物",
+      "function": "清空垃圾桶换新袋",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFDG-001",
+      "related_candidates": [
+        "BBBB",
+        "BBBC",
+        "BBBD",
+        "BBBE",
+        "BDBD",
+        "CDAA",
+        "CDAH",
+        "CDBB",
+        "CDBD",
+        "DCAD",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFDH",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "水与废弃物",
+      "function": "调酒台废水箱排至指定位置",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFDH-001",
+      "related_candidates": [
+        "BBBD",
+        "BDBD",
+        "CBAE",
+        "CDAH",
+        "CDBC",
+        "DCAC",
+        "DCAD",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFDI",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "水与废弃物",
+      "function": "废水箱复位并验证下水管插入",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFDI-001",
+      "related_candidates": [
+        "BBBC",
+        "BBBD",
+        "BDBD",
+        "CABA",
+        "CABB",
+        "CBBA",
+        "CBBH",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFDJ",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "水与废弃物",
+      "function": "搬运垃圾至指定站点",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFDJ-001",
+      "related_candidates": [
+        "BBBB",
+        "BBBC",
+        "BBBD",
+        "BBBE",
+        "BDBD",
+        "CDAA",
+        "CDAH",
+        "CDBB",
+        "CDBD",
+        "DCAD",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFDK",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "水与废弃物",
+      "function": "定期垃圾容器清洁及虫害上报",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFDK-001",
+      "related_candidates": [
+        "BBBB",
+        "BBBC",
+        "BBBD",
+        "BBBE",
+        "BDBD",
+        "CDAA",
+        "CDAH",
+        "CDBB",
+        "CDBD",
+        "DCAD",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFEA",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "周期保洁",
+      "function": "清洁酒瓶外壁及酒架积尘",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFEA-001",
+      "related_candidates": [
+        "BBAE",
+        "BDBA",
+        "CDAC",
+        "CDAG",
+        "DCAH",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFEB",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "周期保洁",
+      "function": "清洁门窗与接触把手",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFEB-001",
+      "related_candidates": [
+        "BBAE",
+        "BDBA",
+        "CDAC",
+        "CDAG",
+        "DCAH",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFEC",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "周期保洁",
+      "function": "清洁洗杯机及耗材检查（适用时）",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFEC-001",
+      "related_candidates": [
+        "BBAE",
+        "BDBA",
+        "CDAC",
+        "CDAG",
+        "DCAH",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFED",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "周期保洁",
+      "function": "执行排水及虫害例行检查并上报",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFED-001",
+      "related_candidates": [
+        "BBAE",
+        "BDBA",
+        "CDAC",
+        "CDAG",
+        "DCAH",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AFEE",
+      "root": "业务任务（做什么）",
+      "domain": "清洗卫生",
+      "group": "周期保洁",
+      "function": "周期性深度清洁与维护预约",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AFEE-001",
+      "related_candidates": [
+        "BBAE",
+        "BDBA",
+        "CDAC",
+        "CDAG",
+        "DCAH",
+        "DDAC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AGAA",
+      "root": "业务任务（做什么）",
+      "domain": "设施与设备",
+      "group": "场景与环境",
+      "function": "实体营业灯开启或关闭",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AGAA-001",
+      "related_candidates": [
+        "BBBG",
+        "BBBH",
+        "BEBA",
+        "CAAE",
+        "CEAA",
+        "CECA",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AGAB",
+      "root": "业务任务（做什么）",
+      "domain": "设施与设备",
+      "group": "场景与环境",
+      "function": "执行米家营业或闭店模式",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AGAB-001",
+      "related_candidates": [
+        "BBBG",
+        "BBBH",
+        "BEBA",
+        "CAAE",
+        "CEAA",
+        "CECA",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AGAC",
+      "root": "业务任务（做什么）",
+      "domain": "设施与设备",
+      "group": "场景与环境",
+      "function": "指定歌单播放并测音量",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AGAC-001",
+      "related_candidates": [
+        "BBBG",
+        "BBBJ",
+        "BEBA",
+        "CAAE",
+        "CEAA",
+        "CECA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AGAD",
+      "root": "业务任务（做什么）",
+      "domain": "设施与设备",
+      "group": "场景与环境",
+      "function": "暂停音乐",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AGAD-001",
+      "related_candidates": [
+        "BBBG",
+        "BBBH",
+        "BEBA",
+        "CAAE",
+        "CEAA",
+        "CECA",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AGAE",
+      "root": "业务任务（做什么）",
+      "domain": "设施与设备",
+      "group": "场景与环境",
+      "function": "按季节控制空调",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AGAE-001",
+      "related_candidates": [
+        "BBBG",
+        "BBBH",
+        "BEBA",
+        "CAAE",
+        "CEAA",
+        "CECA",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AGAF",
+      "root": "业务任务（做什么）",
+      "domain": "设施与设备",
+      "group": "场景与环境",
+      "function": "关闭窗户并核验",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AGAF-001",
+      "related_candidates": [
+        "BBBG",
+        "BBBH",
+        "BEBA",
+        "CAAE",
+        "CEAA",
+        "CECA",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AGAG",
+      "root": "业务任务（做什么）",
+      "domain": "设施与设备",
+      "group": "场景与环境",
+      "function": "控制抽风及必要通风",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AGAG-001",
+      "related_candidates": [
+        "BBBG",
+        "BBBH",
+        "BEBA",
+        "CAAE",
+        "CEAA",
+        "CECA",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AGBA",
+      "root": "业务任务（做什么）",
+      "domain": "设施与设备",
+      "group": "设备与能源",
+      "function": "检查营业平板扫码设备POS电量",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AGBA-001",
+      "related_candidates": [
+        "BBBF",
+        "BBAB",
+        "BBAA",
+        "CABG",
+        "CAAE",
+        "CEAA",
+        "DCAE",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AGBB",
+      "root": "业务任务（做什么）",
+      "domain": "设施与设备",
+      "group": "设备与能源",
+      "function": "指定插座充电及充电状态核验",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AGBB-001",
+      "related_candidates": [
+        "BBBF",
+        "BBAB",
+        "BBAA",
+        "CABG",
+        "CAAE",
+        "CEAA",
+        "DCAE",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AGBC",
+      "root": "业务任务（做什么）",
+      "domain": "设施与设备",
+      "group": "设备与能源",
+      "function": "加热板开关与安全断电",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AGBC-001",
+      "related_candidates": [
+        "BBBF",
+        "BBAB",
+        "BBAA",
+        "CABG",
+        "CAAE",
+        "CEAA",
+        "DCAE",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AGBD",
+      "root": "业务任务（做什么）",
+      "domain": "设施与设备",
+      "group": "设备与能源",
+      "function": "制冰机按需启动补冰",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AGBD-001",
+      "related_candidates": [
+        "BBBF",
+        "BBAB",
+        "BBAA",
+        "CABG",
+        "CAAE",
+        "CEAA",
+        "DCAE",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AGBE",
+      "root": "业务任务（做什么）",
+      "domain": "设施与设备",
+      "group": "设备与能源",
+      "function": "检查冷柜温度门封常电",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AGBE-001",
+      "related_candidates": [
+        "BBBF",
+        "BBAB",
+        "BBAA",
+        "CABG",
+        "CAAE",
+        "CEAA",
+        "DCAE",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AGBF",
+      "root": "业务任务（做什么）",
+      "domain": "设施与设备",
+      "group": "设备与能源",
+      "function": "营业设备功能自检及耗材检查",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AGBF-001",
+      "related_candidates": [
+        "BBBF",
+        "BBAB",
+        "BBAA",
+        "CABG",
+        "CAAE",
+        "CEAA",
+        "DCAE",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AGBG",
+      "root": "业务任务（做什么）",
+      "domain": "设施与设备",
+      "group": "设备与能源",
+      "function": "授权设备例行保养与工单",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AGBG-001",
+      "related_candidates": [
+        "BBBF",
+        "BBAB",
+        "BBAA",
+        "CABG",
+        "CAAE",
+        "CEAA",
+        "DCAE",
+        "DDAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AGCA",
+      "root": "业务任务（做什么）",
+      "domain": "设施与设备",
+      "group": "机器人班次保障",
+      "function": "机器人到工位及任务自检",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AGCA-001",
+      "related_candidates": [
+        "BDBG",
+        "BCAG",
+        "CABC",
+        "CBBE",
+        "CDAL",
+        "DBAA",
+        "DBAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AGCB",
+      "root": "业务任务（做什么）",
+      "domain": "设施与设备",
+      "group": "机器人班次保障",
+      "function": "补能与安全停靠",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AGCB-001",
+      "related_candidates": [
+        "BDBG",
+        "BCAG",
+        "CABC",
+        "CBBE",
+        "CDAL",
+        "DBAA",
+        "DBAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AGCC",
+      "root": "业务任务（做什么）",
+      "domain": "设施与设备",
+      "group": "机器人班次保障",
+      "function": "工具更换及洁净检查",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AGCC-001",
+      "related_candidates": [
+        "BDBG",
+        "BCAG",
+        "CABC",
+        "CBBE",
+        "CDAL",
+        "DBAA",
+        "DBAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AGCD",
+      "root": "业务任务（做什么）",
+      "domain": "设施与设备",
+      "group": "机器人班次保障",
+      "function": "传感器校准及清洁",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AGCD-001",
+      "related_candidates": [
+        "BDBG",
+        "BCAG",
+        "CABC",
+        "CBBE",
+        "CDAL",
+        "DBAA",
+        "DBAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AGCE",
+      "root": "业务任务（做什么）",
+      "domain": "设施与设备",
+      "group": "机器人班次保障",
+      "function": "故障停用恢复及人工接管",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AGCE-001",
+      "related_candidates": [
+        "BDBG",
+        "BCAG",
+        "CABC",
+        "CBBE",
+        "CDAL",
+        "DBAA",
+        "DBAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AHAA",
+      "root": "业务任务（做什么）",
+      "domain": "异常与责任",
+      "group": "食品与物理事件",
+      "function": "标签缺失错料及效期异常处置",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AHAA-001",
+      "related_candidates": [
+        "BEBE",
+        "BEBF",
+        "BEBG",
+        "BDBE",
+        "CABH",
+        "DCAA",
+        "DCAD",
+        "DCAF",
+        "DCAG",
+        "DCEC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AHAB",
+      "root": "业务任务（做什么）",
+      "domain": "异常与责任",
+      "group": "食品与物理事件",
+      "function": "碎玻璃及冰槽污染隔离",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AHAB-001",
+      "related_candidates": [
+        "BEBE",
+        "BEBF",
+        "BEBG",
+        "BDBE",
+        "CABH",
+        "DCAA",
+        "DCAD",
+        "DCAF",
+        "DCAG",
+        "DCEC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AHAC",
+      "root": "业务任务（做什么）",
+      "domain": "异常与责任",
+      "group": "食品与物理事件",
+      "function": "水路堵塞返水漏水停用上报",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AHAC-001",
+      "related_candidates": [
+        "BBBB",
+        "BBBC",
+        "BBBD",
+        "BDBD",
+        "CABH",
+        "CDBB",
+        "CDBD",
+        "DCAD",
+        "DCEA",
+        "DCEB"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AHAD",
+      "root": "业务任务（做什么）",
+      "domain": "异常与责任",
+      "group": "食品与物理事件",
+      "function": "电气过热漏电及故障停用",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AHAD-001",
+      "related_candidates": [
+        "BEBE",
+        "BEBF",
+        "BEBG",
+        "BDBE",
+        "CABH",
+        "DCAA",
+        "DCAD",
+        "DCAF",
+        "DCAG",
+        "DCEC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AHAE",
+      "root": "业务任务（做什么）",
+      "domain": "异常与责任",
+      "group": "食品与物理事件",
+      "function": "CO₂气体压力异常撤离上报",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AHAE-001",
+      "related_candidates": [
+        "BEBE",
+        "BEBF",
+        "BEBG",
+        "BDBE",
+        "CABH",
+        "DCAA",
+        "DCAD",
+        "DCAF",
+        "DCAG",
+        "DCEC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AHAF",
+      "root": "业务任务（做什么）",
+      "domain": "异常与责任",
+      "group": "食品与物理事件",
+      "function": "处理卫生污染及尖锐废弃物",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AHAF-001",
+      "related_candidates": [
+        "BEBE",
+        "BEBF",
+        "BEBG",
+        "BDBE",
+        "CABH",
+        "DCAA",
+        "DCAD",
+        "DCAF",
+        "DCAG",
+        "DCEC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AHAG",
+      "root": "业务任务（做什么）",
+      "domain": "异常与责任",
+      "group": "食品与物理事件",
+      "function": "设备卡滞或异常状态停止",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AHAG-001",
+      "related_candidates": [
+        "BEBE",
+        "BEBF",
+        "BEBG",
+        "BDBE",
+        "CABH",
+        "DCAA",
+        "DCAD",
+        "DCAF",
+        "DCAG",
+        "DCEC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AHAH",
+      "root": "业务任务（做什么）",
+      "domain": "异常与责任",
+      "group": "食品与物理事件",
+      "function": "火灾及疏散安全联动",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AHAH-001",
+      "related_candidates": [
+        "BEBE",
+        "BEBF",
+        "BEBG",
+        "BDBE",
+        "CABH",
+        "DCAA",
+        "DCAD",
+        "DCAF",
+        "DCAG",
+        "DCEC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AHBA",
+      "root": "业务任务（做什么）",
+      "domain": "异常与责任",
+      "group": "客户与系统事件",
+      "function": "未成年人准入及人工核验",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AHBA-001",
+      "related_candidates": [
+        "BDBH",
+        "BCBD",
+        "CEAE",
+        "DCAI",
+        "DCAJ",
+        "DCEB"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AHBB",
+      "root": "业务任务（做什么）",
+      "domain": "异常与责任",
+      "group": "客户与系统事件",
+      "function": "明显醉酒停止供酒及人工介入",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AHBB-001",
+      "related_candidates": [
+        "BDBH",
+        "BCBD",
+        "CEAE",
+        "DCAI",
+        "DCAJ",
+        "DCEB"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AHBC",
+      "root": "业务任务（做什么）",
+      "domain": "异常与责任",
+      "group": "客户与系统事件",
+      "function": "疑似急症呼救及人工急救交接",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AHBC-001",
+      "related_candidates": [
+        "BDBH",
+        "BCBD",
+        "CEAE",
+        "DCAI",
+        "DCAJ",
+        "DCEB"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AHBD",
+      "root": "业务任务（做什么）",
+      "domain": "异常与责任",
+      "group": "客户与系统事件",
+      "function": "冲突暴力威胁求援",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AHBD-001",
+      "related_candidates": [
+        "BDBH",
+        "BCBD",
+        "CEAE",
+        "DCAI",
+        "DCAJ",
+        "DCEB"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AHBE",
+      "root": "业务任务（做什么）",
+      "domain": "异常与责任",
+      "group": "客户与系统事件",
+      "function": "订单网络状态不明及防重复",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AHBE-001",
+      "related_candidates": [
+        "BDBH",
+        "BCBD",
+        "CEAE",
+        "DCAI",
+        "DCAJ",
+        "DCEB"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AHBF",
+      "root": "业务任务（做什么）",
+      "domain": "异常与责任",
+      "group": "客户与系统事件",
+      "function": "断网断电后安全恢复与交接",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AHBF-001",
+      "related_candidates": [
+        "BDBH",
+        "BCBD",
+        "CEAE",
+        "DCAI",
+        "DCAJ",
+        "DCEB"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "AHBG",
+      "root": "业务任务（做什么）",
+      "domain": "异常与责任",
+      "group": "客户与系统事件",
+      "function": "未知任务拒绝执行及报告",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-AHBG-001",
+      "related_candidates": [
+        "BDBH",
+        "BCBD",
+        "CEAE",
+        "DCAI",
+        "DCAJ",
+        "DCEB"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BAAA",
+      "root": "物理世界（操作什么）",
+      "domain": "实体对象",
+      "group": "原料与消耗物",
+      "function": "酒类基酒及其他酒水",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BAAA-001",
+      "related_candidates": [
+        "CAAA",
+        "CAAC",
+        "CABG",
+        "DDAA",
+        "DEAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BAAB",
+      "root": "物理世界（操作什么）",
+      "domain": "实体对象",
+      "group": "原料与消耗物",
+      "function": "果汁糖浆预调批次",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BAAB-001",
+      "related_candidates": [
+        "CAAA",
+        "CAAC",
+        "CABG",
+        "DDAA",
+        "DEAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BAAC",
+      "root": "物理世界（操作什么）",
+      "domain": "实体对象",
+      "group": "原料与消耗物",
+      "function": "鲜果食材和小食",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BAAC-001",
+      "related_candidates": [
+        "CAAA",
+        "CAAC",
+        "CABG",
+        "DDAA",
+        "DEAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BAAD",
+      "root": "物理世界（操作什么）",
+      "domain": "实体对象",
+      "group": "原料与消耗物",
+      "function": "饮用水与工艺水",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BAAD-001",
+      "related_candidates": [
+        "CAAA",
+        "CAAC",
+        "CABG",
+        "DDAA",
+        "DEAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BAAE",
+      "root": "物理世界（操作什么）",
+      "domain": "实体对象",
+      "group": "原料与消耗物",
+      "function": "制作冰与出品冰及机制冰",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BAAE-001",
+      "related_candidates": [
+        "CAAA",
+        "CAAC",
+        "CABG",
+        "DDAA",
+        "DEAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BAAF",
+      "root": "物理世界（操作什么）",
+      "domain": "实体对象",
+      "group": "原料与消耗物",
+      "function": "洗涤剂和消毒剂",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BAAF-001",
+      "related_candidates": [
+        "CAAA",
+        "CAAC",
+        "CABG",
+        "DDAA",
+        "DEAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BAAG",
+      "root": "物理世界（操作什么）",
+      "domain": "实体对象",
+      "group": "原料与消耗物",
+      "function": "一次性用品和包装",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BAAG-001",
+      "related_candidates": [
+        "CAAA",
+        "CAAC",
+        "CABG",
+        "DDAA",
+        "DEAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BABA",
+      "root": "物理世界（操作什么）",
+      "domain": "实体对象",
+      "group": "容器与工具",
+      "function": "酒瓶及可重复使用容器",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BABA-001",
+      "related_candidates": [
+        "CABB",
+        "CABF",
+        "CBBA",
+        "CBBB",
+        "DEAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BABB",
+      "root": "物理世界（操作什么）",
+      "domain": "实体对象",
+      "group": "容器与工具",
+      "function": "各型玻璃杯",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BABB-001",
+      "related_candidates": [
+        "CABB",
+        "CABF",
+        "CBBA",
+        "CBBB",
+        "DEAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BABC",
+      "root": "物理世界（操作什么）",
+      "domain": "实体对象",
+      "group": "容器与工具",
+      "function": "摇壶搅拌杯及量酒器",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BABC-001",
+      "related_candidates": [
+        "CABB",
+        "CABF",
+        "CBBA",
+        "CBBB",
+        "DEAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BABD",
+      "root": "物理世界（操作什么）",
+      "domain": "实体对象",
+      "group": "容器与工具",
+      "function": "吧勺滤具捣棒及冰铲冰夹",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BABD-001",
+      "related_candidates": [
+        "CABB",
+        "CABF",
+        "CBBA",
+        "CBBB",
+        "DEAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BABE",
+      "root": "物理世界（操作什么）",
+      "domain": "实体对象",
+      "group": "容器与工具",
+      "function": "刀剪案板及开瓶器",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BABE-001",
+      "related_candidates": [
+        "CABB",
+        "CABF",
+        "CBBA",
+        "CBBB",
+        "DEAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BABF",
+      "root": "物理世界（操作什么）",
+      "domain": "实体对象",
+      "group": "容器与工具",
+      "function": "红边布黑布及清洁工具",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BABF-001",
+      "related_candidates": [
+        "CABB",
+        "CABF",
+        "CBBA",
+        "CBBB",
+        "DEAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BABG",
+      "root": "物理世界（操作什么）",
+      "domain": "实体对象",
+      "group": "容器与工具",
+      "function": "净杯架沥水板储槽和酒槽",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BABG-001",
+      "related_candidates": [
+        "CABB",
+        "CABF",
+        "CBBA",
+        "CBBB",
+        "DEAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BABH",
+      "root": "物理世界（操作什么）",
+      "domain": "实体对象",
+      "group": "容器与工具",
+      "function": "废水箱垃圾桶及垃圾袋",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BABH-001",
+      "related_candidates": [
+        "CABB",
+        "CABF",
+        "CBBA",
+        "CBBB",
+        "DEAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BBAA",
+      "root": "物理世界（操作什么）",
+      "domain": "设备设施",
+      "group": "饮品与清洗设备",
+      "function": "制冰机",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BBAA-001",
+      "related_candidates": [
+        "CAAE",
+        "CABG",
+        "CEAA",
+        "DBAC",
+        "DCAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BBAB",
+      "root": "物理世界（操作什么）",
+      "domain": "设备设施",
+      "group": "饮品与清洗设备",
+      "function": "冷藏柜与冷冻柜",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BBAB-001",
+      "related_candidates": [
+        "CAAE",
+        "CABG",
+        "CEAA",
+        "DBAC",
+        "DCAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BBAC",
+      "root": "物理世界（操作什么）",
+      "domain": "设备设施",
+      "group": "饮品与清洗设备",
+      "function": "榨汁机及搅拌机",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BBAC-001",
+      "related_candidates": [
+        "CAAE",
+        "CABG",
+        "CEAA",
+        "DBAC",
+        "DCAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BBAD",
+      "root": "物理世界（操作什么）",
+      "domain": "设备设施",
+      "group": "饮品与清洗设备",
+      "function": "啤酒机酒路及CO₂气瓶",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BBAD-001",
+      "related_candidates": [
+        "CAAE",
+        "CABG",
+        "CEAA",
+        "DBAC",
+        "DCAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BBAE",
+      "root": "物理世界（操作什么）",
+      "domain": "设备设施",
+      "group": "饮品与清洗设备",
+      "function": "冲杯器及洗杯机",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BBAE-001",
+      "related_candidates": [
+        "CAAE",
+        "CABG",
+        "CEAA",
+        "DBAC",
+        "DCAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BBAF",
+      "root": "物理世界（操作什么）",
+      "domain": "设备设施",
+      "group": "饮品与清洗设备",
+      "function": "洗地机与自清洁基站",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BBAF-001",
+      "related_candidates": [
+        "CAAE",
+        "CABG",
+        "CEAA",
+        "DBAC",
+        "DCAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BBAG",
+      "root": "物理世界（操作什么）",
+      "domain": "设备设施",
+      "group": "饮品与清洗设备",
+      "function": "加热板及定量分装设备",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BBAG-001",
+      "related_candidates": [
+        "CAAE",
+        "CABG",
+        "CEAA",
+        "DBAC",
+        "DCAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BBBA",
+      "root": "物理世界（操作什么）",
+      "domain": "设备设施",
+      "group": "公用系统",
+      "function": "饮用水桶及取水口",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BBBA-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CAAE",
+        "CEAA",
+        "DCAD",
+        "DCAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BBBB",
+      "root": "物理世界（操作什么）",
+      "domain": "设备设施",
+      "group": "公用系统",
+      "function": "水龙头供水及阀门",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BBBB-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CAAE",
+        "CEAA",
+        "DCAD",
+        "DCAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BBBC",
+      "root": "物理世界（操作什么）",
+      "domain": "设备设施",
+      "group": "公用系统",
+      "function": "水池滤网与排水管路",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BBBC-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CAAE",
+        "CEAA",
+        "DCAD",
+        "DCAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BBBD",
+      "root": "物理世界（操作什么）",
+      "domain": "设备设施",
+      "group": "公用系统",
+      "function": "调酒台废水箱与指定排放点",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BBBD-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CAAE",
+        "CEAA",
+        "DCAD",
+        "DCAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BBBE",
+      "root": "物理世界（操作什么）",
+      "domain": "设备设施",
+      "group": "公用系统",
+      "function": "库房水池与洗地机排污点",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BBBE-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CAAE",
+        "CEAA",
+        "DCAD",
+        "DCAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BBBF",
+      "root": "物理世界（操作什么）",
+      "domain": "设备设施",
+      "group": "公用系统",
+      "function": "电源插座回路与常电",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BBBF-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CAAE",
+        "CEAA",
+        "DCAD",
+        "DCAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BBBG",
+      "root": "物理世界（操作什么）",
+      "domain": "设备设施",
+      "group": "公用系统",
+      "function": "灯光米家与音响",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BBBG-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CAAE",
+        "CEAA",
+        "DCAD",
+        "DCAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BBBH",
+      "root": "物理世界（操作什么）",
+      "domain": "设备设施",
+      "group": "公用系统",
+      "function": "空调窗户抽风与通风",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BBBH-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CAAE",
+        "CEAA",
+        "DCAD",
+        "DCAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BBBI",
+      "root": "物理世界（操作什么）",
+      "domain": "设备设施",
+      "group": "公用系统",
+      "function": "门锁钥匙与安全出口",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BBBI-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CAAE",
+        "CEAA",
+        "DCAD",
+        "DCAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BBBJ",
+      "root": "物理世界（操作什么）",
+      "domain": "设备设施",
+      "group": "公用系统",
+      "function": "POS平板手机扫码设备",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BBBJ-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CAAE",
+        "CEAA",
+        "DCAD",
+        "DCAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BBBK",
+      "root": "物理世界（操作什么）",
+      "domain": "设备设施",
+      "group": "公用系统",
+      "function": "网络本地控制与报警器",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BBBK-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CAAE",
+        "CEAA",
+        "DCAD",
+        "DCAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BCAA",
+      "root": "物理世界（操作什么）",
+      "domain": "空间与关系",
+      "group": "位置与几何",
+      "function": "门店入口楼宇公共路径及疏散",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BCAA-001",
+      "related_candidates": [
+        "CABC",
+        "CBAA",
+        "CBAD",
+        "CFAB",
+        "DEAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BCAB",
+      "root": "物理世界（操作什么）",
+      "domain": "空间与关系",
+      "group": "位置与几何",
+      "function": "客区桌椅吧台与卡座",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BCAB-001",
+      "related_candidates": [
+        "CABC",
+        "CBAA",
+        "CBAD",
+        "CFAB",
+        "DEAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BCAC",
+      "root": "物理世界（操作什么）",
+      "domain": "空间与关系",
+      "group": "位置与几何",
+      "function": "主副调酒台及工具位",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BCAC-001",
+      "related_candidates": [
+        "CABC",
+        "CBAA",
+        "CBAD",
+        "CFAB",
+        "DEAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BCAD",
+      "root": "物理世界（操作什么）",
+      "domain": "空间与关系",
+      "group": "位置与几何",
+      "function": "库房货架冷藏冷冻位",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BCAD-001",
+      "related_candidates": [
+        "CABC",
+        "CBAA",
+        "CBAD",
+        "CFAB",
+        "DEAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BCAE",
+      "root": "物理世界（操作什么）",
+      "domain": "空间与关系",
+      "group": "位置与几何",
+      "function": "干区湿区与净污分区",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BCAE-001",
+      "related_candidates": [
+        "CABC",
+        "CBAA",
+        "CBAD",
+        "CFAB",
+        "DEAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BCAF",
+      "root": "物理世界（操作什么）",
+      "domain": "空间与关系",
+      "group": "位置与几何",
+      "function": "暂放位容量与禁堆区域",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BCAF-001",
+      "related_candidates": [
+        "CABC",
+        "CBAA",
+        "CBAD",
+        "CFAB",
+        "DEAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BCAG",
+      "root": "物理世界（操作什么）",
+      "domain": "空间与关系",
+      "group": "位置与几何",
+      "function": "充电停靠位与机器人工作区",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BCAG-001",
+      "related_candidates": [
+        "CABC",
+        "CBAA",
+        "CBAD",
+        "CFAB",
+        "DEAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BCBA",
+      "root": "物理世界（操作什么）",
+      "domain": "空间与关系",
+      "group": "对象关系",
+      "function": "物品位置及容器内含关系",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BCBA-001",
+      "related_candidates": [
+        "CAAC",
+        "CABD",
+        "DEAA",
+        "DEAB"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BCBB",
+      "root": "物理世界（操作什么）",
+      "domain": "空间与关系",
+      "group": "对象关系",
+      "function": "工具设备配套关系",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BCBB-001",
+      "related_candidates": [
+        "CAAC",
+        "CABD",
+        "DEAA",
+        "DEAB"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BCBC",
+      "root": "物理世界（操作什么）",
+      "domain": "空间与关系",
+      "group": "对象关系",
+      "function": "设备可达区域与操作面",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BCBC-001",
+      "related_candidates": [
+        "CAAC",
+        "CABD",
+        "DEAA",
+        "DEAB"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BCBD",
+      "root": "物理世界（操作什么）",
+      "domain": "空间与关系",
+      "group": "对象关系",
+      "function": "人物桌台订单关联",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BCBD-001",
+      "related_candidates": [
+        "CAAC",
+        "CABD",
+        "DEAA",
+        "DEAB"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BCBE",
+      "root": "物理世界（操作什么）",
+      "domain": "空间与关系",
+      "group": "对象关系",
+      "function": "污染接触与区域隔离关系",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BCBE-001",
+      "related_candidates": [
+        "CAAC",
+        "CABD",
+        "DEAA",
+        "DEAB"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BDAA",
+      "root": "物理世界（操作什么）",
+      "domain": "可观测状态",
+      "group": "身份和物性",
+      "function": "永久资产ID与批次身份",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BDAA-001",
+      "related_candidates": [
+        "CAAA",
+        "CABB",
+        "CABG",
+        "CABF",
+        "DEAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BDAB",
+      "root": "物理世界（操作什么）",
+      "domain": "可观测状态",
+      "group": "身份和物性",
+      "function": "材质形状尺寸重量重心",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BDAB-001",
+      "related_candidates": [
+        "CAAA",
+        "CABB",
+        "CABG",
+        "CABF",
+        "DEAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BDAC",
+      "root": "物理世界（操作什么）",
+      "domain": "可观测状态",
+      "group": "身份和物性",
+      "function": "透明反光柔软易碎属性",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BDAC-001",
+      "related_candidates": [
+        "CAAA",
+        "CABB",
+        "CABG",
+        "CABF",
+        "DEAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BDAD",
+      "root": "物理世界（操作什么）",
+      "domain": "可观测状态",
+      "group": "身份和物性",
+      "function": "表面摩擦与湿润程度",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BDAD-001",
+      "related_candidates": [
+        "CAAA",
+        "CABB",
+        "CABG",
+        "CABF",
+        "DEAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BDAE",
+      "root": "物理世界（操作什么）",
+      "domain": "可观测状态",
+      "group": "身份和物性",
+      "function": "液体密度黏度泡沫及温度",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BDAE-001",
+      "related_candidates": [
+        "CAAA",
+        "CABB",
+        "CABG",
+        "CABF",
+        "DEAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BDAF",
+      "root": "物理世界（操作什么）",
+      "domain": "可观测状态",
+      "group": "身份和物性",
+      "function": "容量及剩余物料量",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BDAF-001",
+      "related_candidates": [
+        "CAAA",
+        "CABB",
+        "CABG",
+        "CABF",
+        "DEAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BDBA",
+      "root": "物理世界（操作什么）",
+      "domain": "可观测状态",
+      "group": "动态状态",
+      "function": "清洁消毒与接触历史",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BDBA-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CAAE",
+        "DEAB",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BDBB",
+      "root": "物理世界（操作什么）",
+      "domain": "可观测状态",
+      "group": "动态状态",
+      "function": "效期温度冷链及储存状态",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BDBB-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CAAE",
+        "DEAB",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BDBC",
+      "root": "物理世界（操作什么）",
+      "domain": "可观测状态",
+      "group": "动态状态",
+      "function": "开闭锁定及设备电源状态",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BDBC-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CAAE",
+        "DEAB",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BDBD",
+      "root": "物理世界（操作什么）",
+      "domain": "可观测状态",
+      "group": "动态状态",
+      "function": "水压水温流量水位与排水",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BDBD-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CAAE",
+        "DEAB",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BDBE",
+      "root": "物理世界（操作什么）",
+      "domain": "可观测状态",
+      "group": "动态状态",
+      "function": "地面湿滑漏水及通行状态",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BDBE-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CAAE",
+        "DEAB",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BDBF",
+      "root": "物理世界（操作什么）",
+      "domain": "可观测状态",
+      "group": "动态状态",
+      "function": "库存及空间占用",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BDBF-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CAAE",
+        "DEAB",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BDBG",
+      "root": "物理世界（操作什么）",
+      "domain": "可观测状态",
+      "group": "动态状态",
+      "function": "机器人能力健康和电量",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BDBG-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CAAE",
+        "DEAB",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BDBH",
+      "root": "物理世界（操作什么）",
+      "domain": "可观测状态",
+      "group": "动态状态",
+      "function": "人员在场及授权状态",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BDBH-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CAAE",
+        "DEAB",
+        "DDAA"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BEBA",
+      "root": "物理世界（操作什么）",
+      "domain": "环境与危险源",
+      "group": "环境状态",
+      "function": "背景噪声及测量位置",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BEBA-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CECA",
+        "DCAC",
+        "DCAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BEBB",
+      "root": "物理世界（操作什么）",
+      "domain": "环境与危险源",
+      "group": "环境状态",
+      "function": "光照和视觉可用条件",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BEBB-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CECA",
+        "DCAC",
+        "DCAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BEBC",
+      "root": "物理世界（操作什么）",
+      "domain": "环境与危险源",
+      "group": "环境状态",
+      "function": "空气温湿度与通风状态",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BEBC-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CECA",
+        "DCAC",
+        "DCAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BEBD",
+      "root": "物理世界（操作什么）",
+      "domain": "环境与危险源",
+      "group": "环境状态",
+      "function": "可燃液体及点火源",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BEBD-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CECA",
+        "DCAC",
+        "DCAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BEBE",
+      "root": "物理世界（操作什么）",
+      "domain": "环境与危险源",
+      "group": "环境状态",
+      "function": "清洁化学品与食品隔离",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BEBE-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CECA",
+        "DCAC",
+        "DCAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BEBF",
+      "root": "物理世界（操作什么）",
+      "domain": "环境与危险源",
+      "group": "环境状态",
+      "function": "高温面锋利件及运动部件",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BEBF-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CECA",
+        "DCAC",
+        "DCAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "BEBG",
+      "root": "物理世界（操作什么）",
+      "domain": "环境与危险源",
+      "group": "环境状态",
+      "function": "CO₂浓度及气瓶固定状态",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-BEBG-001",
+      "related_candidates": [
+        "CABG",
+        "CABH",
+        "CECA",
+        "DCAC",
+        "DCAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CAAA",
+      "root": "通用技能（怎么做）",
+      "domain": "感知与定位",
+      "group": "身份与语义",
+      "function": "读取二维码条码RFID及OCR",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CAAA-001",
+      "related_candidates": [
+        "CAAB",
+        "CAAC",
+        "CAAD",
+        "CAAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CAAB",
+      "root": "通用技能（怎么做）",
+      "domain": "感知与定位",
+      "group": "身份与语义",
+      "function": "纯视觉物体识别与实例分割",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CAAB-001",
+      "related_candidates": [
+        "CAAA",
+        "CAAC",
+        "CAAD",
+        "CAAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CAAC",
+      "root": "通用技能（怎么做）",
+      "domain": "感知与定位",
+      "group": "身份与语义",
+      "function": "多源身份核对及未知拒识",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CAAC-001",
+      "related_candidates": [
+        "CAAA",
+        "CAAB",
+        "CAAD",
+        "CAAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CAAD",
+      "root": "通用技能（怎么做）",
+      "domain": "感知与定位",
+      "group": "身份与语义",
+      "function": "语音文字意图理解与确认",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CAAD-001",
+      "related_candidates": [
+        "CAAA",
+        "CAAB",
+        "CAAC",
+        "CAAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CAAE",
+      "root": "通用技能（怎么做）",
+      "domain": "感知与定位",
+      "group": "身份与语义",
+      "function": "读取设备屏幕及指示灯",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CAAE-001",
+      "related_candidates": [
+        "CAAA",
+        "CAAB",
+        "CAAC",
+        "CAAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CABA",
+      "root": "通用技能（怎么做）",
+      "domain": "感知与定位",
+      "group": "几何与物理",
+      "function": "RGB-D与透明反光物体深度估计",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CABA-001",
+      "related_candidates": [
+        "CABB",
+        "CABC",
+        "CABD",
+        "CABE",
+        "CABF",
+        "CABG",
+        "CABH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CABB",
+      "root": "通用技能（怎么做）",
+      "domain": "感知与定位",
+      "group": "几何与物理",
+      "function": "6D姿态和抓取点估计",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CABB-001",
+      "related_candidates": [
+        "CABA",
+        "CABC",
+        "CABD",
+        "CABE",
+        "CABF",
+        "CABG",
+        "CABH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CABC",
+      "root": "通用技能（怎么做）",
+      "domain": "感知与定位",
+      "group": "几何与物理",
+      "function": "手眼标定坐标变换及时间同步",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CABC-001",
+      "related_candidates": [
+        "CABA",
+        "CABB",
+        "CABD",
+        "CABE",
+        "CABF",
+        "CABG",
+        "CABH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CABD",
+      "root": "通用技能（怎么做）",
+      "domain": "感知与定位",
+      "group": "几何与物理",
+      "function": "物品及人员动态追踪",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CABD-001",
+      "related_candidates": [
+        "CABA",
+        "CABB",
+        "CABC",
+        "CABE",
+        "CABF",
+        "CABG",
+        "CABH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CABE",
+      "root": "通用技能（怎么做）",
+      "domain": "感知与定位",
+      "group": "几何与物理",
+      "function": "液位污渍裂纹及异物检测",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CABE-001",
+      "related_candidates": [
+        "CABA",
+        "CABB",
+        "CABC",
+        "CABD",
+        "CABF",
+        "CABG",
+        "CABH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CABF",
+      "root": "通用技能（怎么做）",
+      "domain": "感知与定位",
+      "group": "几何与物理",
+      "function": "力觉触觉滑移检测",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CABF-001",
+      "related_candidates": [
+        "CABA",
+        "CABB",
+        "CABC",
+        "CABD",
+        "CABE",
+        "CABG",
+        "CABH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CABG",
+      "root": "通用技能（怎么做）",
+      "domain": "感知与定位",
+      "group": "几何与物理",
+      "function": "称重流量温度压力传感",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CABG-001",
+      "related_candidates": [
+        "CABA",
+        "CABB",
+        "CABC",
+        "CABD",
+        "CABE",
+        "CABF",
+        "CABH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CABH",
+      "root": "通用技能（怎么做）",
+      "domain": "感知与定位",
+      "group": "几何与物理",
+      "function": "水浸湿滑及气体异常感知",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CABH-001",
+      "related_candidates": [
+        "CABA",
+        "CABB",
+        "CABC",
+        "CABD",
+        "CABE",
+        "CABF",
+        "CABG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CBAA",
+      "root": "通用技能（怎么做）",
+      "domain": "移动与操作",
+      "group": "移动与全身",
+      "function": "地图定位与导航",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CBAA-001",
+      "related_candidates": [
+        "CBAB",
+        "CBAC",
+        "CBAD",
+        "CBAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CBAB",
+      "root": "通用技能（怎么做）",
+      "domain": "移动与操作",
+      "group": "移动与全身",
+      "function": "避障与人机距离控制",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CBAB-001",
+      "related_candidates": [
+        "CBAA",
+        "CBAC",
+        "CBAD",
+        "CBAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CBAC",
+      "root": "通用技能（怎么做）",
+      "domain": "移动与操作",
+      "group": "移动与全身",
+      "function": "移动底盘或双足稳定及湿地避险",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CBAC-001",
+      "related_candidates": [
+        "CBAA",
+        "CBAB",
+        "CBAD",
+        "CBAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CBAD",
+      "root": "通用技能（怎么做）",
+      "domain": "移动与操作",
+      "group": "移动与全身",
+      "function": "接近工位及可达性求解",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CBAD-001",
+      "related_candidates": [
+        "CBAA",
+        "CBAB",
+        "CBAC",
+        "CBAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CBAE",
+      "root": "通用技能（怎么做）",
+      "domain": "移动与操作",
+      "group": "移动与全身",
+      "function": "安全携物搬运及递交",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CBAE-001",
+      "related_candidates": [
+        "CBAA",
+        "CBAB",
+        "CBAC",
+        "CBAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CBBA",
+      "root": "通用技能（怎么做）",
+      "domain": "移动与操作",
+      "group": "精细操作",
+      "function": "抓取与释放（刚性物）",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CBBA-001",
+      "related_candidates": [
+        "CBBB",
+        "CBBC",
+        "CBBD",
+        "CBBE",
+        "CBBF",
+        "CBBG",
+        "CBBH",
+        "CBBI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CBBB",
+      "root": "通用技能（怎么做）",
+      "domain": "移动与操作",
+      "group": "精细操作",
+      "function": "湿滑透明薄玻璃限力抓取",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CBBB-001",
+      "related_candidates": [
+        "CBBA",
+        "CBBC",
+        "CBBD",
+        "CBBE",
+        "CBBF",
+        "CBBG",
+        "CBBH",
+        "CBBI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CBBC",
+      "root": "通用技能（怎么做）",
+      "domain": "移动与操作",
+      "group": "精细操作",
+      "function": "软布袋等柔性物抓取展开",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CBBC-001",
+      "related_candidates": [
+        "CBBA",
+        "CBBB",
+        "CBBD",
+        "CBBE",
+        "CBBF",
+        "CBBG",
+        "CBBH",
+        "CBBI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CBBD",
+      "root": "通用技能（怎么做）",
+      "domain": "移动与操作",
+      "group": "精细操作",
+      "function": "双臂协同与全身姿态控制",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CBBD-001",
+      "related_candidates": [
+        "CBBA",
+        "CBBB",
+        "CBBC",
+        "CBBE",
+        "CBBF",
+        "CBBG",
+        "CBBH",
+        "CBBI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CBBE",
+      "root": "通用技能（怎么做）",
+      "domain": "移动与操作",
+      "group": "精细操作",
+      "function": "末端工具切换及适配",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CBBE-001",
+      "related_candidates": [
+        "CBBA",
+        "CBBB",
+        "CBBC",
+        "CBBD",
+        "CBBF",
+        "CBBG",
+        "CBBH",
+        "CBBI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CBBF",
+      "root": "通用技能（怎么做）",
+      "domain": "移动与操作",
+      "group": "精细操作",
+      "function": "旋钮按钮触屏按压",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CBBF-001",
+      "related_candidates": [
+        "CBBA",
+        "CBBB",
+        "CBBC",
+        "CBBD",
+        "CBBE",
+        "CBBG",
+        "CBBH",
+        "CBBI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CBBG",
+      "root": "通用技能（怎么做）",
+      "domain": "移动与操作",
+      "group": "精细操作",
+      "function": "钥匙插拔开锁及门柜抽屉操作",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CBBG-001",
+      "related_candidates": [
+        "CBBA",
+        "CBBB",
+        "CBBC",
+        "CBBD",
+        "CBBE",
+        "CBBF",
+        "CBBH",
+        "CBBI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CBBH",
+      "root": "通用技能（怎么做）",
+      "domain": "移动与操作",
+      "group": "精细操作",
+      "function": "拆装及柔顺对位",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CBBH-001",
+      "related_candidates": [
+        "CBBA",
+        "CBBB",
+        "CBBC",
+        "CBBD",
+        "CBBE",
+        "CBBF",
+        "CBBG",
+        "CBBI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CBBI",
+      "root": "通用技能（怎么做）",
+      "domain": "移动与操作",
+      "group": "精细操作",
+      "function": "推动拉动家具及设备",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CBBI-001",
+      "related_candidates": [
+        "CBBA",
+        "CBBB",
+        "CBBC",
+        "CBBD",
+        "CBBE",
+        "CBBF",
+        "CBBG",
+        "CBBH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CCAA",
+      "root": "通用技能（怎么做）",
+      "domain": "材料处理",
+      "group": "定量流体",
+      "function": "去皮与传感器校准",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CCAA-001",
+      "related_candidates": [
+        "CCAB",
+        "CCAC",
+        "CCAD",
+        "CCAE",
+        "CCAF",
+        "CCAG",
+        "CCAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CCAB",
+      "root": "通用技能（怎么做）",
+      "domain": "材料处理",
+      "group": "定量流体",
+      "function": "液体倾倒及闭环终止",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CCAB-001",
+      "related_candidates": [
+        "CCAA",
+        "CCAC",
+        "CCAD",
+        "CCAE",
+        "CCAF",
+        "CCAG",
+        "CCAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CCAC",
+      "root": "通用技能（怎么做）",
+      "domain": "材料处理",
+      "group": "定量流体",
+      "function": "泵阀定量与水流控制",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CCAC-001",
+      "related_candidates": [
+        "CCAA",
+        "CCAB",
+        "CCAD",
+        "CCAE",
+        "CCAF",
+        "CCAG",
+        "CCAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CCAD",
+      "root": "通用技能（怎么做）",
+      "domain": "材料处理",
+      "group": "定量流体",
+      "function": "水压液位温度异常反馈",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CCAD-001",
+      "related_candidates": [
+        "CCAA",
+        "CCAB",
+        "CCAC",
+        "CCAE",
+        "CCAF",
+        "CCAG",
+        "CCAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CCAE",
+      "root": "通用技能（怎么做）",
+      "domain": "材料处理",
+      "group": "定量流体",
+      "function": "固体称量与分拣",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CCAE-001",
+      "related_candidates": [
+        "CCAA",
+        "CCAB",
+        "CCAC",
+        "CCAD",
+        "CCAF",
+        "CCAG",
+        "CCAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CCAF",
+      "root": "通用技能（怎么做）",
+      "domain": "材料处理",
+      "group": "定量流体",
+      "function": "取冰及分冰",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CCAF-001",
+      "related_candidates": [
+        "CCAA",
+        "CCAB",
+        "CCAC",
+        "CCAD",
+        "CCAE",
+        "CCAG",
+        "CCAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CCAG",
+      "root": "通用技能（怎么做）",
+      "domain": "材料处理",
+      "group": "定量流体",
+      "function": "开盖封盖及装瓶",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CCAG-001",
+      "related_candidates": [
+        "CCAA",
+        "CCAB",
+        "CCAC",
+        "CCAD",
+        "CCAE",
+        "CCAF",
+        "CCAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CCAH",
+      "root": "通用技能（怎么做）",
+      "domain": "材料处理",
+      "group": "定量流体",
+      "function": "标签打印贴附和读取",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CCAH-001",
+      "related_candidates": [
+        "CCAA",
+        "CCAB",
+        "CCAC",
+        "CCAD",
+        "CCAE",
+        "CCAF",
+        "CCAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CCBA",
+      "root": "通用技能（怎么做）",
+      "domain": "材料处理",
+      "group": "调制及加工",
+      "function": "切配与压榨",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CCBA-001",
+      "related_candidates": [
+        "CCBB",
+        "CCBC",
+        "CCBD",
+        "CCBE",
+        "CCBF",
+        "CCBG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CCBB",
+      "root": "通用技能（怎么做）",
+      "domain": "材料处理",
+      "group": "调制及加工",
+      "function": "摇和密封与动作控制",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CCBB-001",
+      "related_candidates": [
+        "CCBA",
+        "CCBC",
+        "CCBD",
+        "CCBE",
+        "CCBF",
+        "CCBG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CCBC",
+      "root": "通用技能（怎么做）",
+      "domain": "材料处理",
+      "group": "调制及加工",
+      "function": "贴壁搅拌与速度控制",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CCBC-001",
+      "related_candidates": [
+        "CCBA",
+        "CCBB",
+        "CCBD",
+        "CCBE",
+        "CCBF",
+        "CCBG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CCBD",
+      "root": "通用技能（怎么做）",
+      "domain": "材料处理",
+      "group": "调制及加工",
+      "function": "直调及保气泡混合",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CCBD-001",
+      "related_candidates": [
+        "CCBA",
+        "CCBB",
+        "CCBC",
+        "CCBE",
+        "CCBF",
+        "CCBG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CCBE",
+      "root": "通用技能（怎么做）",
+      "domain": "材料处理",
+      "group": "调制及加工",
+      "function": "往返低位或高位倾倒",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CCBE-001",
+      "related_candidates": [
+        "CCBA",
+        "CCBB",
+        "CCBC",
+        "CCBD",
+        "CCBF",
+        "CCBG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CCBF",
+      "root": "通用技能（怎么做）",
+      "domain": "材料处理",
+      "group": "调制及加工",
+      "function": "捣压与过滤",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CCBF-001",
+      "related_candidates": [
+        "CCBA",
+        "CCBB",
+        "CCBC",
+        "CCBD",
+        "CCBE",
+        "CCBG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CCBG",
+      "root": "通用技能（怎么做）",
+      "domain": "材料处理",
+      "group": "调制及加工",
+      "function": "装饰及出品摆放",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CCBG-001",
+      "related_candidates": [
+        "CCBA",
+        "CCBB",
+        "CCBC",
+        "CCBD",
+        "CCBE",
+        "CCBF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CDAA",
+      "root": "通用技能（怎么做）",
+      "domain": "卫生与维护",
+      "group": "湿区作业",
+      "function": "安全开关水龙头和喷头",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CDAA-001",
+      "related_candidates": [
+        "CDAB",
+        "CDAC",
+        "CDAD",
+        "CDAE",
+        "CDAF",
+        "CDAG",
+        "CDAH",
+        "CDAI",
+        "CDAJ",
+        "CDAK",
+        "CDAL"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CDAB",
+      "root": "通用技能（怎么做）",
+      "domain": "卫生与维护",
+      "group": "湿区作业",
+      "function": "刷洗与接触力控制",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CDAB-001",
+      "related_candidates": [
+        "CDAA",
+        "CDAC",
+        "CDAD",
+        "CDAE",
+        "CDAF",
+        "CDAG",
+        "CDAH",
+        "CDAI",
+        "CDAJ",
+        "CDAK",
+        "CDAL"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CDAC",
+      "root": "通用技能（怎么做）",
+      "domain": "卫生与维护",
+      "group": "湿区作业",
+      "function": "清洁覆盖路径及边角擦拭",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CDAC-001",
+      "related_candidates": [
+        "CDAA",
+        "CDAB",
+        "CDAD",
+        "CDAE",
+        "CDAF",
+        "CDAG",
+        "CDAH",
+        "CDAI",
+        "CDAJ",
+        "CDAK",
+        "CDAL"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CDAD",
+      "root": "通用技能（怎么做）",
+      "domain": "卫生与维护",
+      "group": "湿区作业",
+      "function": "冲洗及固液分离",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CDAD-001",
+      "related_candidates": [
+        "CDAA",
+        "CDAB",
+        "CDAC",
+        "CDAE",
+        "CDAF",
+        "CDAG",
+        "CDAH",
+        "CDAI",
+        "CDAJ",
+        "CDAK",
+        "CDAL"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CDAE",
+      "root": "通用技能（怎么做）",
+      "domain": "卫生与维护",
+      "group": "湿区作业",
+      "function": "消毒剂定量和接触计时",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CDAE-001",
+      "related_candidates": [
+        "CDAA",
+        "CDAB",
+        "CDAC",
+        "CDAD",
+        "CDAF",
+        "CDAG",
+        "CDAH",
+        "CDAI",
+        "CDAJ",
+        "CDAK",
+        "CDAL"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CDAF",
+      "root": "通用技能（怎么做）",
+      "domain": "卫生与维护",
+      "group": "湿区作业",
+      "function": "干燥抛光及杯具检测",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CDAF-001",
+      "related_candidates": [
+        "CDAA",
+        "CDAB",
+        "CDAC",
+        "CDAD",
+        "CDAE",
+        "CDAG",
+        "CDAH",
+        "CDAI",
+        "CDAJ",
+        "CDAK",
+        "CDAL"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CDAG",
+      "root": "通用技能（怎么做）",
+      "domain": "卫生与维护",
+      "group": "湿区作业",
+      "function": "排水滤网更换和疏堵（授权）",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CDAG-001",
+      "related_candidates": [
+        "CDAA",
+        "CDAB",
+        "CDAC",
+        "CDAD",
+        "CDAE",
+        "CDAF",
+        "CDAH",
+        "CDAI",
+        "CDAJ",
+        "CDAK",
+        "CDAL"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CDAH",
+      "root": "通用技能（怎么做）",
+      "domain": "卫生与维护",
+      "group": "湿区作业",
+      "function": "污水容器搬运及正确排放",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CDAH-001",
+      "related_candidates": [
+        "CDAA",
+        "CDAB",
+        "CDAC",
+        "CDAD",
+        "CDAE",
+        "CDAF",
+        "CDAG",
+        "CDAI",
+        "CDAJ",
+        "CDAK",
+        "CDAL"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CDAI",
+      "root": "通用技能（怎么做）",
+      "domain": "卫生与维护",
+      "group": "湿区作业",
+      "function": "布草浸泡冲洗拧干晾挂",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CDAI-001",
+      "related_candidates": [
+        "CDAA",
+        "CDAB",
+        "CDAC",
+        "CDAD",
+        "CDAE",
+        "CDAF",
+        "CDAG",
+        "CDAH",
+        "CDAJ",
+        "CDAK",
+        "CDAL"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CDAJ",
+      "root": "通用技能（怎么做）",
+      "domain": "卫生与维护",
+      "group": "湿区作业",
+      "function": "垃圾袋装卸打包",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CDAJ-001",
+      "related_candidates": [
+        "CDAA",
+        "CDAB",
+        "CDAC",
+        "CDAD",
+        "CDAE",
+        "CDAF",
+        "CDAG",
+        "CDAH",
+        "CDAI",
+        "CDAK",
+        "CDAL"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CDAK",
+      "root": "通用技能（怎么做）",
+      "domain": "卫生与维护",
+      "group": "湿区作业",
+      "function": "地面清洁及积水处理",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CDAK-001",
+      "related_candidates": [
+        "CDAA",
+        "CDAB",
+        "CDAC",
+        "CDAD",
+        "CDAE",
+        "CDAF",
+        "CDAG",
+        "CDAH",
+        "CDAI",
+        "CDAJ",
+        "CDAL"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CDAL",
+      "root": "通用技能（怎么做）",
+      "domain": "卫生与维护",
+      "group": "湿区作业",
+      "function": "执行主体末端清洁消毒",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CDAL-001",
+      "related_candidates": [
+        "CDAA",
+        "CDAB",
+        "CDAC",
+        "CDAD",
+        "CDAE",
+        "CDAF",
+        "CDAG",
+        "CDAH",
+        "CDAI",
+        "CDAJ",
+        "CDAK"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CDBA",
+      "root": "通用技能（怎么做）",
+      "domain": "卫生与维护",
+      "group": "湿区专用能力",
+      "function": "防止水流冲倒杯具及飞溅",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CDBA-001",
+      "related_candidates": [
+        "CDBB",
+        "CDBC",
+        "CDBD",
+        "CDBE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CDBB",
+      "root": "通用技能（怎么做）",
+      "domain": "卫生与维护",
+      "group": "湿区专用能力",
+      "function": "检测进水与排水不平衡",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CDBB-001",
+      "related_candidates": [
+        "CDBA",
+        "CDBC",
+        "CDBD",
+        "CDBE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CDBC",
+      "root": "通用技能（怎么做）",
+      "domain": "卫生与维护",
+      "group": "湿区专用能力",
+      "function": "测量水箱剩余安全容量",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CDBC-001",
+      "related_candidates": [
+        "CDBA",
+        "CDBB",
+        "CDBD",
+        "CDBE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CDBD",
+      "root": "通用技能（怎么做）",
+      "domain": "卫生与维护",
+      "group": "湿区专用能力",
+      "function": "闭合阀门并核验水流停止",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CDBD-001",
+      "related_candidates": [
+        "CDBA",
+        "CDBB",
+        "CDBC",
+        "CDBE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CDBE",
+      "root": "通用技能（怎么做）",
+      "domain": "卫生与维护",
+      "group": "湿区专用能力",
+      "function": "干湿区进出及工具去污确认",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CDBE-001",
+      "related_candidates": [
+        "CDBA",
+        "CDBB",
+        "CDBC",
+        "CDBD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CEAA",
+      "root": "通用技能（怎么做）",
+      "domain": "交互与接口",
+      "group": "设备与人员",
+      "function": "通过批准API或实体开关控制设备",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CEAA-001",
+      "related_candidates": [
+        "CEAB",
+        "CEAC",
+        "CEAD",
+        "CEAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CEAB",
+      "root": "通用技能（怎么做）",
+      "domain": "交互与接口",
+      "group": "设备与人员",
+      "function": "订单及支付接口调用",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CEAB-001",
+      "related_candidates": [
+        "CEAA",
+        "CEAC",
+        "CEAD",
+        "CEAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CEAC",
+      "root": "通用技能（怎么做）",
+      "domain": "交互与接口",
+      "group": "设备与人员",
+      "function": "人机对话与任务确认",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CEAC-001",
+      "related_candidates": [
+        "CEAA",
+        "CEAB",
+        "CEAD",
+        "CEAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CEAD",
+      "root": "通用技能（怎么做）",
+      "domain": "交互与接口",
+      "group": "设备与人员",
+      "function": "标签系统库存与配方接口",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CEAD-001",
+      "related_candidates": [
+        "CEAA",
+        "CEAB",
+        "CEAC",
+        "CEAE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CEAE",
+      "root": "通用技能（怎么做）",
+      "domain": "交互与接口",
+      "group": "设备与人员",
+      "function": "远程协作及人工接管",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CEAE-001",
+      "related_candidates": [
+        "CEAA",
+        "CEAB",
+        "CEAC",
+        "CEAD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CECA",
+      "root": "通用技能（怎么做）",
+      "domain": "交互与接口",
+      "group": "人机业务端",
+      "function": "测量音量并调节指定设备",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CECA-001",
+      "related_candidates": [
+        "CECB",
+        "CECC",
+        "CECD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CECB",
+      "root": "通用技能（怎么做）",
+      "domain": "交互与接口",
+      "group": "人机业务端",
+      "function": "读取平台交易结果与幂等查询",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CECB-001",
+      "related_candidates": [
+        "CECA",
+        "CECC",
+        "CECD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CECC",
+      "root": "通用技能（怎么做）",
+      "domain": "交互与接口",
+      "group": "人机业务端",
+      "function": "生成可审核照片和异常记录",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CECC-001",
+      "related_candidates": [
+        "CECA",
+        "CECB",
+        "CECD"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CECD",
+      "root": "通用技能（怎么做）",
+      "domain": "交互与接口",
+      "group": "人机业务端",
+      "function": "通过批准接口确认签到及信息实际送达",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CECD-001",
+      "related_candidates": [
+        "CECA",
+        "CECB",
+        "CECC"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CFAA",
+      "root": "通用技能（怎么做）",
+      "domain": "控制与学习",
+      "group": "运动与策略",
+      "function": "逆运动学及运动轨迹规划",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CFAA-001",
+      "related_candidates": [
+        "CFAB",
+        "CFAC",
+        "CFAD",
+        "CFAE",
+        "CFAF",
+        "CFAG",
+        "CFAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CFAB",
+      "root": "通用技能（怎么做）",
+      "domain": "控制与学习",
+      "group": "运动与策略",
+      "function": "碰撞检查及安全工作空间",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CFAB-001",
+      "related_candidates": [
+        "CFAA",
+        "CFAC",
+        "CFAD",
+        "CFAE",
+        "CFAF",
+        "CFAG",
+        "CFAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CFAC",
+      "root": "通用技能（怎么做）",
+      "domain": "控制与学习",
+      "group": "运动与策略",
+      "function": "力位混合柔顺控制",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CFAC-001",
+      "related_candidates": [
+        "CFAA",
+        "CFAB",
+        "CFAD",
+        "CFAE",
+        "CFAF",
+        "CFAG",
+        "CFAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CFAD",
+      "root": "通用技能（怎么做）",
+      "domain": "控制与学习",
+      "group": "运动与策略",
+      "function": "PID或MPC闭环控制",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CFAD-001",
+      "related_candidates": [
+        "CFAA",
+        "CFAB",
+        "CFAC",
+        "CFAE",
+        "CFAF",
+        "CFAG",
+        "CFAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CFAE",
+      "root": "通用技能（怎么做）",
+      "domain": "控制与学习",
+      "group": "运动与策略",
+      "function": "示范采集与模仿学习",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CFAE-001",
+      "related_candidates": [
+        "CFAA",
+        "CFAB",
+        "CFAC",
+        "CFAD",
+        "CFAF",
+        "CFAG",
+        "CFAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CFAF",
+      "root": "通用技能（怎么做）",
+      "domain": "控制与学习",
+      "group": "运动与策略",
+      "function": "视觉语言动作模型技能执行",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CFAF-001",
+      "related_candidates": [
+        "CFAA",
+        "CFAB",
+        "CFAC",
+        "CFAD",
+        "CFAE",
+        "CFAG",
+        "CFAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CFAG",
+      "root": "通用技能（怎么做）",
+      "domain": "控制与学习",
+      "group": "运动与策略",
+      "function": "仿真模型与Sim2Real校准",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CFAG-001",
+      "related_candidates": [
+        "CFAA",
+        "CFAB",
+        "CFAC",
+        "CFAD",
+        "CFAE",
+        "CFAF",
+        "CFAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "CFAH",
+      "root": "通用技能（怎么做）",
+      "domain": "控制与学习",
+      "group": "运动与策略",
+      "function": "策略不确定性检测",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-CFAH-001",
+      "related_candidates": [
+        "CFAA",
+        "CFAB",
+        "CFAC",
+        "CFAD",
+        "CFAE",
+        "CFAF",
+        "CFAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DAAA",
+      "root": "控制与验证（如何确保）",
+      "domain": "任务系统",
+      "group": "语义编排",
+      "function": "任务语义及原子技能契约",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DAAA-001",
+      "related_candidates": [
+        "DAAB",
+        "DAAC",
+        "DAAD",
+        "DAAE",
+        "DAAF",
+        "DAAG",
+        "DAAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DAAB",
+      "root": "控制与验证（如何确保）",
+      "domain": "任务系统",
+      "group": "语义编排",
+      "function": "任务前后置条件与依赖图",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DAAB-001",
+      "related_candidates": [
+        "DAAA",
+        "DAAC",
+        "DAAD",
+        "DAAE",
+        "DAAF",
+        "DAAG",
+        "DAAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DAAC",
+      "root": "控制与验证（如何确保）",
+      "domain": "任务系统",
+      "group": "语义编排",
+      "function": "配方与任务版本锁定",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DAAC-001",
+      "related_candidates": [
+        "DAAA",
+        "DAAB",
+        "DAAD",
+        "DAAE",
+        "DAAF",
+        "DAAG",
+        "DAAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DAAD",
+      "root": "控制与验证（如何确保）",
+      "domain": "任务系统",
+      "group": "语义编排",
+      "function": "任务与运动联合规划",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DAAD-001",
+      "related_candidates": [
+        "DAAA",
+        "DAAB",
+        "DAAC",
+        "DAAE",
+        "DAAF",
+        "DAAG",
+        "DAAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DAAE",
+      "root": "控制与验证（如何确保）",
+      "domain": "任务系统",
+      "group": "语义编排",
+      "function": "时限及资源约束调度",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DAAE-001",
+      "related_candidates": [
+        "DAAA",
+        "DAAB",
+        "DAAC",
+        "DAAD",
+        "DAAF",
+        "DAAG",
+        "DAAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DAAF",
+      "root": "控制与验证（如何确保）",
+      "domain": "任务系统",
+      "group": "语义编排",
+      "function": "并发任务锁与净污隔离",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DAAF-001",
+      "related_candidates": [
+        "DAAA",
+        "DAAB",
+        "DAAC",
+        "DAAD",
+        "DAAE",
+        "DAAG",
+        "DAAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DAAG",
+      "root": "控制与验证（如何确保）",
+      "domain": "任务系统",
+      "group": "语义编排",
+      "function": "状态机或行为树执行",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DAAG-001",
+      "related_candidates": [
+        "DAAA",
+        "DAAB",
+        "DAAC",
+        "DAAD",
+        "DAAE",
+        "DAAF",
+        "DAAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DAAH",
+      "root": "控制与验证（如何确保）",
+      "domain": "任务系统",
+      "group": "语义编排",
+      "function": "失败诊断有限重试与替代方案",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DAAH-001",
+      "related_candidates": [
+        "DAAA",
+        "DAAB",
+        "DAAC",
+        "DAAD",
+        "DAAE",
+        "DAAF",
+        "DAAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DBAA",
+      "root": "控制与验证（如何确保）",
+      "domain": "跨厂商系统",
+      "group": "接入与能力",
+      "function": "机器人能力档案及工作空间",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DBAA-001",
+      "related_candidates": [
+        "DBAB",
+        "DBAC",
+        "DBAD",
+        "DBAE",
+        "DBAF",
+        "DBAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DBAB",
+      "root": "控制与验证（如何确保）",
+      "domain": "跨厂商系统",
+      "group": "接入与能力",
+      "function": "厂商SDK或ROS适配器",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DBAB-001",
+      "related_candidates": [
+        "DBAA",
+        "DBAC",
+        "DBAD",
+        "DBAE",
+        "DBAF",
+        "DBAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DBAC",
+      "root": "控制与验证（如何确保）",
+      "domain": "跨厂商系统",
+      "group": "接入与能力",
+      "function": "设备IoT适配及授权发现",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DBAC-001",
+      "related_candidates": [
+        "DBAA",
+        "DBAB",
+        "DBAD",
+        "DBAE",
+        "DBAF",
+        "DBAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DBAD",
+      "root": "控制与验证（如何确保）",
+      "domain": "跨厂商系统",
+      "group": "接入与能力",
+      "function": "坐标单位时间与通信契约",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DBAD-001",
+      "related_candidates": [
+        "DBAA",
+        "DBAB",
+        "DBAC",
+        "DBAE",
+        "DBAF",
+        "DBAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DBAE",
+      "root": "控制与验证（如何确保）",
+      "domain": "跨厂商系统",
+      "group": "接入与能力",
+      "function": "能力协商及不可执行拒绝",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DBAE-001",
+      "related_candidates": [
+        "DBAA",
+        "DBAB",
+        "DBAC",
+        "DBAD",
+        "DBAF",
+        "DBAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DBAF",
+      "root": "控制与验证（如何确保）",
+      "domain": "跨厂商系统",
+      "group": "接入与能力",
+      "function": "跨本体技能重定向与校准",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DBAF-001",
+      "related_candidates": [
+        "DBAA",
+        "DBAB",
+        "DBAC",
+        "DBAD",
+        "DBAE",
+        "DBAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DBAG",
+      "root": "控制与验证（如何确保）",
+      "domain": "跨厂商系统",
+      "group": "接入与能力",
+      "function": "跨品牌基准测试及回归",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DBAG-001",
+      "related_candidates": [
+        "DBAA",
+        "DBAB",
+        "DBAC",
+        "DBAD",
+        "DBAE",
+        "DBAF"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DCAA",
+      "root": "控制与验证（如何确保）",
+      "domain": "安全系统",
+      "group": "独立防护",
+      "function": "急停和安全控制独立于AI",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DCAA-001",
+      "related_candidates": [
+        "DCAB",
+        "DCAC",
+        "DCAD",
+        "DCAE",
+        "DCAF",
+        "DCAG",
+        "DCAH",
+        "DCAI",
+        "DCAJ"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DCAB",
+      "root": "控制与验证（如何确保）",
+      "domain": "安全系统",
+      "group": "独立防护",
+      "function": "碰撞限力及人员安全区域",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DCAB-001",
+      "related_candidates": [
+        "DCAA",
+        "DCAC",
+        "DCAD",
+        "DCAE",
+        "DCAF",
+        "DCAG",
+        "DCAH",
+        "DCAI",
+        "DCAJ"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DCAC",
+      "root": "控制与验证（如何确保）",
+      "domain": "安全系统",
+      "group": "独立防护",
+      "function": "湿区防护等级和耐腐蚀审查",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DCAC-001",
+      "related_candidates": [
+        "DCAA",
+        "DCAB",
+        "DCAD",
+        "DCAE",
+        "DCAF",
+        "DCAG",
+        "DCAH",
+        "DCAI",
+        "DCAJ"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DCAD",
+      "root": "控制与验证（如何确保）",
+      "domain": "安全系统",
+      "group": "独立防护",
+      "function": "漏水与独立关水及排水保护",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DCAD-001",
+      "related_candidates": [
+        "DCAA",
+        "DCAB",
+        "DCAC",
+        "DCAE",
+        "DCAF",
+        "DCAG",
+        "DCAH",
+        "DCAI",
+        "DCAJ"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DCAE",
+      "root": "控制与验证（如何确保）",
+      "domain": "安全系统",
+      "group": "独立防护",
+      "function": "电气隔离及常电保护",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DCAE-001",
+      "related_candidates": [
+        "DCAA",
+        "DCAB",
+        "DCAC",
+        "DCAD",
+        "DCAF",
+        "DCAG",
+        "DCAH",
+        "DCAI",
+        "DCAJ"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DCAF",
+      "root": "控制与验证（如何确保）",
+      "domain": "安全系统",
+      "group": "独立防护",
+      "function": "热源压力气体及火灾风险",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DCAF-001",
+      "related_candidates": [
+        "DCAA",
+        "DCAB",
+        "DCAC",
+        "DCAD",
+        "DCAE",
+        "DCAG",
+        "DCAH",
+        "DCAI",
+        "DCAJ"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DCAG",
+      "root": "控制与验证（如何确保）",
+      "domain": "安全系统",
+      "group": "独立防护",
+      "function": "食品接触材料及消毒合规",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DCAG-001",
+      "related_candidates": [
+        "DCAA",
+        "DCAB",
+        "DCAC",
+        "DCAD",
+        "DCAE",
+        "DCAF",
+        "DCAH",
+        "DCAI",
+        "DCAJ"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DCAH",
+      "root": "控制与验证（如何确保）",
+      "domain": "安全系统",
+      "group": "独立防护",
+      "function": "危险设备权限与维护锁定",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DCAH-001",
+      "related_candidates": [
+        "DCAA",
+        "DCAB",
+        "DCAC",
+        "DCAD",
+        "DCAE",
+        "DCAF",
+        "DCAG",
+        "DCAI",
+        "DCAJ"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DCAI",
+      "root": "控制与验证（如何确保）",
+      "domain": "安全系统",
+      "group": "独立防护",
+      "function": "未成年人醉酒急症人工接管",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DCAI-001",
+      "related_candidates": [
+        "DCAA",
+        "DCAB",
+        "DCAC",
+        "DCAD",
+        "DCAE",
+        "DCAF",
+        "DCAG",
+        "DCAH",
+        "DCAJ"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DCAJ",
+      "root": "控制与验证（如何确保）",
+      "domain": "安全系统",
+      "group": "独立防护",
+      "function": "隐私最小化及授权访问",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DCAJ-001",
+      "related_candidates": [
+        "DCAA",
+        "DCAB",
+        "DCAC",
+        "DCAD",
+        "DCAE",
+        "DCAF",
+        "DCAG",
+        "DCAH",
+        "DCAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DCEA",
+      "root": "控制与验证（如何确保）",
+      "domain": "安全系统",
+      "group": "部署与防护验证",
+      "function": "独立检测阀门未闭及自动切断测试",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DCEA-001",
+      "related_candidates": [
+        "DCEB",
+        "DCEC",
+        "DCED",
+        "DCEE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DCEB",
+      "root": "控制与验证（如何确保）",
+      "domain": "安全系统",
+      "group": "部署与防护验证",
+      "function": "断网断电安全状态与失效关闭验证",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DCEB-001",
+      "related_candidates": [
+        "DCEA",
+        "DCEC",
+        "DCED",
+        "DCEE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DCEC",
+      "root": "控制与验证（如何确保）",
+      "domain": "安全系统",
+      "group": "部署与防护验证",
+      "function": "液体污染和玻璃污染隔离验证",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DCEC-001",
+      "related_candidates": [
+        "DCEA",
+        "DCEB",
+        "DCED",
+        "DCEE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DCED",
+      "root": "控制与验证（如何确保）",
+      "domain": "安全系统",
+      "group": "部署与防护验证",
+      "function": "安全离店与紧急疏散联动验证",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DCED-001",
+      "related_candidates": [
+        "DCEA",
+        "DCEB",
+        "DCEC",
+        "DCEE"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DCEE",
+      "root": "控制与验证（如何确保）",
+      "domain": "安全系统",
+      "group": "部署与防护验证",
+      "function": "风险评估及许可边界记录",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DCEE-001",
+      "related_candidates": [
+        "DCEA",
+        "DCEB",
+        "DCEC",
+        "DCED"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DDAA",
+      "root": "控制与验证（如何确保）",
+      "domain": "质量与证据",
+      "group": "结果验证",
+      "function": "身份批次及效期独立核验",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DDAA-001",
+      "related_candidates": [
+        "DDAB",
+        "DDAC",
+        "DDAD",
+        "DDAE",
+        "DDAF",
+        "DDAG",
+        "DDAH",
+        "DDAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DDAB",
+      "root": "控制与验证（如何确保）",
+      "domain": "质量与证据",
+      "group": "结果验证",
+      "function": "计量误差与设备校准验收",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DDAB-001",
+      "related_candidates": [
+        "DDAA",
+        "DDAC",
+        "DDAD",
+        "DDAE",
+        "DDAF",
+        "DDAG",
+        "DDAH",
+        "DDAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DDAC",
+      "root": "控制与验证（如何确保）",
+      "domain": "质量与证据",
+      "group": "结果验证",
+      "function": "杯具清洗消毒过程及净区验证",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DDAC-001",
+      "related_candidates": [
+        "DDAA",
+        "DDAB",
+        "DDAD",
+        "DDAE",
+        "DDAF",
+        "DDAG",
+        "DDAH",
+        "DDAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DDAD",
+      "root": "控制与验证（如何确保）",
+      "domain": "质量与证据",
+      "group": "结果验证",
+      "function": "出品订单匹配及质量验收",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DDAD-001",
+      "related_candidates": [
+        "DDAA",
+        "DDAB",
+        "DDAC",
+        "DDAE",
+        "DDAF",
+        "DDAG",
+        "DDAH",
+        "DDAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DDAE",
+      "root": "控制与验证（如何确保）",
+      "domain": "质量与证据",
+      "group": "结果验证",
+      "function": "物品归位及空间状态验证",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DDAE-001",
+      "related_candidates": [
+        "DDAA",
+        "DDAB",
+        "DDAC",
+        "DDAD",
+        "DDAF",
+        "DDAG",
+        "DDAH",
+        "DDAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DDAF",
+      "root": "控制与验证（如何确保）",
+      "domain": "质量与证据",
+      "group": "结果验证",
+      "function": "水路和电源终检验证",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DDAF-001",
+      "related_candidates": [
+        "DDAA",
+        "DDAB",
+        "DDAC",
+        "DDAD",
+        "DDAE",
+        "DDAG",
+        "DDAH",
+        "DDAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DDAG",
+      "root": "控制与验证（如何确保）",
+      "domain": "质量与证据",
+      "group": "结果验证",
+      "function": "人员清场锁门实际验证",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DDAG-001",
+      "related_candidates": [
+        "DDAA",
+        "DDAB",
+        "DDAC",
+        "DDAD",
+        "DDAE",
+        "DDAF",
+        "DDAH",
+        "DDAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DDAH",
+      "root": "控制与验证（如何确保）",
+      "domain": "质量与证据",
+      "group": "结果验证",
+      "function": "交易及发送结果确认",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DDAH-001",
+      "related_candidates": [
+        "DDAA",
+        "DDAB",
+        "DDAC",
+        "DDAD",
+        "DDAE",
+        "DDAF",
+        "DDAG",
+        "DDAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DDAI",
+      "root": "控制与验证（如何确保）",
+      "domain": "质量与证据",
+      "group": "结果验证",
+      "function": "异常批次隔离及复验放行",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DDAI-001",
+      "related_candidates": [
+        "DDAA",
+        "DDAB",
+        "DDAC",
+        "DDAD",
+        "DDAE",
+        "DDAF",
+        "DDAG",
+        "DDAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DEAA",
+      "root": "控制与验证（如何确保）",
+      "domain": "数据与研发",
+      "group": "数据资产",
+      "function": "物品位置及关系主数据",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DEAA-001",
+      "related_candidates": [
+        "DEAB",
+        "DEAC",
+        "DEAD",
+        "DEAE",
+        "DEAF",
+        "DEAG",
+        "DEAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DEAB",
+      "root": "控制与验证（如何确保）",
+      "domain": "数据与研发",
+      "group": "数据资产",
+      "function": "实时观测及状态不确定性",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DEAB-001",
+      "related_candidates": [
+        "DEAA",
+        "DEAC",
+        "DEAD",
+        "DEAE",
+        "DEAF",
+        "DEAG",
+        "DEAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DEAC",
+      "root": "控制与验证（如何确保）",
+      "domain": "数据与研发",
+      "group": "数据资产",
+      "function": "事件审计及可追溯日志",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DEAC-001",
+      "related_candidates": [
+        "DEAA",
+        "DEAB",
+        "DEAD",
+        "DEAE",
+        "DEAF",
+        "DEAG",
+        "DEAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DEAD",
+      "root": "控制与验证（如何确保）",
+      "domain": "数据与研发",
+      "group": "数据资产",
+      "function": "任务API权限与幂等",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DEAD-001",
+      "related_candidates": [
+        "DEAA",
+        "DEAB",
+        "DEAC",
+        "DEAE",
+        "DEAF",
+        "DEAG",
+        "DEAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DEAE",
+      "root": "控制与验证（如何确保）",
+      "domain": "数据与研发",
+      "group": "数据资产",
+      "function": "本地离线同步和恢复",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DEAE-001",
+      "related_candidates": [
+        "DEAA",
+        "DEAB",
+        "DEAC",
+        "DEAD",
+        "DEAF",
+        "DEAG",
+        "DEAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DEAF",
+      "root": "控制与验证（如何确保）",
+      "domain": "数据与研发",
+      "group": "数据资产",
+      "function": "示范及失败数据采集治理",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DEAF-001",
+      "related_candidates": [
+        "DEAA",
+        "DEAB",
+        "DEAC",
+        "DEAD",
+        "DEAE",
+        "DEAG",
+        "DEAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DEAG",
+      "root": "控制与验证（如何确保）",
+      "domain": "数据与研发",
+      "group": "数据资产",
+      "function": "数字孪生及仿真场景管理",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DEAG-001",
+      "related_candidates": [
+        "DEAA",
+        "DEAB",
+        "DEAC",
+        "DEAD",
+        "DEAE",
+        "DEAF",
+        "DEAH"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DEAH",
+      "root": "控制与验证（如何确保）",
+      "domain": "数据与研发",
+      "group": "数据资产",
+      "function": "算法候选许可证版本和来源",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DEAH-001",
+      "related_candidates": [
+        "DEAA",
+        "DEAB",
+        "DEAC",
+        "DEAD",
+        "DEAE",
+        "DEAF",
+        "DEAG"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DFAA",
+      "root": "控制与验证（如何确保）",
+      "domain": "验证与交付",
+      "group": "工程化与壁垒",
+      "function": "测试用例及边界条件",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DFAA-001",
+      "related_candidates": [
+        "DFAB",
+        "DFAC",
+        "DFAD",
+        "DFAE",
+        "DFAF",
+        "DFAG",
+        "DFAH",
+        "DFAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DFAB",
+      "root": "控制与验证（如何确保）",
+      "domain": "验证与交付",
+      "group": "工程化与壁垒",
+      "function": "故障注入及安全恢复测试",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DFAB-001",
+      "related_candidates": [
+        "DFAA",
+        "DFAC",
+        "DFAD",
+        "DFAE",
+        "DFAF",
+        "DFAG",
+        "DFAH",
+        "DFAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DFAC",
+      "root": "控制与验证（如何确保）",
+      "domain": "验证与交付",
+      "group": "工程化与壁垒",
+      "function": "计量与卫生基准及重复试验",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DFAC-001",
+      "related_candidates": [
+        "DFAA",
+        "DFAB",
+        "DFAD",
+        "DFAE",
+        "DFAF",
+        "DFAG",
+        "DFAH",
+        "DFAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DFAD",
+      "root": "控制与验证（如何确保）",
+      "domain": "验证与交付",
+      "group": "工程化与壁垒",
+      "function": "完整班次回归验证",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DFAD-001",
+      "related_candidates": [
+        "DFAA",
+        "DFAB",
+        "DFAC",
+        "DFAE",
+        "DFAF",
+        "DFAG",
+        "DFAH",
+        "DFAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DFAE",
+      "root": "控制与验证（如何确保）",
+      "domain": "验证与交付",
+      "group": "工程化与壁垒",
+      "function": "跨门店跨厂商迁移成本测量",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DFAE-001",
+      "related_candidates": [
+        "DFAA",
+        "DFAB",
+        "DFAC",
+        "DFAD",
+        "DFAF",
+        "DFAG",
+        "DFAH",
+        "DFAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DFAF",
+      "root": "控制与验证（如何确保）",
+      "domain": "验证与交付",
+      "group": "工程化与壁垒",
+      "function": "真实人工干预与经济性评估",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DFAF-001",
+      "related_candidates": [
+        "DFAA",
+        "DFAB",
+        "DFAC",
+        "DFAD",
+        "DFAE",
+        "DFAG",
+        "DFAH",
+        "DFAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DFAG",
+      "root": "控制与验证（如何确保）",
+      "domain": "验证与交付",
+      "group": "工程化与壁垒",
+      "function": "软件版本发布回滚及维护",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DFAG-001",
+      "related_candidates": [
+        "DFAA",
+        "DFAB",
+        "DFAC",
+        "DFAD",
+        "DFAE",
+        "DFAF",
+        "DFAH",
+        "DFAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DFAH",
+      "root": "控制与验证（如何确保）",
+      "domain": "验证与交付",
+      "group": "工程化与壁垒",
+      "function": "知识产权现有技术与商业秘密审查",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DFAH-001",
+      "related_candidates": [
+        "DFAA",
+        "DFAB",
+        "DFAC",
+        "DFAD",
+        "DFAE",
+        "DFAF",
+        "DFAG",
+        "DFAI"
+      ],
+      "relationship_level": "candidate_only"
+    },
+    {
+      "code": "DFAI",
+      "root": "控制与验证（如何确保）",
+      "domain": "验证与交付",
+      "group": "工程化与壁垒",
+      "function": "数据权利与隐私审查",
+      "baseline_evidence_level": "R0",
+      "baseline_test_id": "TEST-DFAI-001",
+      "related_candidates": [
+        "DFAA",
+        "DFAB",
+        "DFAC",
+        "DFAD",
+        "DFAE",
+        "DFAF",
+        "DFAG",
+        "DFAH"
+      ],
+      "relationship_level": "candidate_only"
+    }
+  ]
+}
