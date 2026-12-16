@@ -1,0 +1,16 @@
+test_synthetic_structure_only (test_release_evidence.Test.test_synthetic_structure_only) ... ok
+test_template_blocks (test_release_evidence.Test.test_template_blocks) ... ok
+test_attachment (test_web_release_gate.Test.test_attachment) ... ok
+test_bad_wasm (test_web_release_gate.Test.test_bad_wasm) ... ok
+test_crossorigin (test_web_release_gate.Test.test_crossorigin) ... ok
+test_false_mime (test_web_release_gate.Test.test_false_mime) ... ok
+test_insecure_production (test_web_release_gate.Test.test_insecure_production) ... ok
+test_module_html (test_web_release_gate.Test.test_module_html) ... ok
+test_ok (test_web_release_gate.Test.test_ok) ... ok
+test_redirect (test_web_release_gate.Test.test_redirect) ... ok
+test_text (test_web_release_gate.Test.test_text) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.585s
+
+OK
