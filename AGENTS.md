@@ -13,3 +13,7 @@
 - 所有研究先读取远端HEAD、dictionary/public-v3.2-index.json、research/restore-manifest.json、research/upstream-catalog.json与恢复后的原历史。禁止建立竞争主树或重号。
 - 每个聊天使用独立分支及PR；每轮按永久ID追加候选/证据/测试记录，唯一增量ID与源commit；不得强推或覆盖并行结果。原件恢复优先，出现冲突并行保留、比较、独立复核。
 - 证据等级R0–R8以实测区分。历史统计与当前远端实测分别列；每小时汇报新增节点、失败、实际commit/PR和待同步缺口。公开仓库仅发布获授权、脱敏技术内容，不公开内部SOP、真实库存配方、凭据、个人信息或受限源码。
+
+## 增量提交基础设施
+
+所有人及AI先阅读 [docs/TEAM_HANDBOOK.md](docs/TEAM_HANDBOOK.md)，遵循 [contracts/contribution.schema.json](contracts/contribution.schema.json) 与 [research/templates/contribution.json](research/templates/contribution.json)，每条记录保存到 research/contributions/<NODE>/<RECORD>.json，代码独立于记录。运行 python3 scripts/validate_rtp.py，报告实测结果及PR/commit。历史记录不得覆盖；原词典不得变更。CI结构通过不代表实体或独立验收。管理员尚须实际配置分支保护及真实CODEOWNERS。
