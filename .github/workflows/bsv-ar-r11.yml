@@ -23,6 +23,7 @@ jobs:
           mkdir -p "$RUNNER_TEMP/ar-r11/bsv1-bridge"
           for r in r5 r6 r7 r8 r9 r11; do cp -a 'research/workspace/CAAA/p35-ar-qr-p2/'"$r"/. "$RUNNER_TEMP/ar-r11/"; done
           cp -a 'research/workspace/CAAA/p35-ar-qr-p2/r10/.' "$RUNNER_TEMP/ar-r11/bsv1-bridge/"
+          cp "$RUNNER_TEMP/ar-r11/tools/"{p3,sign_snapshot,sign_p3_snapshot}.py "$RUNNER_TEMP/ar-r11/bsv1-bridge/tools/"
       - name: Install test dependencies
         run: python -m pip install qrcode Pillow cryptography opencv-python-headless numpy playwright
       - name: Verify decoder and all data/QR regressions
