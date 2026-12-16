@@ -1,5 +1,5 @@
 """QR-P3 additive adapter. No issuance, no database writes, no production activation."""
-from datetime import datetime
+from datetime import datetime, timezone
 from uuid import UUID
 import qrcode
 from qrcode.util import QRData, MODE_ALPHA_NUM
@@ -11,7 +11,10 @@ def seconds(value):
     dt = datetime.fromisoformat(value)
     if dt.tzinfo is None or dt.microsecond:
         raise ValueError('timezone and exact seconds required')
-    return int(dt.timestamp())
+    delta = dt.astimezone(timezone.utc) - datetime(1970,1,1,tzinfo=timezone.utc)
+    if delta.microseconds:
+        raise ValueError('UTC instant must be an exact second')
+    return delta.days*86400 + delta.seconds
 
 
 def token_from_record(record, mapping):
@@ -22,7 +25,7 @@ def token_from_record(record, mapping):
         raise ValueError('product conflict')
     if record['environment'] != 'demo':
         raise PermissionError('candidate does not authorize production issuance')
-    if record['revoked'] is not False or record['status'] == 'ENDED':
+    if record['revoked'] is not False or record['status'] not in ('ISSUED','FILLED','ATTACHED'):
         raise ValueError('inactive label')
     u = _uuid(UUID(record['label_uuid']).bytes)
     identity = 'T1:' + b32(u.bytes)
