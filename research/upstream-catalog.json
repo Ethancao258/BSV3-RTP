@@ -1,0 +1,579 @@
+{
+  "status": "PARTIAL_RECOVERY_REFERENCE_LIST",
+  "warning": "Prior task URL references recovered verbatim as normalized ASCII URLs; not the original 404 source records, not all verified or independently reproduced. No third-party source code vendored.",
+  "recovered_urls": [
+    {
+      "url": "https://arxiv.org/abs/2611.13818",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.29692",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://www.roboticsproceedings.org/rss22/p180.html",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://www.roboticsproceedings.org/rss22/p079.html",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://www.roboticsproceedings.org/rss22/p129.html",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://lis.csail.mit.edu/publications/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://air.tsinghua.edu.cn/info/1007/2566.htm",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://www.pi.website/blog",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://www.agibot.com/news/newsroom/post-133",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://www.nist.gov/el/intelligent-systems-division-73500/humanoid-robot-baseline-performance-benchmark",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://www.abb.com/global/en/areas/robotics/products/robots/articulated-robots/small-robots/irb-1200-hygienic",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://www.meiko.com/en-gb/meiko-experience/magazine/manual-vs-machine",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://shayfeng.github.io/TactileReflex/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41467-026-68753-1",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://publications.ri.cmu.edu/learning-contact-dynamics-for-robotic-manipulation-with-vibrotactile-sensing",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.02546",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://vis-tac-align.github.io/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://push-wiper.github.io/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.robot.2026.105733",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://april.eecs.umich.edu/papers/details.php?name=krogius2019iros",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://dspace.mit.edu/entities/publication/2540dea5-c925-439d-92ec-b78405cda4e1",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://proceedings.mlr.press/v306/zhou26e.html",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://messymem.github.io/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://research.nvidia.com/publication/2024-06_foundationpose-unified-6d-pose-estimation-and-tracking-novel-objects",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.01072",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://ref.gs1.org/epcis/AssociationEvent",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://www.herma.com/machines/products/automation-handling/labeling-cell-with-robotic-system/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/huggingface/lerobot",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://huggingface.co/docs/lerobot/main/act",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://huggingface.co/lerobot/smolvla_base",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/real-stanford/universal_manipulation_interface",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/Physical-Intelligence/openpi",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/PKU-SEC-Lab/EagleVLA-Edge",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15996",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://www.universal-robots.com/developer/hardware-and-motion/robot-motion-dh-parameters/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://control.ros.org/jazzy/doc/ros2_controllers/joint_trajectory_controller/doc/userdoc.html",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://moveit.github.io/moveit_task_constructor/tutorials/pick-and-place.html",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://force-policy.github.io/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/NVlabs/ASPIRE",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11430129/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/robocasa/robocasa",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/StanfordVL/BEHAVIOR-1K/blob/main/docs/challenge/dataset.md",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://jingyi-xiang.github.io/contactbench/index.html",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://umi-ft.github.io/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://rh20t.github.io/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://robin-lab.cs.utexas.edu/oopsieverse/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://esphome.io/components/api/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://www.mvtec.com/research-teaching/datasets/mvtec-ad-2",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://www.ti.com/tool/TIDA-00317",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://www.makrshakr.com/toni/features",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://www.motonrobotics.com/products/cocktail-robot",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/Dobot-Arm/TCP-IP-Python-V4",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/xArm-Developer/xArm-Python-SDK",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://www.jaka.com/docs/index.html",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/unitreerobotics/xr_teleoperate",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/limxdynamics/tron2_manipulation_controller",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/OpenHLM-project/OpenHLM",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://openhlm-project.github.io/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://hommi-robot.github.io/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://steadytray.github.io/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://huggingface.co/datasets/RoboChallenge/icra_wbc",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://huggingface.co/datasets/agibot-world/AgiBotWorld2026",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://umi-live.github.io/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://rekep-robot.github.io/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/PKU-EPIC/GAPartNet",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/Sirui-Xu/ULTRA",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://huggingface.co/datasets/omniretarget/OmniRetarget_Dataset",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://xiaohu-art.github.io/Weave/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.08389",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/dexsuite/dex-retargeting",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/NVIDIA/Isaac-GR00T/blob/main/gr00t/configs/data/embodiment_configs.py",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://robotic-vision-lab.github.io/reconvla/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://ref.gs1.org/standards/digital-link/uri-syntax/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/unitreerobotics/unitree_robotskills",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/unitreerobotics/unitree_robotskills/blob/main/skills/r1d-sandwich/README.md",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/AgibotTech/genie_sim",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://www.agibot.com/news/newsroom/post-131",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/limxdynamics/tron2_env",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/limxdynamics/limxdynamics",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/ROBOTIS-GIT",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://april.eecs.umich.edu/software/apriltag",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/AprilRobotics/apriltag",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://docs.openmv.io/v5.0.1/openmvcam/tutorial/image/decoding/qr-apriltag.html",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://developers.google.com/ml-kit/vision/barcode-scanning/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://developer.apple.com/videos/play/wwdc2021/10041/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/unitreerobotics/unitree_robotskills/blob/main/skills/g1d-r1d-navigation/README.md",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://github.com/yifeichen2024/G1_deploy",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://www.unitree.com/G1-D/",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://shop.unitree.com/products/unitree-g1",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://www.amazon.science/latest-news/how-amazon-robotics-is-working-on-new-ways-to-eliminate-the-need-for-barcodes",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/operations/10-years-of-amazon-robotics-how-robots-help-sort-packages-move-product-and-improve-safety",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://patents.google.com/patent/US9607285B1/en",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    },
+    {
+      "url": "https://support.cognex.com/en/products/dataman-380-based-modular-vision-tunnel",
+      "provenance": "prior hourly RTP research instructions",
+      "status": "historical_reference_needs_node_mapping_and_review"
+    }
+  ],
+  "priority_upstream": [
+    {
+      "name": "Unitree RobotSkills",
+      "url": "https://github.com/unitreerobotics/unitree_robotskills",
+      "role": "First-choice official skills; model/network dependencies and model-specific interfaces remain to be tested",
+      "status": "candidate",
+      "revision": "must pin exact upstream commit before reproduction",
+      "license": "verify source/model/data/dependency rights separately"
+    },
+    {
+      "name": "Unitree SDK2",
+      "url": "https://github.com/unitreerobotics/unitree_sdk2",
+      "role": "Official device API",
+      "status": "candidate",
+      "revision": "must pin exact upstream commit before reproduction",
+      "license": "verify source/model/data/dependency rights separately"
+    },
+    {
+      "name": "Unitree SDK2 Python",
+      "url": "https://github.com/unitreerobotics/unitree_sdk2_python",
+      "role": "Official Python binding",
+      "status": "candidate",
+      "revision": "must pin exact upstream commit before reproduction",
+      "license": "verify source/model/data/dependency rights separately"
+    },
+    {
+      "name": "Unitree ROS2",
+      "url": "https://github.com/unitreerobotics/unitree_ros2",
+      "role": "DDS integration where supported",
+      "status": "candidate",
+      "revision": "must pin exact upstream commit before reproduction",
+      "license": "verify source/model/data/dependency rights separately"
+    },
+    {
+      "name": "Unitree MuJoCo",
+      "url": "https://github.com/unitreerobotics/unitree_mujoco",
+      "role": "Simulation candidate; no real device control",
+      "status": "candidate",
+      "revision": "must pin exact upstream commit before reproduction",
+      "license": "verify source/model/data/dependency rights separately"
+    },
+    {
+      "name": "AprilTag",
+      "url": "https://github.com/AprilRobotics/apriltag",
+      "role": "Pose estimation with camera calibration and tag size",
+      "status": "candidate",
+      "revision": "must pin exact upstream commit before reproduction",
+      "license": "verify source/model/data/dependency rights separately"
+    },
+    {
+      "name": "ZXing-WASM",
+      "url": "https://github.com/Sec-ant/zxing-wasm",
+      "role": "Local multi-barcode reader; benchmark required",
+      "status": "candidate",
+      "revision": "must pin exact upstream commit before reproduction",
+      "license": "verify source/model/data/dependency rights separately"
+    },
+    {
+      "name": "ZXing-C++",
+      "url": "https://github.com/zxing-cpp/zxing-cpp",
+      "role": "Native decoder",
+      "status": "candidate",
+      "revision": "must pin exact upstream commit before reproduction",
+      "license": "verify source/model/data/dependency rights separately"
+    },
+    {
+      "name": "Amazon ARMBench",
+      "url": "https://github.com/amzn/armbench",
+      "role": "Research benchmark/dataset, not Amazon production control software",
+      "status": "candidate",
+      "revision": "must pin exact upstream commit before reproduction",
+      "license": "verify source/model/data/dependency rights separately"
+    },
+    {
+      "name": "MoveIt2",
+      "url": "https://github.com/moveit/moveit2",
+      "role": "Alternative when vendor capability insufficient",
+      "status": "candidate",
+      "revision": "must pin exact upstream commit before reproduction",
+      "license": "verify source/model/data/dependency rights separately"
+    },
+    {
+      "name": "MoveIt Task Constructor",
+      "url": "https://github.com/moveit/moveit_task_constructor",
+      "role": "Pick/place alternative",
+      "status": "candidate",
+      "revision": "must pin exact upstream commit before reproduction",
+      "license": "verify source/model/data/dependency rights separately"
+    },
+    {
+      "name": "OpenCV",
+      "url": "https://github.com/opencv/opencv",
+      "role": "Existing deterministic computer vision",
+      "status": "candidate",
+      "revision": "must pin exact upstream commit before reproduction",
+      "license": "verify source/model/data/dependency rights separately"
+    }
+  ]
+}
