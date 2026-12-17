@@ -1,0 +1,63 @@
+{
+  "record_id": "20261217T044430Z-bsv1-id-reservation-7c4",
+  "node_id": "CAAA",
+  "author": "BSV1 print integration / ChatGPT",
+  "base_commit": "c5fbd0ee0c8147edfd97a28a11abf74ab178be82",
+  "question": "Freeze permanent numeric product reservations without inventing BSV1 master identity or publicizing private mapping.",
+  "upstreams": [
+    {
+      "url": "https://github.com/Ethancao258/BSV3-RTP/pull/4",
+      "revision": "11ac585cd324eca849eb56d1f4568565d2e41c7a",
+      "license_status": "project-owned, public protocol only"
+    }
+  ],
+  "candidate": "QR-P3 product reservation",
+  "relations": [],
+  "contract": {
+    "inputs": [
+      "owner request",
+      "37 frozen private SKU rows"
+    ],
+    "outputs": [
+      "37 reserved uint32 numbers",
+      "SHA-256 of private association"
+    ],
+    "units_frames": [
+      "canonical decimal strings"
+    ],
+    "preconditions": [
+      "owner request; no live allocation inferred"
+    ],
+    "postconditions": [
+      "do not recycle numbers; activation requires authoritative verification"
+    ],
+    "failure_modes": [
+      "tenant missing",
+      "live master binding missing",
+      "allocation conflict"
+    ]
+  },
+  "experiment": {
+    "status": "PARTIAL",
+    "environment": "local verified R2 package; no live production database",
+    "command": "Python JSON cross-check against frozen mapping and P18 catalog, SHA-256 canonical rows",
+    "result": "37/37 SKU, name and display-code rows matched; 37 distinct numbers 1001–1037; public reservation file read back. No real tenant or master binding.",
+    "artifacts": [
+      {
+        "path": "research/workspace/CAAA/bsv1-qrp3-id-reservation/20261217-product-id-reservations.public.json",
+        "note": "public numbers and private mapping commitment"
+      }
+    ]
+  },
+  "evidence_level": "R2",
+  "limitations": [
+    "authoritative registry collision check not run",
+    "no formal issuance, printer or physical QR verification"
+  ],
+  "risks": [
+    "conflicting allocation if imported without validation",
+    "mistaking reservations for activated production mapping"
+  ],
+  "next_step": "Verify authoritative tenant and existing master identifiers, preserve frozen allocation, activate only through owner-controlled production transaction; never use demo namespace as real.",
+  "supersedes": []
+}
