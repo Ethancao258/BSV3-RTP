@@ -1,0 +1,114 @@
+{
+  "record_id": "20261218T211258Z-codex-nm-v1",
+  "node_id": "DEAA",
+  "author": "codex",
+  "base_commit": "c5fbd0ee0c8147edfd97a28a11abf74ab178be82",
+  "question": "如何用同一概念索引支持多场景、独立实物和批次身份？",
+  "upstreams": [
+    {
+      "url": "https://github.com/Ethancao258/BSV3-RTP",
+      "revision": "832cd1f7dbbfabd794f795053c663f455ec8bd1f",
+      "license_status": "same repo, reference"
+    },
+    {
+      "url": "https://behavior.stanford.edu/getting_started/important_concepts.html",
+      "revision": "2026-12-19 CN reference",
+      "license_status": "concept only, no code or data imported"
+    },
+    {
+      "url": "https://eclass.eu/support/faq",
+      "revision": "2026-12-19 CN reference",
+      "license_status": "concept only, no code or data imported"
+    },
+    {
+      "url": "https://ref.gs1.org/standards/epcis/2.0.0/",
+      "revision": "2026-12-19 CN reference",
+      "license_status": "concept only, no code or data imported"
+    },
+    {
+      "url": "https://www.w3.org/TR/skos-reference/",
+      "revision": "2026-12-19 CN reference",
+      "license_status": "concept only, no code or data imported"
+    },
+    {
+      "url": "https://foodon.org/",
+      "revision": "2026-12-19 CN reference",
+      "license_status": "concept only, no code or data imported"
+    }
+  ],
+  "candidate": "UNASSIGNED",
+  "relations": [
+    {
+      "type": "candidate",
+      "target": "BDAA",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "BCBA",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CAAC",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DEAB",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DDAE",
+      "verified": false
+    }
+  ],
+  "contract": {
+    "inputs": [
+      "typed key, version, external observation"
+    ],
+    "outputs": [
+      "concept hit, candidates or refusal; no actuation"
+    ],
+    "units_frames": [
+      "UTC ms"
+    ],
+    "preconditions": [
+      "isolated"
+    ],
+    "postconditions": [
+      "no writeback"
+    ],
+    "failure_modes": [
+      "wrong domain",
+      "stale",
+      "unknown"
+    ]
+  },
+  "experiment": {
+    "status": "PASS",
+    "environment": "Python 3.12.16 standard library",
+    "command": "cd research/workspace/DEAA/nm-dict/v1/ && python3 test_nm.py",
+    "result": "10 test groups, 796 concepts and 821 preferred/alias strings. No hardware.",
+    "artifacts": [
+      "research/workspace/DEAA/nm-dict/v1/README.md",
+      "research/workspace/DEAA/nm-dict/v1/registry.txt",
+      "research/workspace/DEAA/nm-dict/v1/manifest.json",
+      "research/workspace/DEAA/nm-dict/v1/nmdict.py",
+      "research/workspace/DEAA/nm-dict/v1/test_nm.py",
+      "research/workspace/DEAA/nm-dict/v1/results.txt",
+      "research/workspace/DEAA/nm-dict/v1/example.json",
+      "research/workspace/DEAA/nm-dict/v1/index.html"
+    ]
+  },
+  "evidence_level": "R3",
+  "limitations": [
+    "illustrative scene coverage only"
+  ],
+  "risks": [
+    "class is not instance or evidence"
+  ],
+  "next_step": "CAAC paired real-object field tests",
+  "supersedes": []
+}
