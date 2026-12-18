@@ -1,0 +1,111 @@
+{
+  "record_id": "20261218T072552Z-codex-qr-7cd2",
+  "node_id": "CAAA",
+  "author": "codex",
+  "base_commit": "c5fbd0ee0c8147edfd97a28a11abf74ab178be82",
+  "question": "双料验证优先测试哪种光学入口？",
+  "upstreams": [
+    {
+      "url": "https://github.com/zxing-cpp/zxing-cpp",
+      "revision": "python 2.3.0",
+      "license_status": "Apache-2.0 core"
+    },
+    {
+      "url": "https://github.com/opencv/opencv",
+      "revision": "4.12.0.88 python headless",
+      "license_status": "Apache-2.0 core; wheel review pending"
+    },
+    {
+      "url": "https://github.com/lincolnloop/python-qrcode",
+      "revision": "8.2",
+      "license_status": "BSD-3-Clause"
+    },
+    {
+      "url": "https://github.com/Ethancao258/BSV3-RTP",
+      "revision": "11ac585cd324eca849eb56d1f4568565d2e41c7a",
+      "license_status": "reference only"
+    }
+  ],
+  "candidate": "UNASSIGNED",
+  "relations": [
+    {
+      "type": "candidate",
+      "target": "CAAC",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DDAB",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "AEBC",
+      "verified": false
+    }
+  ],
+  "contract": {
+    "inputs": [
+      "test fixture, pitch, yaw, range, offset"
+    ],
+    "outputs": [
+      "decoded text match only"
+    ],
+    "units_frames": [
+      "mm,deg,px,mg"
+    ],
+    "preconditions": [
+      "TEST namespace only"
+    ],
+    "postconditions": [
+      "no release"
+    ],
+    "failure_modes": [
+      "miss",
+      "ambiguous",
+      "wrong",
+      "reconcile"
+    ]
+  },
+  "experiment": {
+    "status": "PARTIAL",
+    "environment": "Linux CPU CPython 3.12.16 pinned requirements.txt",
+    "command": "cd research/workspace/CAAA/optical-screen && python bench.py && python replay.py",
+    "result": "504 synthetic frames, exact ZXing 448 OpenCV single 214 multi 140; simulation replay PASS",
+    "artifacts": [
+      {
+        "path": "research/workspace/CAAA/optical-screen/README.md",
+        "sha256": "beaa4a2efdf92568a5584a8ededac266e1b56ba12013d68ecb83f5f05e266253"
+      },
+      {
+        "path": "research/workspace/CAAA/optical-screen/bench.py",
+        "sha256": "beefde196ee564970b96bbd2fd4b1e27b72172fa6427ab945070d95865ce082e"
+      },
+      {
+        "path": "research/workspace/CAAA/optical-screen/replay.log",
+        "sha256": "dc27d838bfd07b6cc99492f0ec79646754946de38cb81ed91827a7796b2b11a9"
+      },
+      {
+        "path": "research/workspace/CAAA/optical-screen/replay.py",
+        "sha256": "728e0656a4a52c190e98944d4ceb8e6bf9e17c6fc442c533e949e2f9f95af142"
+      },
+      {
+        "path": "research/workspace/CAAA/optical-screen/requirements.txt",
+        "sha256": "286d8d8e537fc2f618263b4657d7d0963b09e0645fec2ce310f5effa5b1ef7e8"
+      },
+      {
+        "path": "research/workspace/CAAA/optical-screen/result.json",
+        "sha256": "da3e45d38799f05f234ab1f7cb39c24fb0a2855ef5b7dc9266d6e323486d554c"
+      }
+    ]
+  },
+  "evidence_level": "R3",
+  "limitations": [
+    "synthetic planar single codes, correlated fixtures, no authentication or hardware"
+  ],
+  "risks": [
+    "misidentification; stale records; no physical verification"
+  ],
+  "next_step": "Independent replication and separate print coupons on target devices; no production.",
+  "supersedes": []
+}
