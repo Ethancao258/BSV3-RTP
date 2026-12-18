@@ -17,3 +17,7 @@
 ## 增量提交基础设施
 
 所有人及AI先阅读 [docs/TEAM_HANDBOOK.md](docs/TEAM_HANDBOOK.md)，遵循 [contracts/contribution.schema.json](contracts/contribution.schema.json) 与 [research/templates/contribution.json](research/templates/contribution.json)，每条记录保存到 research/contributions/<NODE>/<RECORD>.json，代码独立于记录。运行 python3 scripts/validate_rtp.py，报告实测结果及PR/commit。历史记录不得覆盖；原词典不得变更。CI结构通过不代表实体或独立验收。管理员尚须实际配置分支保护及真实CODEOWNERS。
+
+## 通用物理对象契约
+
+所有涉及物品、物质、空间、人机扫描的研究先读 dictionary/physical/v1/README.md 与 lock.json。引用 PHY: 四字母类型与版本，另存权威实例 ID。禁止从几何推定软硬或用商品键替代实物。对照表仅供检索。既有 RTP-DICT 不变。新增类型须先举无法以属性表达的反例，在独立新版本增量发布并保留旧版。执行 python3 dictionary/physical/v1/test_phy.py 和 python3 scripts/validate_rtp.py。
