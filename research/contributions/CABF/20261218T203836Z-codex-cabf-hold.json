@@ -1,0 +1,120 @@
+{
+  "record_id": "20261218T203836Z-codex-cabf-hold",
+  "node_id": "CABF",
+  "author": "codex",
+  "base_commit": "c5fbd0ee0c8147edfd97a28a11abf74ab178be82",
+  "question": "身份或握持证据不完整时能否阻断离线回放？",
+  "upstreams": [
+    {
+      "url": "https://github.com/Ethancao258/BSV3-RTP",
+      "revision": "050ddc99358059c0d9ec39a9d784b44507ae8940",
+      "license_status": "same repository, test reference"
+    },
+    {
+      "url": "https://github.com/Ethancao258/BSV3-RTP",
+      "revision": "3feb81e57f781a09eb487a0f42c3e1fe8e47fa45",
+      "license_status": "same repository, test reference"
+    },
+    {
+      "url": "https://github.com/merge-lab/FORTE",
+      "revision": "web 2026-12-19 CN, unpinned",
+      "license_status": "reference only, no code imported"
+    },
+    {
+      "url": "https://www.unitree.com/Dex3-1/",
+      "revision": "web 2026-12-19 CN, unpinned",
+      "license_status": "reference only, no code imported"
+    }
+  ],
+  "candidate": "UNASSIGNED",
+  "relations": [
+    {
+      "type": "candidate",
+      "target": "DEAB",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CAAC",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CBBA",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CBBB",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DBAB",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DCAA",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DDAE",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DEAF",
+      "verified": false
+    }
+  ],
+  "contract": {
+    "inputs": [
+      "binding",
+      "hold trace",
+      "limits"
+    ],
+    "outputs": [
+      "TRACE_ONLY or BLOCK_*"
+    ],
+    "units_frames": [
+      "ms,mN,Pa"
+    ],
+    "preconditions": [
+      "synthetic"
+    ],
+    "postconditions": [
+      "no motion"
+    ],
+    "failure_modes": [
+      "slip",
+      "peak",
+      "stale",
+      "conflict",
+      "bad return"
+    ]
+  },
+  "experiment": {
+    "status": "PASS",
+    "environment": "CPython 3.12.16 + pinned PR9 requirements",
+    "command": "cd research/workspace/CABF/grip-review/ && python review.py && PYTHONPATH=\"$OPT\" python bridge.py",
+    "result": "27 boundary cases and 7 PR9 integration cases as expected. Synthetic only.",
+    "artifacts": [
+      "research/workspace/CABF/grip-review/README.md",
+      "research/workspace/CABF/grip-review/results.txt",
+      "research/workspace/CABF/grip-review/integration.txt",
+      "research/workspace/CABF/grip-review/review.py",
+      "research/workspace/CABF/grip-review/bridge.py"
+    ]
+  },
+  "evidence_level": "R3",
+  "limitations": [
+    "Only synthetic logs; upstream slip and binding assumed"
+  ],
+  "risks": [
+    "Unknown force calibration and stopping behavior"
+  ],
+  "next_step": "DBAB 验证原厂时间戳、量程和故障回执",
+  "supersedes": []
+}
