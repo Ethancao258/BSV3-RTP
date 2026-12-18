@@ -25,3 +25,5 @@
 ## 统一入口 DEAA
 
 物品接入先读 dictionary/joint/v1/README.md。NM 1.0.0 四级概念码与 PHY 1.0.0 并行保留。按实例与修订关联，缺失或冲突禁止猜测。新版本增量发布，禁止覆盖冻结版。另跑 python3 research/workspace/DEAA/nm-dict/v1/test_nm.py 和 python3 dictionary/joint/v1/test_joint.py。
+
+涉及跨场景候选排序、错放、外观迭代和场景记忆时，先读 dictionary/scene/v1/README.md。保留原 joint 身份核验。禁止把观察写成标准位，禁止用模型自身输出自证训练标签。追加验证 python3 dictionary/scene/v1/test_scene.py。

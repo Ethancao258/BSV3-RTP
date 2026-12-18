@@ -90,6 +90,19 @@ def main():
     for path, expected in frozen_joint.items():
         payload = (ROOT / path).read_bytes().replace(b"\r\n", b"\n")
         require(hashlib.sha256(payload).hexdigest() == expected, "NM or joint v1 changed: " + path)
+    scene_files = {
+        "dictionary/scene/v1/README.md": "dbd78353621a12201774aedc1458d523dca896130354747f03bde3f8f0e747f9",
+        "dictionary/scene/v1/bench.py": "464f76214c9c984efa2f8b25b948664176f3f0afe517b162b0c2156bbfc2f61c",
+        "dictionary/scene/v1/cases.tsv": "c3903992b96cb8709cd2cd9ad48e81183d30cdca8bb23acbe03dbe890ad37554",
+        "dictionary/scene/v1/export.py": "131d9fe0912d4686a14eb9863090554e775a98cfbc02196534e7718fe6ced2a0",
+        "dictionary/scene/v1/result.json": "2ef2c5517a6c9c5ede922d637d81837a5156ea25b25a0f0cb0d579e0071409ba",
+        "dictionary/scene/v1/scene.py": "c48dce36427f128606294201cad041c845f0e7167f25f70f5fb956a7096db71f",
+        "dictionary/scene/v1/test_scene.py": "c8e34b98d02e9988f7d85cd4b0c4236264b442be02534e19e770de3234bcabd7"
+    }
+    for path, expected in scene_files.items():
+        payload = (ROOT / path).read_bytes().replace(b"\r\n", b"\n")
+        require(hashlib.sha256(payload).hexdigest() == expected, "Scene v1 changed: " + path)
+    print("Scene v1 integrity OK")
     print("NM + PHY joint v1 integrity OK")
     print("PHY_OK: 1.0.0, 90 types. No action authorized.")
     print(f"STRUCTURE_OK: {len(ids)} frozen IDs; {len(records)} contribution records. No physical acceptance implied.")

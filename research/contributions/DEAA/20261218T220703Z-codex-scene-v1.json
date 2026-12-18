@@ -1,0 +1,107 @@
+{
+  "record_id": "20261218T220703Z-codex-scene-v1",
+  "node_id": "DEAA",
+  "author": "codex",
+  "base_commit": "03bc7484cfe0111fbbc692d2ecba43ab26754c9b",
+  "question": "如何让本地习惯加速候选查找，而不丢失新物品或学错位置？",
+  "upstreams": [
+    {
+      "url": "https://arxiv.org/abs/2411.04999",
+      "revision": "2411.04999",
+      "license_status": "reference only, no bundled code"
+    },
+    {
+      "url": "https://www.sqlite.org/queryplanner.html",
+      "revision": "SQLite 3.55.0",
+      "license_status": "reference only, no bundled code"
+    },
+    {
+      "url": "https://github.com/Ethancao258/BSV3-RTP",
+      "revision": "03bc7484cfe0111fbbc692d2ecba43ab26754c9b",
+      "license_status": "reference only, no bundled code"
+    }
+  ],
+  "candidate": "UNASSIGNED",
+  "relations": [
+    {
+      "type": "candidate",
+      "target": "BCBA",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CAAB",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CAAC",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "BDAA",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DDAE",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CCAH",
+      "verified": false
+    }
+  ],
+  "contract": {
+    "inputs": [
+      "authenticated events and dictionary keys"
+    ],
+    "outputs": [
+      "ordered candidates, last-known state, no action"
+    ],
+    "units_frames": [
+      "UTC milliseconds",
+      "microseconds"
+    ],
+    "preconditions": [
+      "trusted caller and clock"
+    ],
+    "postconditions": [
+      "never authorize action"
+    ],
+    "failure_modes": [
+      "wrong source",
+      "stale",
+      "conflicting observations",
+      "unverified compliance"
+    ]
+  },
+  "experiment": {
+    "status": "PASS",
+    "environment": "CPython 3.12.16 stdlib",
+    "command": "python dictionary/scene/v1/test_scene.py && python dictionary/scene/v1/bench.py",
+    "result": "15 groups. 25 curated rows. 301 global candidate entries, 29 familiar entries on replay. 25/25 holdout coverage given correct physical code, not recognition accuracy.",
+    "artifacts": [
+      "dictionary/scene/v1/README.md",
+      "dictionary/scene/v1/bench.py",
+      "dictionary/scene/v1/cases.tsv",
+      "dictionary/scene/v1/export.py",
+      "dictionary/scene/v1/result.json",
+      "dictionary/scene/v1/scene.py",
+      "dictionary/scene/v1/test_scene.py"
+    ]
+  },
+  "evidence_level": "R3",
+  "limitations": [
+    "Synthetic event replay, not perception or authorization. No hardware or live records."
+  ],
+  "risks": [
+    "untrusted upstream witnesses",
+    "incorrect coarse type",
+    "audit retention"
+  ],
+  "next_step": "CAAB controlled ten-bottle held-out supplier trial before deployment",
+  "supersedes": []
+}
