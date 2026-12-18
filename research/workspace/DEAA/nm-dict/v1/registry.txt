@@ -1,0 +1,73 @@
+# NM 1.0.0 | prefix level1 level2 level3 profile ; suffix:scenes:rtp_candidate:preferred|alias...
+FWA 液食 饮水 饮用水 水 A:BRTKH:BAAD:饮用水 B:BRTKH:BAAD:纯净水 C:BRTKH:BAAD:矿泉水 D:BRTKH:BAAD:苏打水 E:BRTKH:BAAD:气泡水 F:BRTKH:BAAD:蒸馏水
+FWB 液食 饮水 非饮用水 非饮 A:BRTKH:BAAD:工艺用水 B:BRTKH:BAAD:清洗用水 C:BRTKH:BAAD:冷凝水 D:BRTKH:BAAD:废水
+FIC 液食 饮水 冰 冰 A:BRTKH:BAAE:食用冰块|冰块 B:BRTKH:BAAE:碎冰 C:BRTKH:BAAE:冰球 D:BRTKH:BAAE:冰柱 E:BRTKH:BAAE:刨冰 F:BRTKH:BAAE:冷却用非食用冰
+FAA 液食 酒水 蒸馏酒 酒 A:BRH:BAAA:金酒|琴酒|杜松子酒 B:BRH:BAAA:伏特加 C:BRH:BAAA:朗姆酒|兰姆酒 D:BRH:BAAA:龙舌兰酒 E:BRH:BAAA:威士忌 F:BRH:BAAA:白兰地 G:BRH:BAAA:梅斯卡尔酒 H:BRH:BAAA:中国白酒 I:BRH:BAAA:烧酒 J:BRH:BAAA:皮斯科酒
+FAB 液食 酒水 发酵酒 酒 A:BRH:BAAA:啤酒 B:BRH:BAAA:苹果西打酒 C:BRH:BAAA:红葡萄酒 D:BRH:BAAA:白葡萄酒 E:BRH:BAAA:桃红葡萄酒 F:BRH:BAAA:起泡葡萄酒 G:BRH:BAAA:清酒 H:BRH:BAAA:黄酒 I:BRH:BAAA:米酒 J:BRH:BAAA:果酒
+FAC 液食 酒水 配制及加强酒 酒 A:BRH:BAAA:味美思|苦艾加香葡萄酒 B:BRH:BAAA:雪莉酒 C:BRH:BAAA:波特酒 D:BRH:BAAA:橙味利口酒 E:BRH:BAAA:咖啡利口酒 F:BR:BAAA:奶油利口酒 G:BRH:BAAA:草本利口酒 H:BRH:BAAA:苦精 I:BRH:BAAA:开胃苦酒 J:BRH:BAAA:预调罐装酒
+FAD 液食 酒水 啤酒风格 酒 A:BR:BAAA:拉格 B:BR:BAAA:小麦啤酒 C:BR:BAAA:印度淡色艾尔|IPA D:BR:BAAA:世涛 E:BR:BAAA:酸啤酒|Sour F:BR:BAAA:水果啤酒
+FJA 液食 饮料 果蔬汁 果汁 A:BRTKH:BAAB:黄柠檬汁 B:BRTKH:BAAB:青柠汁|青柠檬汁 C:BRTKH:BAAB:西柚汁|葡萄柚汁 D:BRTKH:BAAB:红西柚汁 E:BRTKH:BAAB:菠萝汁|凤梨汁 F:BRTKH:BAAB:橙汁 G:BRTKH:BAAB:蔓越莓汁 H:BRTKH:BAAB:苹果汁 I:BRTKH:BAAB:番茄汁 J:BRTKH:BAAB:葡萄汁 K:BRTKH:BAAB:椰子水 L:BRTKH:BAAB:西瓜汁 M:BRTKH:BAAB:百香果汁 N:BRTKH:BAAB:芒果汁 O:BRTKH:BAAB:桃汁 P:BRTKH:BAAB:酸樱桃汁 Q:BRTKH:BAAB:甘蔗汁
+FSA 液食 饮料 糖浆 糖浆 A:BRTKH:BAAB:单糖浆|简单糖浆 B:BRTKH:BAAB:果糖浆 C:BRTKH:BAAB:黑糖浆 D:BRTKH:BAAB:石榴糖浆 E:BRTKH:BAAB:蜂蜜糖浆 F:BRTKH:BAAB:香草糖浆 G:BRTKH:BAAB:焦糖糖浆 H:BRTKH:BAAB:榛子糖浆 I:BRTKH:BAAB:薄荷糖浆 J:BRTKH:BAAB:杏仁糖浆 K:BRTKH:BAAB:玫瑰糖浆 L:BRTKH:BAAB:枫糖浆
+FPA 液食 饮料 预调液 预调 A:BRTK:BAAB:预调饮品基底|预调液 B:BRTK:BAAB:迎宾饮品基底|欢迎酒 C:BRTK:BAAB:送别饮品基底|送别酒 D:BRTK:BAAB:酸甜预混液 E:BRTK:BAAB:澄清预调液 F:BRTK:BAAB:茶饮复配液 G:BRTK:BAAB:咖啡预调液
+FTA 液食 饮料 茶咖萃取 茶咖 A:BRTKH:-:红茶汤 B:BRTKH:-:绿茶汤 C:BRTKH:-:乌龙茶汤 D:BRTKH:-:茉莉茶汤 E:BRTKH:-:普洱茶汤 F:BRTKH:-:冷萃茶汤 G:BRTKH:-:浓缩咖啡液 H:BRTKH:-:冷萃咖啡液 I:BRTKH:-:过滤咖啡液
+FMA 液食 饮料 乳及植物饮品 乳饮 A:BRTKH:-:牛奶 B:BRTKH:-:淡奶油|稀奶油 C:BRTKH:-:炼乳 D:BRTKH:-:酸奶 E:BRTKH:-:燕麦奶 F:BRTKH:-:豆浆 G:BRTKH:-:椰奶 H:BRTKH:-:椰浆 I:BRTKH:-:杏仁奶 J:BRTKH:-:无乳糖牛奶 K:BRTKH:-:乳酸菌饮品
+FBA 液食 饮料 软饮 饮料 A:BRTKH:-:汤力水 B:BRTKH:-:姜汁汽水 C:BRTKH:-:可乐 D:BRTKH:-:柠檬汽水 E:BRTKH:-:无醇啤酒类饮品 F:BRTKH:-:能量饮料 G:BRTKH:-:运动饮料 H:BRTKH:-:罐装茶饮 I:BRTKH:-:瓶装咖啡饮料
+FLA 液食 调味 液态调味 调味 A:RTKH:BAAC:酱油 B:RTKH:BAAC:食醋 C:RKH:BAAC:鱼露 D:RKH:BAAC:蚝油 E:RTKH:BAAC:芝麻油 F:RTKH:BAAC:橄榄油 G:RKH:BAAC:煎炸用油 H:RTKH:BAAC:辣椒油 I:RTKH:BAAC:料酒 J:RTKH:BAAC:芥末酱 K:RTKH:BAAC:番茄酱 L:RTKH:BAAC:蛋黄酱 M:RTKH:BAAC:沙拉酱 N:RTKH:BAAC:花生酱 O:RTKH:BAAC:芝麻酱 P:RTKH:BAAC:辣椒酱 Q:RTKH:BAAC:蜂蜜
+FEA 液食 出品 成品饮料 出品 A:BR:-:直调鸡尾酒 B:BR:-:摇和鸡尾酒 C:BR:-:搅拌鸡尾酒 D:BRTKH:-:无酒精调饮 E:BR:-:混合酒桶饮品 F:BRTKH:-:奶茶 G:BRTKH:-:水果茶 H:RTK:-:奶盖茶 I:BRTKH:-:冰沙 J:BRTKH:-:拿铁咖啡 K:BRTKH:-:美式咖啡 L:BRTKH:-:热巧克力
+FEB 液食 出品 汤底 出品 A:RKH:-:高汤 B:RKH:-:火锅汤底 C:RKH:-:汤品 D:RKH:-:卤水汤底 E:RKH:-:淀粉芡汁
+IFC 食材 鲜食 水果 生鲜 A:BRTKH:BAAC:黄柠檬 B:BRTKH:BAAC:青柠 C:BRTKH:BAAC:西柚 D:BRTKH:BAAC:橙子 E:BRTKH:BAAC:菠萝 F:BRTKH:BAAC:百香果 G:BRTKH:BAAC:草莓 H:BRTKH:BAAC:蓝莓 I:BRTKH:BAAC:覆盆子 J:BRTKH:BAAC:芒果 K:BRTKH:BAAC:桃子 L:BRTKH:BAAC:西瓜 M:BRTKH:BAAC:苹果 N:BRTKH:BAAC:梨 O:BRTKH:BAAC:椰子 P:BRTKH:BAAC:葡萄 Q:BRTKH:BAAC:香蕉 R:BRTKH:BAAC:牛油果 S:BRTKH:BAAC:樱桃 T:BRTKH:BAAC:荔枝
+IFV 食材 鲜食 香草与蔬菜 生鲜 A:BRTKH:BAAC:薄荷叶 B:BRTKH:BAAC:迷迭香 C:BRTKH:BAAC:罗勒 D:BRTKH:BAAC:黄瓜 E:BRTKH:BAAC:番茄 F:BRTKH:BAAC:洋葱 G:BRTKH:BAAC:生姜 H:BRTKH:BAAC:大蒜 I:BRTKH:BAAC:青葱 J:BRTKH:BAAC:香菜 K:RKH:BAAC:生菜 L:RKH:BAAC:土豆 M:BRTKH:BAAC:胡萝卜 N:BRTKH:BAAC:鲜辣椒 O:BRTKH:BAAC:西芹 P:BRTKH:BAAC:蘑菇 Q:RKH:BAAC:卷心菜 R:RKH:BAAC:菠菜
+IFP 食材 鲜食 动物及豆制品 生鲜 A:RKH:BAAC:鸡肉 B:RKH:BAAC:牛肉 C:RKH:BAAC:猪肉 D:RKH:BAAC:羊肉 E:RKH:BAAC:鸭肉 F:RKH:BAAC:鱼肉 G:RKH:BAAC:虾 H:RKH:BAAC:贝类 I:RKH:BAAC:鸡蛋 J:RKH:BAAC:豆腐 K:RKH:BAAC:培根 L:RKH:BAAC:火腿 M:RKH:BAAC:香肠 N:RKH:BAAC:奶酪 O:RKH:BAAC:黄油
+IGA 食材 加工 吧台配料 配料 A:BRTKH:BAAC:柠檬片 B:BRTKH:BAAC:青柠角 C:BRTKH:BAAC:橙皮 D:BRTKH:BAAC:糖渍樱桃 E:BRTKH:BAAC:橄榄果 F:BRTKH:BAAC:干柠檬片 G:BRTKH:BAAC:食用花 H:BRTKH:BAAC:巴氏杀菌蛋白液 I:BRTKH:BAAC:起泡液 J:BRTKH:BAAC:奶盖 K:BRTKH:BAAC:打发奶油 L:BRTKH:BAAC:椰蓉 M:BRTKH:BAAC:巧克力碎
+IGB 食材 加工 茶饮小料 配料 A:RTK:BAAC:生粉圆 B:RTK:BAAC:熟珍珠 C:RTK:BAAC:椰果 D:RTK:BAAC:芋圆 E:RTKH:BAAC:红豆泥 F:RTK:BAAC:仙草冻 G:RTKH:BAAC:布丁 H:RTK:BAAC:爆爆珠 I:RTKH:BAAC:茶冻 J:RTK:BAAC:寒天晶球 K:RTKH:BAAC:西米 L:RTK:BAAC:芋泥 M:RTKH:BAAC:芦荟粒 N:RTK:BAAC:芝士乳盖
+IGC 食材 加工 果泥果酱 配料 A:BRTKH:BAAC:芒果泥 B:BRTKH:BAAC:草莓泥 C:BRTKH:BAAC:百香果泥 D:BRTKH:BAAC:覆盆子泥 E:BRTKH:BAAC:椰子泥 F:BRTKH:BAAC:果酱 G:BRTKH:BAAC:草莓酱 H:BRTKH:BAAC:柚子酱 I:BRTKH:BAAC:巧克力酱
+IDT 食材 干货 茶咖原料 干料 A:BRTKH:BAAC:红茶叶 B:BRTKH:BAAC:绿茶叶 C:BRTKH:BAAC:乌龙茶叶 D:BRTKH:BAAC:茉莉花茶叶 E:BRTKH:BAAC:普洱茶叶 F:BRTKH:BAAC:茶包 G:BRTKH:BAAC:抹茶粉 H:BRTKH:BAAC:咖啡豆 I:BRTKH:BAAC:咖啡粉 J:BRTKH:BAAC:可可粉 K:BRTKH:BAAC:奶粉 L:BRTKH:BAAC:植脂末|奶精粉 M:RTK:BAAC:布丁粉 N:BRTKH:BAAC:冰沙粉
+IDG 食材 干货 主食与烘焙 干料 A:RTKH:BAAC:大米 B:RTKH:BAAC:面粉 C:RTKH:BAAC:挂面 D:RTKH:BAAC:意大利面 E:RTKH:BAAC:面包 F:RTKH:BAAC:馒头 G:RTKH:BAAC:玉米淀粉 H:RTKH:BAAC:木薯淀粉 I:RTKH:BAAC:酵母 J:RTKH:BAAC:燕麦片 K:RTKH:BAAC:面包糠 L:RTKH:BAAC:明胶片 M:RTKH:BAAC:琼脂粉
+IDS 食材 干货 调料 干料 A:BRTKH:BAAC:白砂糖 B:BRTKH:BAAC:红糖 C:BRTKH:BAAC:黑糖 D:BRTKH:BAAC:糖粉 E:BRTKH:BAAC:食盐 F:BRTKH:BAAC:黑胡椒 G:BRTKH:BAAC:花椒 H:BRTKH:BAAC:干辣椒 I:BRTKH:BAAC:肉桂 J:BRTKH:BAAC:八角 K:BRTKH:BAAC:味精 L:BRTKH:BAAC:孜然粉 M:BRTKH:BAAC:柠檬酸 N:BRTKH:BAAC:小苏打
+ISN 食材 即食 零食与餐品 即食 A:BRKH:BAAC:花生 B:BRKH:BAAC:腰果 C:BRKH:BAAC:薯片 D:BRKH:BAAC:爆米花 E:BRKH:BAAC:饼干 F:BRKH:BAAC:果干 G:BRKH:BAAC:巧克力 H:BRKH:BAAC:熟米饭 I:BRKH:BAAC:熟面条 J:BRKH:BAAC:炸薯条 K:BRKH:BAAC:炸鸡 L:BRKH:BAAC:沙拉 M:BRKH:BAAC:三明治 N:BRKH:BAAC:蛋糕
+VBA 容器 瓶桶 瓶器 容器 A:BRH:BABA:酒瓶 B:BRTK:BABA:预调瓶 C:BRTK:BABA:糖浆瓶 D:BRTKH:BABA:果汁瓶 E:BR:BABA:滴管瓶 F:BR:BABA:苦精瓶 G:BRTKH:BABA:挤压瓶 H:BRTKH:BABA:喷雾瓶 I:BRTKH:BABA:水瓶 J:BRTKH:BABA:保温瓶 K:BRTKH:BABA:牛奶瓶 L:BRTKH:BABA:调味瓶 M:BRTKH:BABA:分装瓶 N:BRTKH:BABA:碳酸气泡瓶
+VBB 容器 瓶桶 桶罐 容器 A:BRH:BABA:啤酒桶 B:BRTKH:BABA:带龙头饮料桶 C:BRT:BABA:保温茶桶 D:BRTKH:BABA:储水桶 E:BRTKH:BABA:咖啡豆罐 F:BRTKH:BABA:玻璃密封罐 G:BRTKH:BABA:糖罐 H:BRTKH:BABA:奶缸 I:BRTKH:BABA:量杯壶 J:BRTKH:BABA:冷水壶 K:BRTKH:BABA:手冲壶 L:BRTKH:BABA:茶壶 M:BRTKH:BABA:醒酒器
+VGA 容器 杯具 玻璃杯 玻璃 A:BRTKH:BABB:岩石杯|古典杯 B:BRTKH:BABB:高球杯 C:BRTKH:BABB:柯林杯 D:BRH:BABB:马天尼杯 E:BRTKH:BABB:碟形香槟杯|Coupe F:BRH:BABB:红酒杯 G:BRH:BABB:白葡萄酒杯 H:BR:BABB:香槟笛杯 I:BR:BABB:烈酒杯|Shot杯 J:BRH:BABB:啤酒杯 K:BRTKH:BABB:玻璃水杯 L:BR:BABB:品鉴杯 M:BR:BABB:飓风杯
+VGC 容器 杯具 非玻璃杯 容器 A:BRTKH:-:马克杯 B:BRTKH:-:陶瓷茶杯 C:BRTKH:-:陶瓷咖啡杯 D:BRTKH:-:不锈钢杯 E:BRTKH:-:可复用塑料杯 F:BRTKH:-:铜杯 G:H:-:儿童杯 H:BRTKH:-:保温杯
+VDA 容器 餐具 盛装器皿 容器 A:RKH:-:饭碗 B:RKH:-:汤碗 C:RKH:-:沙拉碗 D:RKH:-:面碗 E:RKH:-:汤盅 F:RKH:-:平盘 G:RKH:-:深盘 H:RKH:-:小碟 I:RKH:-:酱料碟 J:RKH:-:公用餐盘 K:RKH:-:分餐盘 L:RKH:-:果盘
+VSC 容器 收纳 储料器皿 容器 A:BRTKH:BABA:保鲜盒 B:RTK:BABA:配料盒 C:RTK:BABA:份数盆 D:BRTKH:BABA:带盖冰桶 E:BRTKH:BABA:冰槽 F:BRTKH:BABA:储冰箱 G:BRTKH:BABA:冷藏周转箱 H:BRTKH:BABA:密封食材桶 I:BRTKH:BABA:发酵罐 J:BRTKH:BABA:调料盒 K:BRTKH:BABA:餐具筐 L:BRTKH:BABA:洗杯筐 M:BRTKH:BABA:沥水篮 N:RTK:BABA:外卖保温箱
+TBA 工具 调制 调酒器具 工具 A:BRTKH:BABC:波士顿摇壶 B:BRTKH:BABC:三段式摇壶 C:BRTKH:BABC:雪克杯 D:BRTKH:BABC:搅拌杯 E:BRTKH:BABC:量酒器|盎司杯 F:BRTKH:BABC:量杯 G:BRTKH:BABC:量勺 H:BRTKH:BABC:刻度量筒
+TBB 工具 调制 辅助器具 工具 A:BRTKH:BABD:吧勺 B:BRTKH:BABD:霍桑滤冰器 C:BRTKH:BABD:细滤网 D:BRTKH:BABD:捣棒 E:BRTKH:BABD:冰夹 F:BRTKH:BABD:冰铲 G:BRTKH:BABD:长柄搅拌勺 H:BRTKH:BABD:手动压汁器 I:BRTKH:BABD:刮皮器 J:BRTKH:BABD:茶滤 K:BRTKH:BABD:漏勺 L:BRTKH:BABD:烘焙刮刀 M:BRTKH:BABD:奶泡棒
+TBC 工具 调制 开启与倒液 工具 A:BRH:BABE:海马刀 B:BRTKH:BABE:开瓶器 C:BRH:-:起泡酒瓶塞 D:BRTKH:-:倒酒嘴 E:BRTK:-:定量酒嘴 F:BRTKH:-:防尘盖 G:BRTKH:-:瓶盖 H:BRTKH:-:旋盖扳手 I:BRTKH:-:罐头开启器
+TKA 工具 切配 锐器与砧板 切配 A:RKH:BABE:厨师刀 B:BRTKH:BABE:水果刀 C:RKH:BABE:面包刀 D:RKH:BABE:剔骨刀 E:BRTKH:BABE:剪刀 F:BRTKH:BABE:刨丝器 G:BRTKH:BABE:冰凿 H:BRTKH:BABE:砧板|案板 I:BRTKH:BABE:磨刀石 J:BRTKH:BABE:刀架
+TPA 工具 烹饪 锅具 锅具 A:RKH:-:炒锅 B:RKH:-:煎锅 C:RKH:-:汤锅 D:RKH:-:蒸锅 E:RKH:-:高压锅 F:RKH:-:奶锅 G:RKH:-:烤盘 H:RKH:-:蒸屉 I:RKH:-:砂锅 J:RKH:-:火锅锅体
+TPB 工具 烹饪 操作工具 工具 A:RTKH:-:锅铲 B:RTKH:-:汤勺 C:RTKH:-:锅夹 D:RTKH:-:食物夹 E:RTKH:-:打蛋器 F:RTKH:-:擀面杖 G:RTKH:-:刷油刷 H:RTKH:-:捞面篱 I:RTKH:-:隔热手套 J:RTKH:-:锅垫
+TDA 工具 餐用 进餐工具 工具 A:BRKH:-:筷子 B:BRKH:-:餐叉 C:BRKH:-:餐刀 D:BRKH:-:餐勺 E:BRKH:-:茶匙 F:BRKH:-:公筷 G:BRKH:-:公勺 H:BRKH:-:可复用吸管 I:BRKH:-:筷架 J:BRKH:-:服务托盘
+TMA 工具 测量 计量仪器 计量 A:BRTKH:CCAA:电子秤|杯秤 B:BRTKH:-:食品探针温度计 C:BRTKH:-:冰箱温度计 D:BRTKH:-:计时器 E:BRTKH:-:折光糖度计 F:BRTKH:-:酸度计 G:BRTKH:-:流量计 H:BRTKH:DDAB:校准砝码 I:BRTKH:-:量尺 J:BRTKH:-:水质检测笔
+ECA 设备 冷热 冷藏冷冻 冷机 A:BRTKH:BBAB:冷藏柜 B:BRTKH:BBAB:冷冻柜|冰柜 C:BRTKH:BBAB:冷藏冷冻一体冰箱 D:BRTK:BBAB:展示冷柜 E:BRTK:BBAB:工作台下冷柜 F:BRH:BBAB:酒柜冷藏机 G:BRTKH:BBAB:速冻柜 H:BRTK:BBAB:冷藏抽屉机
+ECB 设备 冷热 制冰设备 冷机 A:BRTKH:BBAA:制冰机 B:BRTKH:BBAA:刨冰机 C:BRTKH:BBAA:碎冰机 D:BRTKH:BBAA:制冰机储冰仓 E:BRTKH:BBAA:制冰机滤芯
+EHA 设备 冷热 加热设备 热机 A:RTKH:BBAG:电磁炉 B:RKH:-:燃气灶 C:RKH:-:烤箱 D:RTKH:-:微波炉 E:RKH:-:电饭煲 F:RKH:-:电压力锅 G:RKH:-:煮面炉 H:RKH:-:油炸炉 I:RKH:-:蒸箱 J:RTKH:-:热水壶 K:RTKH:-:开水机 L:RTKH:-:保温台 M:RTKH:-:烤面包机 N:RTKH:-:电热水器
+EDA 设备 制作 饮品加工 动力 A:BRTKH:BBAC:搅拌机|搅拌器 B:BRTKH:BBAC:破壁机 C:BRTKH:BBAC:榨汁机 D:BRTKH:-:原汁机 E:BRTKH:-:高速冰沙机 F:BRTKH:-:电动奶泡机 G:BRTKH:-:电动搅拌棒 H:RKH:-:切片机 I:RKH:-:厨师机
+EDB 设备 制作 茶咖设备 热机 A:BRTKH:-:意式咖啡机 B:BRTKH:-:咖啡磨豆机 C:BRTKH:-:滴滤咖啡机 D:RTK:-:萃茶机 E:RTK:-:煮茶机 F:RTK:-:煮珍珠机 G:BRTKH:-:蒸汽奶泡机 H:RTK:-:热水塔
+EDC 设备 制作 定量与封装 动力 A:RTK:BBAG:果糖定量机 B:BRTK:BBAG:定量出液泵 C:RTK:-:自动摇茶机 D:RTK:-:自动封口机 E:BRTK:-:真空封装机 F:BRTK:-:压盖机 G:BRTK:-:自动加料机 H:BRTK:-:自动售饮机
+EFA 设备 酒路 啤酒设备 压力 A:BR:BBAD:啤酒机 B:BR:BBAD:啤酒分配器 C:BR:BBAD:酒头 D:BR:BBAD:啤酒管 E:BRH:BBAD:酒路清洗桶 F:BR:BBAD:二氧化碳气瓶|CO₂气瓶 G:BR:BBAD:减压阀 H:BR:BBAD:气体管路 I:BR:BBAD:压力表 J:BR:BEBG:气瓶固定架 K:BR:BBAD:啤酒冷却机
+EWA 设备 清洗 清洁设备 清机 A:BRTKH:BBAE:洗杯机 B:RKH:-:洗碗机 C:BRTKH:BBAE:冲杯器 D:BRTKH:-:杯刷机 E:BRTKH:-:餐具消毒柜 F:BRTKH:-:烘干柜
+EWB 设备 清洗 地面设备 清机 A:BRTKH:BBAF:洗地机 B:BRTKH:BBAF:扫地机器人 C:BRTKH:BBAF:扫地机器人基站 D:BRTKH:-:吸尘器 E:BRTKH:-:蒸汽拖把 F:H:-:洗衣机 G:H:-:干衣机
+EAA 设备 环境 环控设备 动力 A:BRTKH:BBBH:空调 B:BRTKH:BBBH:排风扇 C:RKH:-:抽油烟机 D:BRTKH:-:新风机 E:BRTKH:-:空气净化器 F:BRTKH:-:电风扇 G:BRTKH:-:除湿机 H:BRTKH:-:加湿器
+UWA 设施 水电 供排水 水路 A:BRTKH:BBBB:水龙头 B:BRTKH:-:净水器 C:BRTKH:-:净水滤芯 D:BRTKH:BBBA:饮用水取水口 E:BRTKH:BBBC:洗手池 F:RKH:BBBC:洗菜池 G:BRTK:BBBC:洗杯池 H:BRTK:BBBC:三槽水池 I:BRTKH:BBBC:地漏 J:BRTKH:BBBC:排水管 K:RKH:-:隔油池 L:BRTKH:BBBC:下水滤网 M:BRTKH:BBBB:水阀 N:BRTKH:-:洗手间马桶 O:H:-:淋浴喷头
+UEA 设施 水电 能源 能源 A:BRTKH:BBBF:电源插座 B:BRTKH:BBBF:电源插排 C:BRTKH:BBBF:配电箱 D:BRTKH:-:空气开关 E:BRTKH:BBBF:电源线 F:BRTKH:-:充电器 G:BRTKH:BBBG:照明开关 H:BRTKH:BBBG:照明灯 I:BRTKH:-:燃气总阀 J:BRTKH:-:燃气报警器
+USA 设施 家具 收纳设施 家具 A:BRTKH:BCAD:货架 B:BRTKH:-:吊柜 C:BRTKH:-:橱柜 D:BRTKH:-:抽屉 E:BRTKH:BCAD:层板 F:BRTKH:-:储物柜 G:BRTKH:-:杯架 H:BRH:-:杯架挂轨 I:BRTKH:-:置物架 J:H:-:衣柜 K:H:-:鞋柜 L:H:-:书架 M:H:-:床头柜 N:H:-:电视柜
+USB 设施 家具 台面座具 家具 A:BRH:BCAB:吧台 B:BRTKH:-:备餐台 C:BRTKH:-:操作台 D:BRTKH:-:洗手台 E:BRTKH:BCAB:餐桌 F:BRTKH:BCAB:餐椅 G:BRH:BCAB:吧椅 H:BR:BCAB:卡座 I:H:-:沙发 J:H:-:茶几 K:BRTKH:-:办公桌 L:H:-:床 M:BRTKH:-:凳子 N:H:-:餐边柜
+UDA 设施 建筑 通行与安保 家具 A:BRTKH:-:房门 B:BRTKH:BDBC:冰箱门 C:BRTKH:BDBC:柜门 D:BRTKH:-:门把手 E:BRTKH:BBBH:窗户 F:BRTKH:BBBI:门锁 G:BRTKH:BBBI:钥匙 H:BRTKH:-:门禁卡 I:BRTKH:BBBI:紧急出口门 J:BRTKH:-:楼梯 K:BRTKH:-:电梯 L:BRTKH:-:隔断
+UFA 设施 安全 应急器材 安全 A:BRTKH:-:灭火器 B:BRTKH:-:灭火毯 C:BRTKH:-:应急照明灯 D:BRTKH:-:烟雾报警器 E:BRTKH:BEBG:二氧化碳报警器 F:BRTKH:-:急救箱 G:BRTKH:-:防滑垫 H:BRTKH:-:警示牌 I:BRTKH:-:安全出口指示灯
+PCA 耗材 包装 杯盖吸管 耗材 A:BRTKH:BAAG:一次性纸杯 B:BRTKH:BAAG:一次性塑料杯 C:BRTKH:BAAG:一次性杯盖 D:BRTKH:BAAG:封口膜 E:BRTKH:BAAG:独立包装吸管 F:BRTKH:BAAG:搅拌棒 G:BRTKH:BAAG:杯套 H:BRTKH:BAAG:杯托 I:BRTKH:BAAG:纸杯垫 J:BRTKH:BAAG:咖啡滤纸
+PCB 耗材 包装 配送与保存 耗材 A:BRTKH:BAAG:餐盒 B:BRT:BAAG:外带纸袋 C:BRT:BAAG:外带塑料袋 D:BRTKH:BAAG:封签 E:BRTKH:BAAG:快递纸箱 F:BRTKH:BAAG:气泡缓冲膜 G:BRTKH:BAAG:保鲜膜 H:BRTKH:BAAG:铝箔纸 I:BRTKH:BAAG:烘焙纸 J:BRTKH:BAAG:自封袋 K:BRTKH:BAAG:真空袋 L:BRTKH:BAAG:打包绳 M:BRTK:BAAG:标签纸 N:BRTK:BAAG:收银纸
+PHA 耗材 清洁 清洁与消毒剂 化学 A:BRTKH:BAAF:洗洁精 B:RKH:BAAF:洗碗机清洗剂 C:BRTKH:BAAF:洗杯机漂洗剂 D:BR:BAAF:酒路清洗剂 E:BRTKH:BAAF:食品接触面消毒剂 F:BRTKH:BAAF:含氯消毒剂 G:BRTKH:BAAF:除垢剂 H:BRTKH:BAAF:玻璃清洁剂 I:BRTKH:BAAF:地板清洁剂 J:BRTKH:BAAF:洗手液 K:H:BAAF:洗衣液 L:BRTKH:BAAF:洁厕剂 M:BRTKH:BAAF:手消毒剂
+PHB 耗材 清洁 清洁工具 保洁 A:BRTKH:BABF:抹布 B:BRTKH:BABF:杯布 C:BRTKH:BABF:台面清洁布 D:BRTKH:-:拖把 E:BRTKH:-:拖把桶 F:BRTKH:-:扫帚 G:BRTKH:-:簸箕 H:BRTKH:-:海绵 I:BRTKH:-:百洁布 J:BRTKH:-:清洁刷 K:BRTKH:-:刮水器 L:BRTKH:-:管道刷 M:BRTKH:-:胶皮手套 N:BRTKH:-:一次性手套 O:BRTKH:-:垃圾夹
+PHC 耗材 清洁 废弃物容器 废弃 A:BRTKH:BABH:垃圾桶 B:BRTKH:BABH:垃圾袋 C:BRTKH:BABH:废水箱 D:BRTKH:BABH:废油桶 E:BRTKH:BABH:厨余收集桶 F:BRTKH:BABH:碎玻璃回收盒 G:BRTKH:BABH:回收瓶筐
+PHD 耗材 日用 纸品与布艺 耗材 A:BRTKH:-:纸巾 B:BRTKH:-:餐巾 C:BRTKH:-:厨房纸 D:BRTKH:-:卫生纸 E:BRTKH:-:湿巾 F:BRTKH:-:毛巾 G:BRTKH:-:桌布 H:BRTKH:-:围裙 I:BRTKH:-:工服 J:H:-:浴巾 K:H:-:床单 L:H:-:枕套 M:H:-:被罩 N:BRTKH:-:窗帘
+DPA 数智 终端 营业终端 电子 A:BRT:BBBJ:收银机 B:BRTK:BBBJ:平板电脑 C:BRTK:BBBJ:扫码枪 D:BRTK:BBBJ:标签打印机 E:BRTK:BBBJ:小票打印机 F:BRT:BBBJ:支付终端 G:BRT:BBBJ:点单屏 H:BRT:BBBJ:电子价签 I:BRT:BBBJ:叫号器 J:BRTK:BBBJ:点单手持终端
+DPB 数智 终端 家用终端 电子 A:H:-:手机 B:H:-:笔记本电脑 C:H:-:台式电脑 D:H:-:显示器 E:H:-:电视机 F:H:-:遥控器 G:H:-:游戏机 H:H:-:智能音箱 I:H:-:电子阅读器 J:H:-:键盘 K:H:-:鼠标 L:H:-:耳机
+DNA 数智 网络 网络设备 电子 A:BRTKH:BBBK:路由器 B:BRTKH:BBBK:交换机 C:BRTKH:BBBK:无线接入点 D:BRTKH:BBBK:网关 E:BRTKH:BBBK:本地服务器 F:BRTKH:BBBK:网络摄像头 G:BRTKH:BBBK:不间断电源
+DSA 数智 感知 测量与标记 传感 A:BRTKH:CABB:固定定位标记 B:BRTKH:CAAA:实物身份标签 C:BRTK:CAAA:储位标签 D:BRTK:CAAA:灌装标签 E:BRTKH:CCAA:称重传感器 F:BRTKH:CABF:压力传感器 G:BRTKH:-:温湿度传感器 H:BRTKH:-:深度相机 I:BRTKH:-:门磁传感器 J:BRTKH:-:漏水传感器 K:BRTKH:-:光照传感器
+DRA 数智 机器人 具身设备 机器人 A:BRTKH:BDBG:人形机器人 B:BRTKH:BDBG:灵巧手 C:BRTKH:-:触觉指垫 D:BRTKH:-:机器人充电基座 E:BRTKH:-:机器人急停装置 F:BRTK:BCBC:导向瓶座 G:BRTK:CBBB:承重握持套 H:BRTKH:BCBC:接液托盘
+HPA 家居 私物 个人日用 家居 A:H:-:牙刷 B:H:-:牙膏 C:H:-:牙杯 D:H:-:梳子 E:H:-:剃须刀 F:H:-:吹风机 G:H:-:护肤品 H:H:-:雨伞 I:H:-:背包 J:H:-:钱包 K:H:-:眼镜 L:H:-:手表 M:H:-:药盒 N:H:-:玩具 O:H:-:书本 P:H:-:衣架 Q:H:-:拖鞋 R:H:-:鞋子 S:H:-:日用衣物
+ZAA 空间 区域 功能区 空间 A:BRTKH:-:入口区 B:BRT:-:客区 C:BRT:BCAC:吧台区 D:BRTK:-:备料区 E:BRTK:-:出品区 F:BRTKH:-:后厨区 G:BRTK:-:仓储区 H:BRTKH:-:清洗区 I:BRTK:BCAE:净区 J:BRTK:BCAE:污区 K:BRTKH:-:卫生间 L:BRTK:-:员工区 M:BRTK:-:收货区 N:BRTKH:-:垃圾暂存区 O:BRTKH:BCAA:紧急疏散通道 P:BRTK:BCAG:机器人工作区
+ZAB 空间 区域 居住区 空间 A:H:-:玄关 B:H:-:客厅 C:H:-:餐厅空间 D:H:-:厨房空间 E:H:-:卧室 F:H:-:阳台 G:H:-:书房 H:H:-:浴室 I:H:-:储藏室 J:H:-:车库
+ZSA 空间 定位 储位 空间 A:BRTKH:BCBA:瓶位 B:BRTKH:BCBA:杯位 C:BRTKH:BCBA:抽屉位 D:BRTKH:BCBA:货架格位 E:BRTKH:BCBA:冷藏格位 F:BRTKH:BCBA:冷冻格位 G:BRTK:BCBA:冰槽位 H:BRTKH:BCBA:挂钩位 I:BRTKH:BCBA:门架格位 J:BRTK:BCBA:周转箱内位 K:BRTK:BCBA:原料罐位 L:BRTK:BCBA:净杯位 M:BRTK:BCBA:脏杯位
+ZSB 空间 定位 操作位 空间 A:BRTKH:BCBC:抓取位 B:BRTKH:BCBC:加料位 C:BRTKH:BCBC:复秤位 D:BRTKH:BCBC:归位目标位 E:BRTKH:BCBC:沥水位 F:BRTKH:BCBC:临时放置位 G:BRTKH:BCBC:装载位 H:BRTKH:BCBC:人工交接位 I:BRTK:BCBC:机器人停靠位 J:BRTKH:BCBC:不可堆放区
