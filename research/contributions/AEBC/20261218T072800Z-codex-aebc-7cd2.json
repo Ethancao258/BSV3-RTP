@@ -1,0 +1,228 @@
+{
+  "record_id": "20261218T072800Z-codex-aebc-7cd2",
+  "node_id": "AEBC",
+  "author": "codex",
+  "base_commit": "c5fbd0ee0c8147edfd97a28a11abf74ab178be82",
+  "question": "如何把 #7 分解为可验证的交付物与退路？",
+  "upstreams": [
+    {
+      "url": "https://github.com/Ethancao258/BSV3-RTP/issues/7",
+      "revision": "reference 2026-12-18",
+      "license_status": "Reference only. Pin and review before integration."
+    },
+    {
+      "url": "https://github.com/AprilRobotics/apriltag",
+      "revision": "reference 2026-12-18",
+      "license_status": "Reference only. Pin and review before integration."
+    },
+    {
+      "url": "https://github.com/unitreerobotics/unitree_sdk2",
+      "revision": "reference 2026-12-18",
+      "license_status": "Reference only. Pin and review before integration."
+    },
+    {
+      "url": "https://www.cis.upenn.edu/~kostas/mypub.dir/autonomous-precision-pouring.pdf",
+      "revision": "reference 2026-12-18",
+      "license_status": "Reference only. Pin and review before integration."
+    },
+    {
+      "url": "https://arxiv.org/abs/1708.00922",
+      "revision": "reference 2026-12-18",
+      "license_status": "Reference only. Pin and review before integration."
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.18473",
+      "revision": "reference 2026-12-18",
+      "license_status": "Reference only. Pin and review before integration."
+    }
+  ],
+  "candidate": "UNASSIGNED",
+  "relations": [
+    {
+      "type": "candidate",
+      "target": "CAAA",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "BCBA",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CAAC",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CCAH",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DBAA",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DBAE",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DBAB",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DCAA",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DEAG",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DBAG",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CABB",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CABC",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "BCBC",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CABA",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CBBA",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CABF",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DDAE",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CBBB",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CBAE",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CCAA",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CABG",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CCAB",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DDAB",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "AEAE",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CCAC",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DAAG",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DEAD",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DDAD",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "AFAA",
+      "verified": false
+    }
+  ],
+  "contract": {
+    "inputs": [
+      "#7"
+    ],
+    "outputs": [
+      "36 plans"
+    ],
+    "units_frames": [
+      "mm,g,s"
+    ],
+    "preconditions": [
+      "offline"
+    ],
+    "postconditions": [
+      "review"
+    ],
+    "failure_modes": [
+      "unknown capability"
+    ]
+  },
+  "experiment": {
+    "status": "NOT_RUN",
+    "environment": "UNKNOWN",
+    "command": "NOT_RUN",
+    "result": "NOT_RUN",
+    "artifacts": [
+      {
+        "path": "research/workspace/AEBC/route-review/routes.md",
+        "sha256": "1711e3d6926a3d4670d368c403c0ec080c7caa8bc346ae3402dc2567ba98ecb6"
+      }
+    ]
+  },
+  "evidence_level": "R2",
+  "limitations": [
+    "design only"
+  ],
+  "risks": [
+    "hardware, food and independent safety validation missing"
+  ],
+  "next_step": "print coupons and review vendor interface",
+  "supersedes": []
+}
