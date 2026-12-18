@@ -1,0 +1,15 @@
+test_ambiguous (__main__.Test.test_ambiguous) ... ok
+test_evidence (__main__.Test.test_evidence) ... ok
+test_example (__main__.Test.test_example) ... ok
+test_flat_export (__main__.Test.test_flat_export) ... ok
+test_full_release (__main__.Test.test_full_release) ... ok
+test_opaque_sku (__main__.Test.test_opaque_sku) ... ok
+test_refusal (__main__.Test.test_refusal) ... ok
+test_reject_corrupt (__main__.Test.test_reject_corrupt) ... ok
+test_rtp (__main__.Test.test_rtp) ... ok
+test_scopes (__main__.Test.test_scopes) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.100s
+
+OK

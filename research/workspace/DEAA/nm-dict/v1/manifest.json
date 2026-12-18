@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "namespace": "NM",
+  "count": 796,
+  "issued": "2026-12-19",
+  "sha256": {
+    "registry.txt": "f6ebbe2abb332443b10caa076983f7b477de00f555b2d6ca8cd43d4a8712a35c",
+    "nmdict.py": "874929a55ed1916835e270f2f7bd9280434cd882e621bb831d83b995e7e91d3d"
+  }
+}
