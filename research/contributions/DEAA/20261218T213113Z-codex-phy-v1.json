@@ -1,0 +1,132 @@
+{
+  "record_id": "20261218T213113Z-codex-phy-v1",
+  "node_id": "DEAA",
+  "author": "codex",
+  "base_commit": "c5fbd0ee0c8147edfd97a28a11abf74ab178be82",
+  "question": "能否独立保存物理实体类型、局部力学属性与视觉观测，避免由商品和形状决定身份？",
+  "upstreams": [
+    {
+      "url": "https://github.com/Ethancao258/BSV3-RTP",
+      "revision": "c47035025076adca8babba8c352bd54dd86a6f4a",
+      "license_status": "same repository, public NM crosswalk"
+    },
+    {
+      "url": "https://behavior.stanford.edu/getting_started/important_concepts.html",
+      "revision": "2026-12-19 CN reference",
+      "license_status": "concept reference only"
+    },
+    {
+      "url": "https://www.w3.org/TR/vocab-ssn/",
+      "revision": "2026-12-19 CN reference",
+      "license_status": "concept reference only"
+    },
+    {
+      "url": "https://arxiv.org/abs/1502.03143",
+      "revision": "2026-12-19 CN reference",
+      "license_status": "concept reference only"
+    },
+    {
+      "url": "https://eclass.eu/support/faq",
+      "revision": "2026-12-19 CN reference",
+      "license_status": "concept reference only"
+    },
+    {
+      "url": "https://ref.gs1.org/standards/global-traceability/",
+      "revision": "2026-12-19 CN reference",
+      "license_status": "concept reference only"
+    }
+  ],
+  "candidate": "UNASSIGNED",
+  "relations": [
+    {
+      "type": "candidate",
+      "target": "BDAA",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "BDAC",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "BDAB",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "BDAD",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CAAC",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DEAB",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CABF",
+      "verified": false
+    }
+  ],
+  "contract": {
+    "inputs": [
+      "typed physical ref",
+      "per-zone observations",
+      "signed-source precondition"
+    ],
+    "outputs": [
+      "facts only, incomplete or hold"
+    ],
+    "units_frames": [
+      "UTC ms",
+      "mm",
+      "N",
+      "g",
+      "pose m xyzw"
+    ],
+    "preconditions": [
+      "trusted caller and clock"
+    ],
+    "postconditions": [
+      "never authorize action"
+    ],
+    "failure_modes": [
+      "wrong source",
+      "stale",
+      "conflicting observations",
+      "unverified compliance"
+    ]
+  },
+  "experiment": {
+    "status": "PASS",
+    "environment": "CPython 3.12.16 stdlib",
+    "command": "python3 dictionary/physical/v1/test_phy.py",
+    "result": "10 groups; 12 synthetic section/wall combinations invariant. 90 types, 796 historical terms and 85 expansion examples. No hardware.",
+    "artifacts": [
+      "dictionary/physical/v1/README.md",
+      "dictionary/physical/v1/types.tsv",
+      "dictionary/physical/v1/legacy.tsv",
+      "dictionary/physical/v1/sectors.tsv",
+      "dictionary/physical/v1/physical.py",
+      "dictionary/physical/v1/test_phy.py",
+      "dictionary/physical/v1/wire.schema.json",
+      "dictionary/physical/v1/sample.json",
+      "dictionary/physical/v1/lock.json"
+    ]
+  },
+  "evidence_level": "R3",
+  "limitations": [
+    "no real camera, scanner, force sensor or live robot test"
+  ],
+  "risks": [
+    "copied labels; untrusted observations require independent source verification"
+  ],
+  "next_step": "CAAC and BDAC blind scan and observation review before movement",
+  "supersedes": []
+}
