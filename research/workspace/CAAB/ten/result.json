@@ -1,0 +1,148 @@
+{
+  "vision": {
+    "same": {
+      "tied": 8,
+      "expected_correct": [
+        6.0,
+        6.0,
+        6.0
+      ],
+      "unique_accepted": [
+        8,
+        9
+      ],
+      "unique_wrong": 0
+    },
+    "supplier": {
+      "tied": 8,
+      "expected_correct": [
+        3.5,
+        4.5,
+        5.0
+      ],
+      "unique_accepted": [
+        4,
+        9
+      ],
+      "unique_wrong": 1
+    },
+    "occlusion": {
+      "tied": 0,
+      "expected_correct": [
+        2.0,
+        2.0,
+        6.0
+      ],
+      "unique_accepted": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "unique_wrong": 8
+    }
+  },
+  "qr": {
+    "clear": {
+      "decoded": 10,
+      "hold": 0,
+      "linked": 8,
+      "id_only": 2,
+      "naive_wrong": 0,
+      "wrong": 0
+    },
+    "turned": {
+      "decoded": 10,
+      "hold": 0,
+      "linked": 8,
+      "id_only": 2,
+      "naive_wrong": 0,
+      "wrong": 0
+    },
+    "covered": {
+      "decoded": 5,
+      "hold": 5,
+      "linked": 3,
+      "id_only": 2,
+      "naive_wrong": 0,
+      "wrong": 0
+    },
+    "duplicate": {
+      "decoded": 10,
+      "hold": 2,
+      "linked": 7,
+      "id_only": 1,
+      "naive_wrong": 1,
+      "wrong": 0
+    },
+    "swapped": {
+      "decoded": 10,
+      "hold": 2,
+      "linked": 7,
+      "id_only": 1,
+      "naive_wrong": 2,
+      "wrong": 0
+    },
+    "two_misapplied": {
+      "decoded": 10,
+      "hold": 2,
+      "linked": 6,
+      "id_only": 2,
+      "naive_wrong": 2,
+      "wrong": 0
+    },
+    "lost_track": {
+      "decoded": 10,
+      "hold": 2,
+      "linked": 7,
+      "id_only": 1,
+      "naive_wrong": 0,
+      "wrong": 0
+    },
+    "expired": {
+      "decoded": 10,
+      "hold": 2,
+      "linked": 7,
+      "id_only": 1,
+      "naive_wrong": 0,
+      "wrong": 0
+    },
+    "no_role": {
+      "decoded": 10,
+      "hold": 0,
+      "linked": 0,
+      "id_only": 10,
+      "naive_wrong": 0,
+      "wrong": 0
+    },
+    "unobserved_transfer": {
+      "decoded": 10,
+      "hold": 0,
+      "linked": 8,
+      "id_only": 2,
+      "naive_wrong": 2,
+      "wrong": 2
+    }
+  },
+  "guarded_batch": {
+    "normal": 10,
+    "no_witness": 0,
+    "swap": 8,
+    "duplicate": 8,
+    "position": 9,
+    "interrupted": 9,
+    "expired": 9,
+    "partial": 0,
+    "rollback": 0
+  },
+  "microseconds": [
+    2206.69,
+    40.28
+  ]
+}
