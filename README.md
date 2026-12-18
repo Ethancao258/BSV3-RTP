@@ -1,6 +1,12 @@
 # BSV3-RTP
 BSV3 Robotics Technology Tree and Research Platform
 
+## 统一物理词典 PHY 1.0.0
+
+[接入规则](dictionary/physical/v1/README.md) · [90 个物理类型](dictionary/physical/v1/types.tsv) · [机器接口](dictionary/physical/v1/wire.schema.json) · [样例](dictionary/physical/v1/sample.json) · [冻结清单](dictionary/physical/v1/lock.json)
+
+所有物理对象研究先引用 PHY 类型与版本。瓶体统一使用 PHY:BOTL。圆方、尺寸是观测，壁体响应是带条件的独立证据。原 NM 用途、SKU、实物身份、位置、标签和 RTP 研发任务分别维护。不得由类别自动授权动作。
+
 ## 研发协作入口
 
 - [团队协作手册（中文）](docs/TEAM_HANDBOOK.md)

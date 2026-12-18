@@ -68,6 +68,16 @@ def main():
             seen.add(d["record_id"])
         except Exception as e:
             raise ValueError(str(file) + ": " + str(e)) from e
+    # Frozen physical vocabulary. Keep historical versions verifiable.
+    physical_dir = ROOT / "dictionary/physical/v1"
+    lock_bytes = (physical_dir / "lock.json").read_bytes().replace(b"\r\n",b"\n")
+    require(hashlib.sha256(lock_bytes).hexdigest() == "750d1fc78042ebf7691fd19e5d5e4207fd31f94eaed77f72ec219a8af9fbefcf","PHY/1.0.0 lock changed")
+    # Check source as data. A pull request must not supply its own verifier.
+    phy = json.loads(lock_bytes)
+    for name, expected in phy["sha256"].items():
+        data = (physical_dir / name).read_bytes().replace(b"\r\n", b"\n")
+        require(hashlib.sha256(data).hexdigest() == expected, "Frozen PHY file changed: " + name)
+    print("PHY_OK: 1.0.0, 90 types. No action authorized.")
     print(f"STRUCTURE_OK: {len(ids)} frozen IDs; {len(records)} contribution records. No physical acceptance implied.")
 if __name__ == "__main__":
     main()

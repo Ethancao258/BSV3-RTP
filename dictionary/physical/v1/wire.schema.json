@@ -1,0 +1,699 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$defs": {
+  "ref": {
+   "type": "object",
+   "properties": {
+    "site": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 160,
+     "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+    },
+    "issuer": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 160,
+     "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+    },
+    "subject": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 160,
+     "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+    },
+    "revision": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 160,
+     "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+    },
+    "type": {
+     "enum": [
+      "PHY:BOTL",
+      "PHY:JARV",
+      "PHY:JUGS",
+      "PHY:DRUM",
+      "PHY:CUPS",
+      "PHY:BOWL",
+      "PHY:TRAY",
+      "PHY:CASE",
+      "PHY:BASK",
+      "PHY:BAGS",
+      "PHY:TUBE",
+      "PHY:PACK",
+      "PHY:POTS",
+      "PHY:VSSL",
+      "PHY:CAPS",
+      "PHY:PLUG",
+      "PHY:SPOU",
+      "PHY:PUMP",
+      "PHY:PIPE",
+      "PHY:VALV",
+      "PHY:CONN",
+      "PHY:SEAL",
+      "PHY:FILT",
+      "PHY:GRIP",
+      "PHY:SLVE",
+      "PHY:SPOO",
+      "PHY:SCOP",
+      "PHY:TONG",
+      "PHY:RODS",
+      "PHY:FORK",
+      "PHY:BLAD",
+      "PHY:LEVR",
+      "PHY:WHIS",
+      "PHY:BRSH",
+      "PHY:BORD",
+      "PHY:MOLD",
+      "PHY:WGHT",
+      "PHY:SHEE",
+      "PHY:ROLL",
+      "PHY:TEXT",
+      "PHY:GLOV",
+      "PHY:SPNG",
+      "PHY:CORD",
+      "PHY:TAGG",
+      "PHY:COLD",
+      "PHY:HEAT",
+      "PHY:MIXR",
+      "PHY:DISP",
+      "PHY:SELR",
+      "PHY:WASH",
+      "PHY:HVAC",
+      "PHY:BELT",
+      "PHY:CART",
+      "PHY:ROBT",
+      "PHY:HAND",
+      "PHY:DOCK",
+      "PHY:SCAL",
+      "PHY:SENS",
+      "PHY:METR",
+      "PHY:CAMR",
+      "PHY:READ",
+      "PHY:PRNT",
+      "PHY:TERM",
+      "PHY:NETW",
+      "PHY:POWR",
+      "PHY:SWCH",
+      "PHY:RACK",
+      "PHY:CABT",
+      "PHY:DRAW",
+      "PHY:DOOR",
+      "PHY:LOCK",
+      "PHY:TABL",
+      "PHY:SEAT",
+      "PHY:SINK",
+      "PHY:BASE",
+      "PHY:PALT",
+      "PHY:MATT",
+      "PHY:PIEC",
+      "PHY:ZONE",
+      "PHY:SLOT",
+      "PHY:SPOT",
+      "PHY:PATH",
+      "PHY:LAMP",
+      "PHY:WIND",
+      "PHY:LIFT",
+      "PHY:BEDF",
+      "PHY:BOOK",
+      "PHY:EYEW",
+      "PHY:SHOE",
+      "PHY:KEYS"
+     ]
+    },
+    "version": {
+     "const": "1.0.0"
+    }
+   },
+   "required": [
+    "site",
+    "issuer",
+    "subject",
+    "revision",
+    "type",
+    "version"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "type": "object",
+ "properties": {
+  "ref": {
+   "$ref": "#/$defs/ref"
+  },
+  "events": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "event": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160,
+      "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+     },
+     "ref": {
+      "$ref": "#/$defs/ref"
+     },
+     "property": {
+      "enum": [
+       "section",
+       "width_mm",
+       "height_mm",
+       "depth_mm",
+       "surface",
+       "wall_response",
+       "force_N",
+       "deflection_mm",
+       "mass_g",
+       "material",
+       "fragility",
+       "phase",
+       "temperature_C",
+       "static_friction",
+       "pose"
+      ]
+     },
+     "value": {},
+     "method": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160,
+      "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+     },
+     "source": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160,
+      "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+     },
+     "protocol": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160,
+      "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+     },
+     "zone": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160,
+      "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+     },
+     "context": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160,
+      "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+     },
+     "at_ms": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+     },
+     "until_ms": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+     }
+    },
+    "required": [
+     "event",
+     "ref",
+     "property",
+     "value",
+     "method",
+     "source",
+     "protocol",
+     "zone",
+     "context",
+     "at_ms",
+     "until_ms"
+    ],
+    "additionalProperties": false,
+    "allOf": [
+     {
+      "if": {
+       "properties": {
+        "property": {
+         "const": "section"
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "method": {
+         "enum": [
+          "vision",
+          "manual"
+         ]
+        },
+        "value": {
+         "enum": [
+          "round",
+          "square",
+          "oval",
+          "irregular",
+          "other"
+         ]
+        }
+       }
+      }
+     },
+     {
+      "if": {
+       "properties": {
+        "property": {
+         "const": "width_mm"
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "method": {
+         "enum": [
+          "vision",
+          "gauge"
+         ]
+        },
+        "value": {
+         "type": "number",
+         "exclusiveMinimum": 0,
+         "exclusiveMaximum": 1000000000000000.0
+        }
+       }
+      }
+     },
+     {
+      "if": {
+       "properties": {
+        "property": {
+         "const": "height_mm"
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "method": {
+         "enum": [
+          "vision",
+          "gauge"
+         ]
+        },
+        "value": {
+         "type": "number",
+         "exclusiveMinimum": 0,
+         "exclusiveMaximum": 1000000000000000.0
+        }
+       }
+      }
+     },
+     {
+      "if": {
+       "properties": {
+        "property": {
+         "const": "depth_mm"
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "method": {
+         "enum": [
+          "vision",
+          "gauge"
+         ]
+        },
+        "value": {
+         "type": "number",
+         "exclusiveMinimum": 0,
+         "exclusiveMaximum": 1000000000000000.0
+        }
+       }
+      }
+     },
+     {
+      "if": {
+       "properties": {
+        "property": {
+         "const": "surface"
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "method": {
+         "enum": [
+          "vision",
+          "manual",
+          "sensor"
+         ]
+        },
+        "value": {
+         "enum": [
+          "wet",
+          "dry",
+          "oily",
+          "frosted"
+         ]
+        }
+       }
+      }
+     },
+     {
+      "if": {
+       "properties": {
+        "property": {
+         "const": "wall_response"
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "method": {
+         "enum": [
+          "fixture"
+         ]
+        },
+        "value": {
+         "enum": [
+          "rigid",
+          "compliant",
+          "flexible"
+         ]
+        }
+       }
+      }
+     },
+     {
+      "if": {
+       "properties": {
+        "property": {
+         "const": "force_N"
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "method": {
+         "enum": [
+          "fixture"
+         ]
+        },
+        "value": {
+         "type": "number",
+         "exclusiveMinimum": 0,
+         "exclusiveMaximum": 1000000000000000.0
+        }
+       }
+      }
+     },
+     {
+      "if": {
+       "properties": {
+        "property": {
+         "const": "deflection_mm"
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "method": {
+         "enum": [
+          "fixture"
+         ]
+        },
+        "value": {
+         "type": "number",
+         "exclusiveMinimum": 0,
+         "exclusiveMaximum": 1000000000000000.0
+        }
+       }
+      }
+     },
+     {
+      "if": {
+       "properties": {
+        "property": {
+         "const": "mass_g"
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "method": {
+         "enum": [
+          "scale"
+         ]
+        },
+        "value": {
+         "type": "number",
+         "exclusiveMinimum": 0,
+         "exclusiveMaximum": 1000000000000000.0
+        }
+       }
+      }
+     },
+     {
+      "if": {
+       "properties": {
+        "property": {
+         "const": "material"
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "method": {
+         "enum": [
+          "document",
+          "lab"
+         ]
+        },
+        "value": {
+         "enum": [
+          "glass",
+          "metal",
+          "polymer",
+          "paper",
+          "ceramic",
+          "wood",
+          "fabric",
+          "composite",
+          "other"
+         ]
+        }
+       }
+      }
+     },
+     {
+      "if": {
+       "properties": {
+        "property": {
+         "const": "fragility"
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "method": {
+         "enum": [
+          "document",
+          "fixture"
+         ]
+        },
+        "value": {
+         "enum": [
+          "fragile",
+          "impact_sensitive",
+          "reviewed_other"
+         ]
+        }
+       }
+      }
+     },
+     {
+      "if": {
+       "properties": {
+        "property": {
+         "const": "phase"
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "method": {
+         "enum": [
+          "manual",
+          "sensor",
+          "vision"
+         ]
+        },
+        "value": {
+         "enum": [
+          "solid",
+          "liquid",
+          "gas",
+          "multiphase",
+          "paste",
+          "powder",
+          "granular",
+          "foam",
+          "gel"
+         ]
+        }
+       }
+      }
+     },
+     {
+      "if": {
+       "properties": {
+        "property": {
+         "const": "temperature_C"
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "method": {
+         "enum": [
+          "sensor"
+         ]
+        },
+        "value": {
+         "type": "number",
+         "minimum": -273.15,
+         "exclusiveMaximum": 1000000.0
+        }
+       }
+      }
+     },
+     {
+      "if": {
+       "properties": {
+        "property": {
+         "const": "static_friction"
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "method": {
+         "enum": [
+          "fixture"
+         ]
+        },
+        "value": {
+         "type": "number",
+         "exclusiveMinimum": 0,
+         "exclusiveMaximum": 1000000000000000.0
+        }
+       }
+      }
+     },
+     {
+      "if": {
+       "properties": {
+        "property": {
+         "const": "pose"
+        }
+       }
+      },
+      "then": {
+       "properties": {
+        "method": {
+         "enum": [
+          "vision",
+          "tracker"
+         ]
+        },
+        "value": {
+         "type": "object",
+         "properties": {
+          "frame": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 160,
+           "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+          },
+          "xyz_m": {
+           "type": "array",
+           "items": {
+            "type": "number"
+           },
+           "minItems": 3,
+           "maxItems": 3
+          },
+          "xyzw": {
+           "type": "array",
+           "items": {
+            "type": "number"
+           },
+           "minItems": 4,
+           "maxItems": 4
+          }
+         },
+         "required": [
+          "frame",
+          "xyz_m",
+          "xyzw"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     }
+    ]
+   }
+  },
+  "zone": {
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 160,
+   "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+  },
+  "context": {
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 160,
+   "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+  },
+  "now": {
+   "type": "integer",
+   "minimum": 0,
+   "maximum": 9007199254740991
+  },
+  "required": {
+   "type": "array",
+   "items": {
+    "enum": [
+     "section",
+     "width_mm",
+     "height_mm",
+     "depth_mm",
+     "surface",
+     "wall_response",
+     "force_N",
+     "deflection_mm",
+     "mass_g",
+     "material",
+     "fragility",
+     "phase",
+     "temperature_C",
+     "static_friction",
+     "pose"
+    ]
+   },
+   "minItems": 1
+  }
+ },
+ "required": [
+  "ref",
+  "events",
+  "zone",
+  "context",
+  "now",
+  "required"
+ ],
+ "additionalProperties": false
+}
