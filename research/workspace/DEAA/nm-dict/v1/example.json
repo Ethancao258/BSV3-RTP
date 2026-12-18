@@ -1,0 +1,42 @@
+{
+  "scope": "SYNTHETIC_ONLY",
+  "container_concept": "NM:VBAI",
+  "slot_concept": "NM:ZSAA",
+  "plan": {
+    "tenant_id": "DEMO-tenant_id",
+    "store_id": "DEMO-store_id",
+    "asset_id": "DEMO-asset_id",
+    "place_id": "DEMO-place_id",
+    "material_id": "DEMO-material_id",
+    "stock_lot_id": "DEMO-stock_lot_id",
+    "batch_id": "DEMO-batch_id",
+    "fill_id": "DEMO-fill_id",
+    "label_id": "DEMO-label_id",
+    "revision": "DEMO-revision",
+    "concept_id": "NM:FWAA",
+    "dictionary_version": "1.0.0"
+  },
+  "seen": {
+    "tenant_id": "DEMO-tenant_id",
+    "store_id": "DEMO-store_id",
+    "asset_id": "DEMO-asset_id",
+    "place_id": "DEMO-place_id",
+    "material_id": "DEMO-material_id",
+    "stock_lot_id": "DEMO-stock_lot_id",
+    "batch_id": "DEMO-batch_id",
+    "fill_id": "DEMO-fill_id",
+    "label_id": "DEMO-label_id",
+    "revision": "DEMO-revision",
+    "concept_id": "NM:FWAA",
+    "dictionary_version": "1.0.0",
+    "observed_ms": 2000,
+    "expires_ms": 2200,
+    "verified": true,
+    "revoked": false,
+    "conflict": false
+  },
+  "now_ms": 2100,
+  "max_age_ms": 110,
+  "expected": "EVIDENCE_MATCH_ONLY",
+  "action_allowed": false
+}
