@@ -77,6 +77,20 @@ def main():
     for name, expected in phy["sha256"].items():
         data = (physical_dir / name).read_bytes().replace(b"\r\n", b"\n")
         require(hashlib.sha256(data).hexdigest() == expected, "Frozen PHY file changed: " + name)
+    frozen_joint = {
+        "dictionary/joint/v1/README.md": "8ca5bd0fd5e9dcc91d8efca10954edb306fedef1bbc0b3b0d5d174b87b5319d9",
+        "dictionary/joint/v1/demo.json": "05e48804552886848eb53b7823c32c448556027c82897a52aa0602378e986a60",
+        "dictionary/joint/v1/joint.py": "50f34213a92657d6c3f734dfbd1a9d9b424631b6bcdc44d688d72f3943c0636c",
+        "dictionary/joint/v1/test_joint.py": "e8cf9b872aef9f11b42e44d05627b0220da318f30b8d6a29b7bf47bb7905eaaa",
+        "research/workspace/DEAA/nm-dict/v1/manifest.json": "b3ba2522d84b2d434099d479435219ff0c9518365eb57a61f370c7247fd699f4",
+        "research/workspace/DEAA/nm-dict/v1/nmdict.py": "874929a55ed1916835e270f2f7bd9280434cd882e621bb831d83b995e7e91d3d",
+        "research/workspace/DEAA/nm-dict/v1/registry.txt": "f6ebbe2abb332443b10caa076983f7b477de00f555b2d6ca8cd43d4a8712a35c",
+        "research/workspace/DEAA/nm-dict/v1/test_nm.py": "8ad8f7c31d3247a13c1ea337b00e0f3be278fe2570967f27cdae9bc68325f478"
+    }
+    for path, expected in frozen_joint.items():
+        payload = (ROOT / path).read_bytes().replace(b"\r\n", b"\n")
+        require(hashlib.sha256(payload).hexdigest() == expected, "NM or joint v1 changed: " + path)
+    print("NM + PHY joint v1 integrity OK")
     print("PHY_OK: 1.0.0, 90 types. No action authorized.")
     print(f"STRUCTURE_OK: {len(ids)} frozen IDs; {len(records)} contribution records. No physical acceptance implied.")
 if __name__ == "__main__":

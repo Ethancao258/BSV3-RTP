@@ -21,3 +21,7 @@
 ## 通用物理对象契约
 
 所有涉及物品、物质、空间、人机扫描的研究先读 dictionary/physical/v1/README.md 与 lock.json。引用 PHY: 四字母类型与版本，另存权威实例 ID。禁止从几何推定软硬或用商品键替代实物。对照表仅供检索。既有 RTP-DICT 不变。新增类型须先举无法以属性表达的反例，在独立新版本增量发布并保留旧版。执行 python3 dictionary/physical/v1/test_phy.py 和 python3 scripts/validate_rtp.py。
+
+## 统一入口 DEAA
+
+物品接入先读 dictionary/joint/v1/README.md。NM 1.0.0 四级概念码与 PHY 1.0.0 并行保留。按实例与修订关联，缺失或冲突禁止猜测。新版本增量发布，禁止覆盖冻结版。另跑 python3 research/workspace/DEAA/nm-dict/v1/test_nm.py 和 python3 dictionary/joint/v1/test_joint.py。

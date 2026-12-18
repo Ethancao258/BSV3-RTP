@@ -1,0 +1,51 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NINEMELD · 实物空间词典</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#103433;background:#f4f4ee;font:15px/1.6 "Microsoft YaHei","PingFang SC",sans-serif}main{max-width:1260px;padding:0 26px;margin:auto}header,nav,.line{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header{padding:20px 0;justify-content:space-between}strong{font:bold 21px Arial;letter-spacing:2px}a{color:inherit}button,input,select{color:inherit;background:#fff;border:1px solid #c9d5ce;border-radius:6px;padding:9px 14px;font:inherit;cursor:pointer}button:hover,.active{background:#11574e;color:white;border-color:#11574e}small{font-size:13px;color:#546e66}h1{margin:0;font-size:clamp(26px,3vw,39px)}.top{background:#103535;color:#fff;padding:23px 26px;border-radius:10px}.top small{color:#9dd3c5;font-family:monospace;letter-spacing:1.6px}#description{margin:6px 0 17px;color:#d2e3de}input{flex:1;min-width:150px;width:100%;cursor:text;color:#123c37;font-size:17px;padding:12px}.top button{background:#ffdda3;color:#163537;padding:12px 18px}nav{padding:18px 0}nav select{max-width:100%;margin-left:auto}.grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:15px}article,aside{background:white;border:1px solid #dae2da;border-radius:10px;min-width:0}#list{height:510px;overflow:auto}#list button{display:grid;grid-template-columns:100px 1fr 1fr;text-align:left;width:100%;border:none;border-bottom:1px solid #e0e9e3;border-radius:0;align-items:center;padding:12px 15px;gap:8px}#list button:hover,#list .picked{background:#e0f0e9;color:#143e34}#list code{color:#076454;font-weight:bold;font-size:15px}#list small{text-align:right}#status{border-bottom:1px solid #c3d4c8;padding:12px 15px;font-weight:bold}aside{padding:20px;overflow-wrap:anywhere}h2{font-size:28px;margin:6px 0}h3{font-size:15px;margin:13px 0 3px}p{margin:3px 0 10px}.mark{color:#a84b18;font-weight:bold}details{padding:12px 0;border-top:1px solid #e0e9e3}summary{cursor:pointer;font-weight:bold}pre{font:13px/1.5 monospace;white-space:pre-wrap;overflow-wrap:anywhere}footer{padding:18px 0 38px}.tag{font:bold 18px monospace;color:#0d7060}.tip{padding:10px;background:#f8f2e5;margin:14px 0;border-radius:5px;font-size:14px}.off{display:none}#examples{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}#examples button{background:none;border:none;padding:0 4px;font-size:14px;color:#c1e3d7;text-decoration:underline}#example{font-size:14px}#back{display:none}
+@media(max-width:760px){main{padding:0 12px}header{padding:14px 0}strong{font-size:17px}header small{font-size:11px}.top{padding:15px}.grid{grid-template-columns:100%}nav{gap:5px;padding:10px 0}nav button,nav select{padding:6px 9px;font-size:14px}nav select{margin:0}#list{height:285px}#list button{grid-template-columns:82px 1fr 1fr;padding:10px 8px;font-size:14px}#list code{font-size:14px}aside{padding:15px}#back{display:inline}#tree{font-size:13px}#examples{gap:8px}}
+</style><main><header><strong>NINEMELD</strong><small>NM　/　1.0.0　·　研发基线</small><a id="tree" href="https://github.com/Ethancao258/BSV3-RTP">GitHub ↗</a></header>
+<div class="top" id="top"><small>OBJECT & SPACE DICTIONARY</small><h1>实物空间词典</h1><p id="description">正在读取词典。若本地直接打开未加载，请用包内的离线完整版。</p><div class="line"><input id="q" type="search" aria-label="查找实物" placeholder="搜名称、别名、四字母或 RTP:BBAB"><button id="clear">全部重置</button></div><div id="examples"></div></div>
+<nav id="scene"></nav><div class="grid"><article><div id="status" role="status"></div><div id="list"></div></article><aside id="detail"></aside></div>
+<footer><div class="line"><button id="export">导出筛选 JSON</button><button id="all">下载完整通用词典</button><small>均不包含私有商品。场景是检索建议，不代表门店库存。</small></div>
+<details><summary>怎样读这本词典？</summary>NM 标识一个概念。四级路径用于分类，场景可以多选。原有商品码、实物码、位置码和批次码不变。单看名称不能识别具体一瓶，外部语义和研发节点均为候选。实际发出动作前另核身份、现场、任务、时效和安全条件。</details>
+<details><summary>如何新增、调整或停用？</summary>先检索别名和同义项。确需新义时提交四级路径、例子、排除项、风险与来源，经负责人审核后新发编号。旧页保留，旧号不得重用。应用按版本与摘要读取。</details></footer></main>
+<script id="payload" type="application/json">null</script><script>
+const $=id=>document.getElementById(id),txt=(id,v)=>$(id).textContent=v,el=(t,v,c)=>{const n=document.createElement(t);if(v!=null)n.textContent=v;if(c)n.className=c;return n},norm=x=>x.normalize('NFKC').trim().toLowerCase();
+let data,all,shown,scene='',root='',selected='',saved=[],names={},local=[],rows,amb;
+function dl(name,d){const a=el('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(d,null,2)],{type:'application/json'}));a.download=name+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)}
+function detail(x){
+ const box=$('detail');box.replaceChildren();if(!x){box.append(el('h2','等待选择'),el('p','请在结果中选择一个具体条目。未找到的名称先提交新增或别名提案。'));return}
+ box.append(el('span',x.id,'tag'),el('h2',x.path[3]),el('small',x.path.join('   ›   ')));
+ const field=(a,b)=>box.append(el('h3',a),el('p',b));
+ field('建议场景',x.scenes.map(k=>data.scenes[k]).join('　·　'))
+ if(x.aliases.length)field('检索别名',x.aliases.join('、'))
+ const items=local.filter(a=>a.concept_id===x.id)
+ if(items.length){field('P35.4 候选映射 · '+items.length+' 款','只读核对，不签发身份。');for(const a of items){const d=el('details');d.open=!!norm($('q').value)&&[a.sku,a.name,a.display_code,a.code,a.label_code].some(v=>norm(v)===norm($('q').value));d.append(el('summary',a.display_code+'　'+a.name),el('p',a.sku+' · 旧码 '+a.code+' · 标签码 '+a.label_code),el('p',a.comparison+' '+a.v13,a.comparison.includes('差异')?'mark':''));box.append(d)}}
+ field('记录类型 · '+({asset:'实物',place:'空间',material:'物料'}[x.kind]),x.collect.map(v=>names[v]||v).join('、'))
+ field('需要复核',x.checks.join(' · '))
+ field('研发关联 / 外部词义',[x.rtp_candidate||'研发关联待评估',x.behavior_candidate||'外部映射待评估'].join('　'))
+ box.append(el('div','仅定义类别。不能据此推断液体成分、安全阈值、可饮用性或真实位置。','tip'))
+ const d=el('details');d.append(el('summary','程序字段 JSON'),el('pre',JSON.stringify(x,null,2)));box.append(d)
+ const b=el('button','返回检索');b.id='back';b.onclick=()=>$('top').scrollIntoView();box.append(b)
+}
+function draw(){
+ const q=norm($('q').value);let set=data.ambiguous[q];let warning=set?'多义词，请选具体含义':/^[a-z]{4}$/.test(q)?'裸码仅供检索，请核对来源':'目录检索'
+ shown=all.filter(x=>(!scene||x.scenes.includes(scene))&&(!root||x.path[0]===root)&&(!q||(set?set.includes(x.id):x.search.includes(q))))
+ shown.sort((a,b)=>Number(b.best.includes(q))-Number(a.best.includes(q)))
+ txt('status',warning+'　·　'+shown.length+' 条')
+ const list=$('list');list.replaceChildren();list.scrollTop=0;let chosen=null
+ for(const x of shown){let b=el('button');b.append(el('code',x.id),el('b',x.path[3]),el('small',x.path[2]));b.onclick=()=>{list.querySelector('.picked')?.classList.remove('picked');b.className='picked';detail(x);if(innerWidth<=760)$('detail').scrollIntoView()};list.append(b);if(!chosen&&(!set||shown.length===1)){chosen=x;b.className='picked'}}
+ detail(chosen);document.querySelectorAll('nav button').forEach(b=>b.className=scene===b.value?'active':'')
+}
+function init(d){
+ data=d;local=d.private||[];names={parent_id:'直接父位',frame_id:'坐标系',pose_m_rad:'位姿（米、弧度）',observed_at:'观察时间',asset_id:'实物 ID',capacity_ml:'容量 mL',tare_g:'皮重 g',material:'材质',clean_state:'清洁状态',fill_id:'灌装 ID',model:'型号',power_state:'电源状态',interlock_id:'联锁编号',service_state:'维保状态',material_id:'物料 ID',stock_lot_id:'库存批',batch_id:'生产批',qty:'数量',unit:'单位',expires_at:'失效时间',review_status:'复核状态',dimensions_mm:'尺寸 mm',mass_g:'质量 g',condition:'物况',range:'量程',calibration_ref:'校准记录',calibrated_until:'校准有效期'}
+ all=d.records.map(x=>{const s=[x.id,x.id.slice(3),x.path[3],...x.aliases,...local.filter(a=>a.concept_id===x.id).flatMap(a=>[a.name,a.display_code,a.code,a.sku,a.label_code,a.v13])].map(norm);Object.defineProperties(x,{best:{value:s},search:{value:s.concat(x.path,x.rtp_candidate||'',x.behavior_candidate||'').map(norm).join(' ')}});return x})
+ txt('description',all.length+' 个标准概念　/　五类场景　/　'+(local.length?'含 '+local.length+' 款私有商品核对表':'通用版 · 不含私有商品'))
+ for(let [k,v] of Object.entries({'':'全部',...d.scenes})){let b=el('button',v);b.value=k;b.onclick=()=>{scene=k;draw()};$('scene').append(b)}
+ const sel=el('select');sel.ariaLabel='一级目录';sel.add(new Option('所有大类',''));for(let a of new Set(all.map(x=>x.path[0])))sel.add(new Option(a,a));sel.onchange=()=>{root=sel.value;draw()};$('scene').append(sel)
+ function change(q){scene=root=sel.value='';$('q').value=q;draw()}
+ for(let v of ['预调瓶','冰箱','冰','二氧化碳气瓶','冷藏格位',...(local.length?['St1','Ps1']:['熟珍珠'])]){let b=el('button',v);b.onclick=()=>change(v);$('examples').append(b)}
+ $('q').oninput=draw;$('clear').onclick=()=>change('');$('export').onclick=()=>dl('NM-selection',{version:d.version,records:shown});$('all').onclick=()=>dl('NM-1.0.0',{...d,private:undefined})
+ change('')
+}
+(async()=>{let d=JSON.parse($('payload').textContent);init(d||await(await fetch('./nm.json')).json())})().catch(()=>txt('description','词典未加载。请用包内离线 HTML 或先导出 nm.json。'))
+</script></html>

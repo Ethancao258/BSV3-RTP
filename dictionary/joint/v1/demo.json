@@ -1,0 +1,145 @@
+{
+  "zone": "sidewall",
+  "context": "snapshot-A",
+  "now": 1010,
+  "site": "demo",
+  "issuer": "local",
+  "token": "example-only",
+  "expected_nm": "NM:VBAB",
+  "snapshot": {
+    "labels": [
+      {
+        "ref": {
+          "site": "demo",
+          "issuer": "local",
+          "subject": "asset-001",
+          "revision": "1",
+          "type": "PHY:BOTL",
+          "version": "1.0.0"
+        },
+        "start_ms": 1000,
+        "until_ms": 2000,
+        "token": "example-only",
+        "active": true
+      }
+    ],
+    "assignments": [
+      {
+        "ref": {
+          "site": "demo",
+          "issuer": "local",
+          "subject": "asset-001",
+          "revision": "1",
+          "type": "PHY:BOTL",
+          "version": "1.0.0"
+        },
+        "start_ms": 1000,
+        "until_ms": 2000,
+        "nm": "NM:VBAB",
+        "nm_version": "1.0.0"
+      }
+    ],
+    "events": [
+      {
+        "ref": {
+          "site": "demo",
+          "issuer": "local",
+          "subject": "asset-001",
+          "revision": "1",
+          "type": "PHY:BOTL",
+          "version": "1.0.0"
+        },
+        "event": "demo-0",
+        "property": "section",
+        "value": "round",
+        "method": "vision",
+        "source": "simulated-only",
+        "protocol": "fixture-example-v1",
+        "zone": "sidewall",
+        "context": "snapshot-A",
+        "at_ms": 1000,
+        "until_ms": 2000
+      },
+      {
+        "ref": {
+          "site": "demo",
+          "issuer": "local",
+          "subject": "asset-001",
+          "revision": "1",
+          "type": "PHY:BOTL",
+          "version": "1.0.0"
+        },
+        "event": "demo-1",
+        "property": "surface",
+        "value": "dry",
+        "method": "manual",
+        "source": "simulated-only",
+        "protocol": "fixture-example-v1",
+        "zone": "sidewall",
+        "context": "snapshot-A",
+        "at_ms": 1000,
+        "until_ms": 2000
+      },
+      {
+        "ref": {
+          "site": "demo",
+          "issuer": "local",
+          "subject": "asset-001",
+          "revision": "1",
+          "type": "PHY:BOTL",
+          "version": "1.0.0"
+        },
+        "event": "demo-2",
+        "property": "wall_response",
+        "value": "rigid",
+        "method": "fixture",
+        "source": "simulated-only",
+        "protocol": "fixture-example-v1",
+        "zone": "sidewall",
+        "context": "snapshot-A",
+        "at_ms": 1000,
+        "until_ms": 2000
+      },
+      {
+        "ref": {
+          "site": "demo",
+          "issuer": "local",
+          "subject": "asset-001",
+          "revision": "1",
+          "type": "PHY:BOTL",
+          "version": "1.0.0"
+        },
+        "event": "material",
+        "property": "material",
+        "value": "glass",
+        "method": "document",
+        "source": "simulated-only",
+        "protocol": "fixture-example-v1",
+        "zone": "sidewall",
+        "context": "snapshot-A",
+        "at_ms": 1000,
+        "until_ms": 2000
+      },
+      {
+        "ref": {
+          "site": "demo",
+          "issuer": "local",
+          "subject": "asset-001",
+          "revision": "1",
+          "type": "PHY:BOTL",
+          "version": "1.0.0"
+        },
+        "event": "fragility",
+        "property": "fragility",
+        "value": "fragile",
+        "method": "document",
+        "source": "simulated-only",
+        "protocol": "fixture-example-v1",
+        "zone": "sidewall",
+        "context": "snapshot-A",
+        "at_ms": 1000,
+        "until_ms": 2000
+      }
+    ]
+  }
+}

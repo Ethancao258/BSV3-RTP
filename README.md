@@ -1,11 +1,15 @@
 # BSV3-RTP
 BSV3 Robotics Technology Tree and Research Platform
 
-## 统一物理词典 PHY 1.0.0
+## [双词典统一入口 · NM + PHY](dictionary/joint/v1/README.md)
+
+[四段概念码 NM 1.0.0](research/workspace/DEAA/nm-dict/v1/README.md) 与 PHY 1.0.0 并用。新接入先读 joint.py，无需改旧码。NM 决定概念与用途候选，PHY 描述实体及其有证据的物性，实例绑定独立核验。
+
+### 物理词典 PHY 1.0.0
 
 [接入规则](dictionary/physical/v1/README.md) · [90 个物理类型](dictionary/physical/v1/types.tsv) · [机器接口](dictionary/physical/v1/wire.schema.json) · [样例](dictionary/physical/v1/sample.json) · [冻结清单](dictionary/physical/v1/lock.json)
 
-所有物理对象研究先引用 PHY 类型与版本。瓶体统一使用 PHY:BOTL。圆方、尺寸是观测，壁体响应是带条件的独立证据。原 NM 用途、SKU、实物身份、位置、标签和 RTP 研发任务分别维护。不得由类别自动授权动作。
+物理对象研究需显式标注两套版本及未确认字段。瓶体统一使用 PHY:BOTL。圆方、尺寸是观测，壁体响应是带条件的独立证据。原 NM 用途、SKU、实物身份、位置、标签和 RTP 研发任务分别维护。不得由类别自动授权动作。
 
 ## 研发协作入口
 
