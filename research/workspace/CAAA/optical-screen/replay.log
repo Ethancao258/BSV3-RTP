@@ -1,0 +1,13 @@
+100 deterministic ledger replays; same two decoded images, no independent cups
+0 HOLD_ID
+1 HOLD_ID
+2 HOLD_ID
+3 HOLD_ID
+4 HOLD_MASS
+5 HOLD_MASS
+6 HOLD_MASS
+7 HOLD_RETURN
+8 SIM_REVIEW
+restart0 RECONCILE
+restart1 RECONCILE
+duplicate completed job RECONCILE; PASS
