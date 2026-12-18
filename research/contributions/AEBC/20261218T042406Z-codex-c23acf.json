@@ -1,0 +1,153 @@
+{
+  "record_id": "20261218T042406Z-codex-c23acf",
+  "node_id": "AEBC",
+  "author": "Codex",
+  "base_commit": "c5fbd0ee0c8147edfd97a28a11abf74ab178be82",
+  "question": "固定工位的第三方人形机器人怎样分阶段验收双料直调，避免总量掩盖单料偏差？",
+  "upstreams": [
+    {
+      "url": "https://github.com/Ethancao258/BSV3-RTP/pull/4",
+      "revision": "11ac585cd324eca849eb56d1f4568565d2e41c7a",
+      "license_status": "internal spec candidate only"
+    },
+    {
+      "url": "https://github.com/AprilRobotics/apriltag",
+      "revision": "AprilTag 3",
+      "license_status": "BSD, reference only"
+    },
+    {
+      "url": "https://github.com/zxing-cpp/zxing-cpp",
+      "revision": "unpinned",
+      "license_status": "Apache-2.0, reference only"
+    },
+    {
+      "url": "https://github.com/unitreerobotics/unitree_sdk2",
+      "revision": "unpinned",
+      "license_status": "VERIFY_BEFORE_USE"
+    },
+    {
+      "url": "https://github.com/nasa/astrobee",
+      "revision": "unpinned",
+      "license_status": "Apache-2.0, reference only"
+    },
+    {
+      "url": "https://www.cis.upenn.edu/~kostas/mypub.dir/autonomous-precision-pouring.pdf",
+      "revision": "2019",
+      "license_status": "reference only"
+    },
+    {
+      "url": "https://borowiecki.dev/pdf/2612.11498",
+      "revision": "Table 4",
+      "license_status": "reference only"
+    }
+  ],
+  "candidate": "UNASSIGNED",
+  "relations": [
+    {
+      "target": "CAAA",
+      "type": "candidate",
+      "verified": false
+    },
+    {
+      "target": "CABC",
+      "type": "candidate",
+      "verified": false
+    },
+    {
+      "target": "CABB",
+      "type": "candidate",
+      "verified": false
+    },
+    {
+      "target": "DBAB",
+      "type": "candidate",
+      "verified": false
+    },
+    {
+      "target": "CBBA",
+      "type": "candidate",
+      "verified": false
+    },
+    {
+      "target": "CCAB",
+      "type": "candidate",
+      "verified": false
+    },
+    {
+      "target": "DDAB",
+      "type": "candidate",
+      "verified": false
+    },
+    {
+      "target": "DDAE",
+      "type": "candidate",
+      "verified": false
+    },
+    {
+      "target": "DCAA",
+      "type": "candidate",
+      "verified": false
+    }
+  ],
+  "contract": {
+    "inputs": [
+      "attempts 1..100",
+      "reference cumulative net masses after A and A+B",
+      "flags per CSV",
+      "elapsed seconds"
+    ],
+    "outputs": [
+      "offline screening summary only"
+    ],
+    "units_frames": [
+      "g",
+      "s",
+      "camera px, horizontal FOV deg, range mm"
+    ],
+    "preconditions": [
+      "fixed configuration, independent observer and reference scale"
+    ],
+    "postconditions": [
+      "no actuation, no release"
+    ],
+    "failure_modes": [
+      "INVALID",
+      "INCOMPLETE",
+      "STOP",
+      "HOLD"
+    ]
+  },
+  "experiment": {
+    "status": "PARTIAL",
+    "environment": "CPython 3.12.16 stdlib, synthetic inputs only",
+    "command": "cd research/workspace/AEBC/first-cup && python3 test_audit.py && python3 audit.py 1920 70 500 && python3 audit.py 1920 70 200",
+    "result": "9/9 software tests passed. Ideal projection 1.372 and 3.431 px/module. CSV with synthetic 53+17 g misdose flagged both errors despite 70 g total. No real data or SDK runs.",
+    "artifacts": [
+      {
+        "path": "research/workspace/AEBC/first-cup/README.md",
+        "sha256": "eca486881d34f5f034ab0b4a7fa54c90662f2261ff4f7b135e2ee3b1205a3bde"
+      },
+      {
+        "path": "research/workspace/AEBC/first-cup/audit.py",
+        "sha256": "7cef6c4af5b00d2393c8b91e59efd571a26542162afeab08880978d4c6c05245"
+      },
+      {
+        "path": "research/workspace/AEBC/first-cup/test_audit.py",
+        "sha256": "6d2156ab9860d96a29edd1b4008e27bf0550682fb93b9a7918e492b22105809e"
+      },
+      {
+        "path": "research/workspace/AEBC/first-cup/trials.csv",
+        "sha256": "3b10016e5bf5271771d0dd0d717e5b52e64b7d9dbc6964c70b096cda2e5022db"
+      }
+    ]
+  },
+  "evidence_level": "R2",
+  "limitations": [
+    "软件自测只验证离线计算。未测镜头、实物、厂商接口和真实计量，未复原全部历史。"
+  ],
+  "risks": [
+    "错贴、双次执行、滑落、液流过冲、基座漂移、参考测量误差。"
+  ],
+  "next_step": "See #7. Test physical label distance matrix and obtain vendor capability evidence.",
+  "supersedes": []
+}
