@@ -1,0 +1,110 @@
+{
+  "node_id": "CAAB",
+  "record_id": "20261218T215701Z-codex-ten-bottles",
+  "author": "codex",
+  "base_commit": "03bc7484cfe0111fbbc692d2ecba43ab26754c9b",
+  "question": "Can a visual match or a valid QR alone identify an object after supplier or label changes?",
+  "upstreams": [
+    {
+      "url": "https://github.com/zxing-cpp/zxing-cpp",
+      "revision": "python 3.2.2",
+      "license_status": "Apache-2.0"
+    },
+    {
+      "url": "https://github.com/lincolnloop/python-qrcode",
+      "revision": "8.3.1",
+      "license_status": "BSD-3-Clause"
+    },
+    {
+      "url": "https://github.com/facebookresearch/sam3",
+      "revision": "reference",
+      "license_status": "terms review required"
+    },
+    {
+      "url": "https://github.com/facebookresearch/dinov3",
+      "revision": "reference",
+      "license_status": "DINOv3 license review required"
+    },
+    {
+      "url": "https://arxiv.org/abs/2004.01160",
+      "revision": "paper",
+      "license_status": "reference only"
+    },
+    {
+      "url": "https://www.herma.com/machines/products/labeling-machines/herma-152m-wel/",
+      "revision": "documentation",
+      "license_status": "reference only"
+    }
+  ],
+  "candidate": "UNASSIGNED",
+  "relations": [
+    {
+      "type": "candidate",
+      "target": "DEAA",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CAAA",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CCAH",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "BDAB",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CABA",
+      "verified": false
+    }
+  ],
+  "contract": {
+    "inputs": [
+      "synthetic object crops and events"
+    ],
+    "outputs": [
+      "candidate, hold or simulated identity only"
+    ],
+    "units_frames": [
+      "8-bit grayscale pixels",
+      "microseconds"
+    ],
+    "preconditions": [
+      "trusted dictionary snapshot"
+    ],
+    "postconditions": [
+      "no actuation"
+    ],
+    "failure_modes": [
+      "alias, silent transfer, occlusion"
+    ]
+  },
+  "experiment": {
+    "status": "PASS",
+    "environment": "Python 3.12 synthetic offline only",
+    "command": "python research/workspace/CAAB/ten/trial.py",
+    "result": "Regression assertions passed, including expected failure of QR-only association for 2/10. No hardware acceptance.",
+    "artifacts": [
+      "research/workspace/CAAB/ten/trial.py",
+      "research/workspace/CAAB/ten/observe.py",
+      "research/workspace/CAAB/ten/result.json",
+      "research/workspace/CAAB/ten/README.md",
+      "research/workspace/CAAB/ten/requirements.txt"
+    ]
+  },
+  "evidence_level": "R3",
+  "limitations": [
+    "no real sensors or supplies, oracle crops and injected witnesses"
+  ],
+  "risks": [
+    "silent transfer, all-reject policy, visual drift"
+  ],
+  "next_step": "Controlled ten-object, four-condition read-only trial",
+  "supersedes": []
+}
