@@ -68,6 +68,13 @@ def main():
             seen.add(d["record_id"])
         except Exception as e:
             raise ValueError(str(file) + ": " + str(e)) from e
+    # Frozen physical vocabulary. Keep historical versions verifiable.
+    import subprocess, sys
+    physical_dir = ROOT / "dictionary/physical/v1"
+    lock_bytes = (physical_dir / "lock.json").read_bytes().replace(b"\r\n",b"\n")
+    require(hashlib.sha256(lock_bytes).hexdigest() == "750d1fc78042ebf7691fd19e5d5e4207fd31f94eaed77f72ec219a8af9fbefcf","PHY/1.0.0 lock changed")
+    subprocess.run([sys.executable, "-I", "-c", "import sys; sys.path.insert(0, '.'); import physical; physical.verify(); physical.dictionary()"], cwd=physical_dir, check=True)
+    print("PHY_OK: 1.0.0, 90 types. No action authorized.")
     print(f"STRUCTURE_OK: {len(ids)} frozen IDs; {len(records)} contribution records. No physical acceptance implied.")
 if __name__ == "__main__":
     main()
