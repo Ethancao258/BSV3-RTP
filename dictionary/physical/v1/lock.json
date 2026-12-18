@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "sha256": {
+    "types.tsv": "b48df95ac3869162fe9d32a0752a867aaa9e89074f651f118172ef27f7f2dea8",
+    "physical.py": "3d88bbff88c3cd25a2dfd24989f982e5e421f72e9cfe774d1d3814c5101c5ad1",
+    "wire.schema.json": "6067980a5f03d7a3beb664aa4684a5b3586211392c6619b1ae07c6212d536dfc",
+    "sample.json": "ccd9a42296bcd45d0bb8127979b0960f4a8e1b4999a24c645efc57a4735c2d9a",
+    "legacy.tsv": "ef88f35d85f124ba5b15095858aee9aa4d9b47bdc18e22cd4caeb538b02f875a",
+    "sectors.tsv": "8856d4a8605247eed0f668d1b05d8b79b7253f751a98ceac9a79048815f25caa",
+    "test_phy.py": "925cde0b0907779d478cc18f05577bb31fcecaf5f4fe8700a440ccdb6ca21b73",
+    "README.md": "5d8d641756e4cab531c744902daed69f050a62aa1329ca6b2005d3479b8669de"
+  }
+}
