@@ -1,0 +1,20 @@
+1 no bare keys OK
+2 distinct scopes OK
+3 append replacement OK
+4 no reuse OK
+5 baseline OK
+6 second OK
+7 swap OK
+8 old fill OK
+9 new fill OK
+10 unknown OK
+11 extra OK
+12 order OK
+13 cross revision OK
+14 timeout OK
+15 repeat fill OK
+16 inherited location OK
+17 relocation OK
+18 orphan OK
+19 loop OK
+20 duplicate OK

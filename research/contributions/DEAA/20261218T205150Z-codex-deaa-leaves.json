@@ -1,0 +1,100 @@
+{
+  "record_id": "20261218T205150Z-codex-deaa-leaves",
+  "node_id": "DEAA",
+  "author": "codex",
+  "base_commit": "c5fbd0ee0c8147edfd97a28a11abf74ab178be82",
+  "question": "四级分类与实体、灌装、位置如何分离并兼容旧版？",
+  "upstreams": [
+    {
+      "url": "https://github.com/Ethancao258/BSV3-RTP",
+      "revision": "327be40e40719c68993550aabf7b84fdcd8ed889",
+      "license_status": "reference only"
+    },
+    {
+      "url": "https://github.com/Ethancao258/BSV3-RTP",
+      "revision": "3feb81e57f781a09eb487a0f42c3e1fe8e47fa45",
+      "license_status": "reference only"
+    },
+    {
+      "url": "https://behavior.stanford.edu/getting_started/important_concepts.html",
+      "revision": "web 2026-12-19 CN",
+      "license_status": "concept only, no code or data imported"
+    },
+    {
+      "url": "https://ref.gs1.org/standards/epcis/2.0.0/",
+      "revision": "web 2026-12-19 CN",
+      "license_status": "concept only, no code or data imported"
+    }
+  ],
+  "candidate": "UNASSIGNED",
+  "relations": [
+    {
+      "type": "candidate",
+      "target": "DEAB",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "CAAC",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "BCBA",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "BDAA",
+      "verified": false
+    },
+    {
+      "type": "candidate",
+      "target": "DDAE",
+      "verified": false
+    }
+  ],
+  "contract": {
+    "inputs": [
+      "scope, code, asset, fill, slot, version"
+    ],
+    "outputs": [
+      "MATCH_ONLY or reject"
+    ],
+    "units_frames": [
+      "ms"
+    ],
+    "preconditions": [
+      "synthetic"
+    ],
+    "postconditions": [
+      "no motion"
+    ],
+    "failure_modes": [
+      "stale",
+      "cycle",
+      "wrong slot or fill"
+    ]
+  },
+  "experiment": {
+    "status": "PASS",
+    "environment": "Node 24.24.0",
+    "command": "cd research/workspace/DEAA/looseleaf/ && node test.js",
+    "result": "20 synthetic checks as expected",
+    "artifacts": [
+      "research/workspace/DEAA/looseleaf/README.md",
+      "research/workspace/DEAA/looseleaf/results.txt",
+      "research/workspace/DEAA/looseleaf/test.js",
+      "research/workspace/DEAA/looseleaf/core.js"
+    ]
+  },
+  "evidence_level": "R3",
+  "limitations": [
+    "synthetic binding only"
+  ],
+  "risks": [
+    "Cloned labels cannot be excluded"
+  ],
+  "next_step": "CAAC two-bottle field trial",
+  "supersedes": []
+}
