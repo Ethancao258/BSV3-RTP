@@ -1,6 +1,10 @@
 # BSV3-RTP
 BSV3 Robotics Technology Tree and Research Platform
 
+## [物品分类与场景记忆 1.0](dictionary/scene/v1/README.md)
+
+跨场景分类先读此规则。全局双词典保留全部候选，本地记录只排序，当前用途、实见位置和已核验外观分开更新。仅离线证据层已验证。
+
 ## [双词典统一入口 · NM + PHY](dictionary/joint/v1/README.md)
 
 [四段概念码 NM 1.0.0](research/workspace/DEAA/nm-dict/v1/README.md) 与 PHY 1.0.0 并用。新接入先读 joint.py，无需改旧码。NM 决定概念与用途候选，PHY 描述实体及其有证据的物性，实例绑定独立核验。
