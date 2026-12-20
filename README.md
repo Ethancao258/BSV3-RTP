@@ -1,4 +1,9 @@
 # BSV3-RTP
+
+## 唯一物理世界词典入口
+
+所有外部程序与后续物品研发先读取 [dictionary/README.md](dictionary/README.md)，由该入口发现冻结 NM、PHY、joint、scene 及完整目录。不得另建竞争词典。
+
 BSV3 Robotics Technology Tree and Research Platform
 
 ## [物品分类与场景记忆 1.0](dictionary/scene/v1/README.md)

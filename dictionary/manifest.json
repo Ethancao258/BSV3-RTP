@@ -1,0 +1,36 @@
+{
+  "format": "ninemeld-dictionary-entry/1",
+  "nm_version": "1.0.0",
+  "phy_version": "1.0.0",
+  "scene_version": "1.0",
+  "sources": {
+    "research/workspace/DEAA/nm-dict/v1/registry.txt": {
+      "git_blob_sha": "b93fff455a081e83236a71e451e0a37f9c62214c"
+    },
+    "research/workspace/DEAA/nm-dict/v1/manifest.json": {
+      "git_blob_sha": "cbf7a4de34b3d2c931771185ce8fa4e25bcb9f09"
+    },
+    "dictionary/physical/v1/types.tsv": {
+      "git_blob_sha": "6be779441d573495b2e327beb0f7970a402ae2f5"
+    },
+    "dictionary/physical/v1/legacy.tsv": {
+      "git_blob_sha": "af79ba31734de16d99afe000c17721523c38fbce"
+    },
+    "dictionary/physical/v1/lock.json": {
+      "git_blob_sha": "80288fbc82d52082a555b2532a4cc0ef29df151f"
+    },
+    "dictionary/physical/v1/wire.schema.json": {
+      "git_blob_sha": "93821085ed978f2562cbaa078046c2ec087fb0a4"
+    },
+    "dictionary/joint/v1/joint.py": {
+      "git_blob_sha": "50620a9c9b0a4a5d32d3a2989c77ac9fbeaba957"
+    },
+    "dictionary/scene/v1/scene.py": {
+      "git_blob_sha": "96c558b1c86d54b9ed250dde377e2fd990414367"
+    },
+    "dictionary/scene/v1/export.py": {
+      "git_blob_sha": "23db60aa3e076576fa064176e7c22368d5a8be0e"
+    }
+  },
+  "action_allowed": false
+}

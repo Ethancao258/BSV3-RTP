@@ -1,5 +1,10 @@
 # BSV3-RTP 统一研究协作规则
 
+## 唯一物理世界词典入口
+
+所有外部程序与后续物品研发先读取 [dictionary/README.md](dictionary/README.md)，由该入口发现冻结 NM、PHY、joint、scene 及完整目录。不得另建竞争词典。
+
+
 状态：PARTIAL_RESTORE。原RTP-DICT V3.2冻结；公开索引已读回验证382永久ID/54组/25域/4根。历史证据和扩展候选待原件恢复，不得把公开索引当完整历史库。
 
 ## 源码优先，拼图先于融合
