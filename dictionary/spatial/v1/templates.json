@@ -1,0 +1,193 @@
+{
+  "version": "0.1-candidate",
+  "units": {
+    "length": "mm",
+    "angle": "rad",
+    "force": "N"
+  },
+  "frame": "right-handed: X right, Y outward, Z up",
+  "mechanisms": [
+    {
+      "id": "hinged",
+      "motion": "revolute",
+      "parameters_required": [
+        "axis_or_path",
+        "limits",
+        "contact_region",
+        "preconditions",
+        "verification",
+        "stop_conditions"
+      ],
+      "default_authorization": false
+    },
+    {
+      "id": "sliding",
+      "motion": "prismatic",
+      "parameters_required": [
+        "axis_or_path",
+        "limits",
+        "contact_region",
+        "preconditions",
+        "verification",
+        "stop_conditions"
+      ],
+      "default_authorization": false
+    },
+    {
+      "id": "drawer",
+      "motion": "prismatic",
+      "parameters_required": [
+        "axis_or_path",
+        "limits",
+        "contact_region",
+        "preconditions",
+        "verification",
+        "stop_conditions"
+      ],
+      "default_authorization": false
+    },
+    {
+      "id": "push_latch",
+      "motion": "press_release_then_open",
+      "parameters_required": [
+        "axis_or_path",
+        "limits",
+        "contact_region",
+        "preconditions",
+        "verification",
+        "stop_conditions"
+      ],
+      "default_authorization": false
+    },
+    {
+      "id": "push_release_window",
+      "motion": "push_release_then_return",
+      "parameters_required": [
+        "axis_or_path",
+        "limits",
+        "contact_region",
+        "preconditions",
+        "verification",
+        "stop_conditions"
+      ],
+      "default_authorization": false
+    },
+    {
+      "id": "curtain",
+      "motion": "flexible_track",
+      "parameters_required": [
+        "axis_or_path",
+        "limits",
+        "contact_region",
+        "preconditions",
+        "verification",
+        "stop_conditions"
+      ],
+      "default_authorization": false
+    },
+    {
+      "id": "removable_drainboard",
+      "motion": "detachable",
+      "parameters_required": [
+        "axis_or_path",
+        "limits",
+        "contact_region",
+        "preconditions",
+        "verification",
+        "stop_conditions"
+      ],
+      "default_authorization": false
+    },
+    {
+      "id": "unknown",
+      "motion": "unknown",
+      "parameters_required": [
+        "axis_or_path",
+        "limits",
+        "contact_region",
+        "preconditions",
+        "verification",
+        "stop_conditions"
+      ],
+      "default_authorization": false
+    }
+  ],
+  "templates": [
+    {
+      "id": "four_door_fridge",
+      "parts": [
+        "hinged",
+        "hinged",
+        "hinged",
+        "hinged"
+      ],
+      "geometry": null,
+      "notes": "Template hypothesis only; measure actual device."
+    },
+    {
+      "id": "counter_fridge",
+      "parts": [
+        "drawer"
+      ],
+      "geometry": null,
+      "notes": "Template hypothesis only; measure actual device."
+    },
+    {
+      "id": "double_cabinet",
+      "parts": [
+        "hinged",
+        "hinged"
+      ],
+      "geometry": null,
+      "notes": "Template hypothesis only; measure actual device."
+    },
+    {
+      "id": "push_cabinet",
+      "parts": [
+        "push_latch"
+      ],
+      "geometry": null,
+      "notes": "Template hypothesis only; measure actual device."
+    },
+    {
+      "id": "sliding_glass",
+      "parts": [
+        "sliding"
+      ],
+      "geometry": null,
+      "notes": "Template hypothesis only; measure actual device."
+    },
+    {
+      "id": "office_window",
+      "parts": [
+        "push_release_window"
+      ],
+      "geometry": null,
+      "notes": "Template hypothesis only; measure actual device."
+    },
+    {
+      "id": "curtain",
+      "parts": [
+        "curtain"
+      ],
+      "geometry": null,
+      "notes": "Template hypothesis only; measure actual device."
+    },
+    {
+      "id": "bar_counter",
+      "parts": [
+        "removable_drainboard"
+      ],
+      "geometry": null,
+      "notes": "Template hypothesis only; measure actual device."
+    },
+    {
+      "id": "unknown_device",
+      "parts": [
+        "unknown"
+      ],
+      "geometry": null,
+      "notes": "Template hypothesis only; measure actual device."
+    }
+  ]
+}
