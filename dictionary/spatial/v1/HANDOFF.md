@@ -53,3 +53,18 @@ Use exactly one worksheet per site; canonical columns and typed details_json per
 
 ### 实施验收
 开发者须实现并测试导入导出往返、重复编号、缺失值、来源冲突、标签错贴、设备更换和离线快照。用真实打印件验证识别率、定位误差和延迟，保存测量条件。现有文档和示例尚不能证明自动采集、双向同步或机器人动作已经实现。
+
+
+## 2026-12-21 — v0.7.1 中文打印修正与复刻
+
+旧版使用未嵌入的 STSong-Light，用户打印预览出现中文缺字。v0.7.1 改用 Noto Sans CJK SC 字形轮廓，所有文字为 PDF 中的矢量路径，不依赖终端安装字体。中文物品／部件、贴装位置、品牌、库房与警示均为必印字段。禁止删减中文或回退到未嵌入字体。每张准确 50×40 mm，黑框 24 mm，左右镜像，字体大小、字形文件摘要、TTC face index、位置、警示、每张完整文字均以 [配置](T260L-label-profile.json) 为准。编号 100–113 与原 pilot 完全相同。AprilTag 的单个码只编码数字 ID；在已确认站点上下文的离线表中查部件、物理码、属性与变换。勿将 printed PHY 或 NM 误当成码内载荷。
+
+可复刻步骤：在本目录安装 Python 3、ReportLab、Pillow、fontTools、PyMuPDF、NumPy；准备配置所列 Noto Sans CJK SC 两份字体（Noto CJK 官方项目 https://github.com/notofonts/noto-cjk ，OFL；文件 SHA-256 必须匹配）。从 https://github.com/AprilRobotics/apriltag-imgs/tree/master/tag36h11 取得对应 14 张原始 PNG（tag36_11_00100.png 至 tag36_11_00113.png），逐张检查文件 SHA-256。旧 OpenCV 图案与上游 PNG 内部 8×8 模块旋转 180 度一致；保留此方向（不能只凭码值相同就变更位姿语义）。
+执行：
+```sh
+python render_fridge_labels.py T260L-label-profile.json markers FR01.pdf --fonts-dir /usr/share/fonts/opentype/noto
+python verify_fridge_labels.py T260L-label-profile.json markers FR01.pdf
+```
+本版 14 页全量视觉检查及 203/300 DPI 模块中心、静区检查 28/28 通过；本次未运行独立检测器或真机。Library 保存版本的 203 DPI 全页像素与生成原件 14/14 一致。新文件字节摘要在配置 audit.current 保存。渲染侧必须检查字形存在、行宽、相互覆盖及静区。不得把模块一致性检查说成定位或检测器测试。现场按 100% 实际尺寸打印，测量黑框并逐码核验安装后才激活。
+
+物品清单 v0.3.1 保留 A–U，行号不变。顶行键值元数据在既有 A–J 后可追加 K–T：phy_version、nm_version、label_profile_version、tag_family、printer_profile。NM 注册表确认 NM:ECAC 为冷藏冷冻一体冰箱，NM:UDAB 为冰箱门。PHY: COLD／DOOR 分别为制冷设备／门体（实际码为 PHY:COLD 与 PHY:DOOR）。FR01 一行中 D/E 为整机类别，M 列 parts 与 tags 分别绑定对应部件码与分类码，tags 可补充 print_profile_version、print_lines、marker_center_on_label_mm、reference_rotation_deg；后者是相对官方 PNG 的印刷朝向，绝不是实物位姿。label_job 记录配置、PDF 摘要及纸张、已规划和已核验数量。未知实际变换继续为 null。附加字段必须无损维护。已确认目录分类不等于现场物性、安装和动作已验证。
