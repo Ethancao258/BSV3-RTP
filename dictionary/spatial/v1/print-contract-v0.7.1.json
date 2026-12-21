@@ -1,0 +1,42 @@
+{
+  "status": "candidate",
+  "profile": "0.7.1",
+  "printer": "HPRT T260L",
+  "dpi": 203,
+  "paper_mm": [
+    50,
+    40
+  ],
+  "family": "tag36h11",
+  "marker_black_edge_mm": 24,
+  "quiet_zone_mm": 3,
+  "paper_frame": "X right Y down",
+  "asset_frame": "right-handed X right Y inward Z up",
+  "required": [
+    "asset_id",
+    "part_id",
+    "tag_id",
+    "namespace",
+    "family",
+    "print_lines",
+    "marker_center_on_label_mm",
+    "print_profile_version",
+    "revision"
+  ],
+  "print_lines_count": 8,
+  "validation": [
+    "unique asset and part keys",
+    "tag references existing part",
+    "tag PHY matches part PHY",
+    "eight print lines match canonical record",
+    "marker and quiet zone inside paper",
+    "global registry reservation",
+    "PDF decode and text bounds",
+    "physical trial and installation readback"
+  ],
+  "reprint": "same asset and part and ID; revoke old physical label; verify again",
+  "replacement": "new asset identity and new tag",
+  "action_allowed": false,
+  "production_allowed": false,
+  "privacy": "No site-specific inventory or installation transforms in public repository"
+}
