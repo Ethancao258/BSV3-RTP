@@ -5,7 +5,7 @@
     "angle": "rad",
     "force": "N"
   },
-  "frame": "right-handed: X right, Y outward, Z up",
+  "frame": "right-handed: X right, Y inward, Z up",
   "mechanisms": [
     {
       "id": "hinged",
