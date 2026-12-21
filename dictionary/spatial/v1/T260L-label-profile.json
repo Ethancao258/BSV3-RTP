@@ -1,0 +1,574 @@
+{
+  "status": "v0.7.1 font-independent print fixture; physical unverified",
+  "printer": "HPRT T260L",
+  "dpi": 203,
+  "paper_mm": [
+    50,
+    40
+  ],
+  "raster": [
+    400,
+    320
+  ],
+  "family": "tag36h11",
+  "marker_dots": 192,
+  "nominal_marker_mm": 24,
+  "quiet_zone_min_dots": 24,
+  "warning": "损坏会导致离线功能失败",
+  "positions": {
+    "TL": {
+      "black_top_left_dots": [
+        32,
+        28
+      ],
+      "center_mm": [
+        16,
+        15.5
+      ],
+      "black_top_left_mm": [
+        4,
+        3.5
+      ]
+    },
+    "TR": {
+      "black_top_left_dots": [
+        176,
+        28
+      ],
+      "center_mm": [
+        34,
+        15.5
+      ],
+      "black_top_left_mm": [
+        22,
+        3.5
+      ]
+    },
+    "ML": {
+      "black_top_left_dots": [
+        32,
+        32
+      ],
+      "center_mm": [
+        16,
+        16
+      ],
+      "black_top_left_mm": [
+        4,
+        4
+      ]
+    },
+    "MR": {
+      "black_top_left_dots": [
+        176,
+        32
+      ],
+      "center_mm": [
+        34,
+        16
+      ],
+      "black_top_left_mm": [
+        22,
+        4
+      ]
+    },
+    "BL": {
+      "black_top_left_dots": [
+        32,
+        36
+      ],
+      "center_mm": [
+        16,
+        16.5
+      ],
+      "black_top_left_mm": [
+        4,
+        4.5
+      ]
+    },
+    "BR": {
+      "black_top_left_dots": [
+        176,
+        36
+      ],
+      "center_mm": [
+        34,
+        16.5
+      ],
+      "black_top_left_mm": [
+        22,
+        4.5
+      ]
+    }
+  },
+  "tags": [
+    {
+      "id": 100,
+      "part": "BODY",
+      "position": "TL",
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "大冷柜柜体",
+        "左上角",
+        "100",
+        "库房 FR01",
+        "PHY:COLD",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:COLD",
+      "nm": "NM:ECAC",
+      "official_png_sha256": "391dbb8080c77ba704342c0f8c3e3879c5b312c3129f39b552366d6dee45c4f9",
+      "official_png_git_blob_sha": "fa6e3cfc7ec6af5a49d18a60b36dad0464cc6ae7"
+    },
+    {
+      "id": 101,
+      "part": "BODY",
+      "position": "TR",
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "大冷柜柜体",
+        "右上角",
+        "101",
+        "库房 FR01",
+        "PHY:COLD",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:COLD",
+      "nm": "NM:ECAC",
+      "official_png_sha256": "c4f5c167b274058183c4d070a6a6d871af94d1af45dfb56d54a072439b422f60",
+      "official_png_git_blob_sha": "53cbed7aa4bb68212ded198dcf5eb85511f3e66a"
+    },
+    {
+      "id": 102,
+      "part": "BODY",
+      "position": "ML",
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "大冷柜柜体",
+        "左中侧",
+        "102",
+        "库房 FR01",
+        "PHY:COLD",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:COLD",
+      "nm": "NM:ECAC",
+      "official_png_sha256": "191c2610baae41566a4256a69521bd25f679426308e67ad28e27bb1f3a0f087a",
+      "official_png_git_blob_sha": "74a9d0f3d5b6a87177be0ba11c215fcbdca1d259"
+    },
+    {
+      "id": 103,
+      "part": "BODY",
+      "position": "MR",
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "大冷柜柜体",
+        "右中侧",
+        "103",
+        "库房 FR01",
+        "PHY:COLD",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:COLD",
+      "nm": "NM:ECAC",
+      "official_png_sha256": "44de3f6ff0883ef9b77871fe50ac8f1ead2f2af20915b020019de2afcd8e4c38",
+      "official_png_git_blob_sha": "7f0e6e5656052b5b4d7629b2d2f331eab5b9214e"
+    },
+    {
+      "id": 104,
+      "part": "BODY",
+      "position": "BL",
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "大冷柜柜体",
+        "左下角",
+        "104",
+        "库房 FR01",
+        "PHY:COLD",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:COLD",
+      "nm": "NM:ECAC",
+      "official_png_sha256": "4c223ed34f7d1d82273ec981b47fdc3e31e974e822bd23a00b5ec19e4cc9a4ac",
+      "official_png_git_blob_sha": "7591126a3b42a6c1553848791febe615e084a034"
+    },
+    {
+      "id": 105,
+      "part": "BODY",
+      "position": "BR",
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "大冷柜柜体",
+        "右下角",
+        "105",
+        "库房 FR01",
+        "PHY:COLD",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:COLD",
+      "nm": "NM:ECAC",
+      "official_png_sha256": "46ab06af102f267f908a1e5589976a8dd17851cd211911c34f36e4159f263dcd",
+      "official_png_git_blob_sha": "beb8dbb046e5a327d883c092d4e135126b5634db"
+    },
+    {
+      "id": 106,
+      "part": "D01",
+      "position": "TL",
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冷藏左门",
+        "左上角",
+        "106",
+        "库房 FR01",
+        "PHY:DOOR",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:DOOR",
+      "nm": "NM:UDAB",
+      "official_png_sha256": "5e3b3e60ca4d331fd0b010d105c422644231b21a07131142141554e37ed6d8f4",
+      "official_png_git_blob_sha": "0cfc55077fdf550cc4e4e9504abd367d0516d20b"
+    },
+    {
+      "id": 107,
+      "part": "D01",
+      "position": "BR",
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冷藏左门",
+        "右下角",
+        "107",
+        "库房 FR01",
+        "PHY:DOOR",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:DOOR",
+      "nm": "NM:UDAB",
+      "official_png_sha256": "4009085cac7953bec9ad3b37dd6c56c0d350d457885980443348b938a7bb40a2",
+      "official_png_git_blob_sha": "4560c6e127a05b05cf6ee2d6aa7f3b044cc64f83"
+    },
+    {
+      "id": 108,
+      "part": "D02",
+      "position": "TL",
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冷藏右门",
+        "左上角",
+        "108",
+        "库房 FR01",
+        "PHY:DOOR",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:DOOR",
+      "nm": "NM:UDAB",
+      "official_png_sha256": "1a43a87889ec2445baa769ad5ebfa413a479e35290aba539e9ce9db91d2856f2",
+      "official_png_git_blob_sha": "5c115745622fa9a85e2ad6e8c2bef1c445fbbdf9"
+    },
+    {
+      "id": 109,
+      "part": "D02",
+      "position": "BR",
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冷藏右门",
+        "右下角",
+        "109",
+        "库房 FR01",
+        "PHY:DOOR",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:DOOR",
+      "nm": "NM:UDAB",
+      "official_png_sha256": "e48cdfeb004fee94f97fee721ff1dd65ed0d8b32137d5b30a05a1810acbe0904",
+      "official_png_git_blob_sha": "0beb17df31252b8559d59928fb16b873bc4bb85d"
+    },
+    {
+      "id": 110,
+      "part": "D03",
+      "position": "TL",
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冷冻左门",
+        "左上角",
+        "110",
+        "库房 FR01",
+        "PHY:DOOR",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:DOOR",
+      "nm": "NM:UDAB",
+      "official_png_sha256": "cbcdf0e2aaf3a7774be7fc405770f1fdf7d15b2e02a959f92869babfaa65c49a",
+      "official_png_git_blob_sha": "8f2c8f35085ae4ffcacb06797d2874ab24b6d386"
+    },
+    {
+      "id": 111,
+      "part": "D03",
+      "position": "BR",
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冷冻左门",
+        "右下角",
+        "111",
+        "库房 FR01",
+        "PHY:DOOR",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:DOOR",
+      "nm": "NM:UDAB",
+      "official_png_sha256": "7b66b2418414ce043b06769d8ce8ee69446e42058fc9eea69a0e987f3d19be27",
+      "official_png_git_blob_sha": "6df8fa9220ccfc2899f3bc1c01bebe5a53aefaf2"
+    },
+    {
+      "id": 112,
+      "part": "D04",
+      "position": "TL",
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冷冻右门",
+        "左上角",
+        "112",
+        "库房 FR01",
+        "PHY:DOOR",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:DOOR",
+      "nm": "NM:UDAB",
+      "official_png_sha256": "25c72f986e694bdbde3f492a6a959252f1ce088f74f36860327968f4460145ca",
+      "official_png_git_blob_sha": "f6342f2928c674f5c2287125195775526bba0067"
+    },
+    {
+      "id": 113,
+      "part": "D04",
+      "position": "BR",
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冷冻右门",
+        "右下角",
+        "113",
+        "库房 FR01",
+        "PHY:DOOR",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:DOOR",
+      "nm": "NM:UDAB",
+      "official_png_sha256": "ece7d5e3ccc68dd8512bc9c69403f2a515faa3fb1b2b4e00a1c9d400b7533868",
+      "official_png_git_blob_sha": "721e06ed4d13dbd64b924a29e01916098a6067a3"
+    }
+  ],
+  "production_allowed": false,
+  "action_allowed": false,
+  "notes": "Body NM:ECAC and door NM:UDAB verified against NM registry terms; asset physical class PHY:COLD and door PHY:DOOR. Marker geometry and IDs unchanged.",
+  "identity_scope": "site-local; reusable template with site text substituted",
+  "print_text_rules": {
+    "brand": "聚玖科技",
+    "warning": "损坏会导致离线功能失败",
+    "instruction": "勿移勿撕",
+    "extra_text_allowed": false
+  },
+  "site_example": {
+    "site_code": "S000001",
+    "alias": "BSVT",
+    "name": "通州鸡尾酒吧",
+    "asset": "FR01",
+    "namespace": "default",
+    "reservation_status": "pilot proposed, not centrally verified",
+    "zone_id": "Z01",
+    "zone_name": "库房",
+    "asset_name": "库房大型冷藏冷冻柜"
+  },
+  "pdf": {
+    "page_mm": [
+      50,
+      40
+    ],
+    "one_label_per_page": true,
+    "scale": 1,
+    "format": "PDF",
+    "font": "Noto Sans CJK SC (vector outlines)",
+    "text_sizes_pt": {
+      "brand": 7,
+      "part": 9,
+      "position": 11,
+      "id": 17,
+      "asset": 8,
+      "phy": 7,
+      "site": 8,
+      "warning": 8
+    }
+  },
+  "standard": {
+    "version": "0.7.1",
+    "status": "normative design candidate; not production certified",
+    "single_source": "T260L-label-profile.json",
+    "editable": {
+      "brand": "聚玖科技",
+      "warning": "损坏会导致离线功能失败",
+      "instruction": "勿移勿撕",
+      "paper_mm": [
+        50,
+        40
+      ],
+      "dpi": 203
+    },
+    "precedence": "standard.editable and standard.layout are authoritative for new artwork; legacy fields and tags are historical BSVT fixture only",
+    "layout": {
+      "font_cjk": "Noto Sans CJK SC",
+      "font_latin": "Noto Sans CJK SC",
+      "font_embedding": "vector glyph outlines for all printed text; no viewer font dependency; fixed font digest and face index; fail on missing glyph",
+      "font_pt": {
+        "brand": 7,
+        "part": 9,
+        "position": 11,
+        "id": 17,
+        "asset": 8,
+        "phy": 7,
+        "site": 8,
+        "warning": 8
+      },
+      "min_font_pt": 7,
+      "margin_mm": 1,
+      "footer_height_mm": 6,
+      "quiet_modules": 1,
+      "marker_modules": 8,
+      "min_module_dots": 4,
+      "preferred_marker_mm": 24,
+      "position_rule": "left/right mirrored; top/middle/bottom align within feasible marker region; preserve quiet zone, footer and text bounding boxes",
+      "optimization": "maximize integer module size subject to minimum readable text, margins, quiet zone and printer printable bounds; prefer largest feasible marker; fail if no fit; never silently shrink fonts",
+      "units": "PDF mm converted using 72/25.4; raster dots round(mm*dpi/25.4); nominal 8 dots/mm is not exact 203 dpi",
+      "text_rule": "brand, part, position, id, asset, phy, site code/alias, instruction, warning; derive brand and warning only from editable config; wrap measured glyph widths; no truncation",
+      "pdf": "one label per page, exact MediaBox, 100% print, no scaling; vector marker or integer raster modules",
+      "validation": "all ink within printable bounds, no text or other ink in quiet zone, no overlaps, all glyphs present, every rendered page decodes exact expected ID at 0/90/180/270 degrees; physical print test required for new paper/printer/font",
+      "pilot_geometry": {
+        "marker_mm": 24,
+        "x_mm": {
+          "L": 4,
+          "R": 22
+        },
+        "y_mm": {
+          "T": 3.5,
+          "M": 4,
+          "B": 4.5
+        },
+        "text_center_x_mm": {
+          "L": 39,
+          "R": 11
+        },
+        "baseline_from_top_mm": {
+          "brand": 4.2,
+          "part": 9.3,
+          "position": 14.3,
+          "id": 21.1,
+          "asset": 25.2,
+          "phy": 29,
+          "site": 35,
+          "warning": 38.5
+        },
+        "footer_center_x_mm": 25,
+        "warning_separator": " · ",
+        "font_id": "Noto Sans CJK SC Bold",
+        "font_cjk": "Noto Sans CJK SC",
+        "font_latin": "Noto Sans CJK SC",
+        "status": "digital pilot; physical unverified",
+        "note": "Vector geometry authoritative. All text paths rendered from pinned font files. Physical printer margins require verification.",
+        "asset_text": "库房 FR01",
+        "font_face_index": 2,
+        "font_files": {
+          "regular": "NotoSansCJK-Regular.ttc",
+          "bold": "NotoSansCJK-Bold.ttc"
+        },
+        "bold_fields": [
+          "part",
+          "position",
+          "id"
+        ],
+        "official_marker_rotation_deg": 180,
+        "font_sha256": {
+          "regular": "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a",
+          "bold": "faa5f3656a78b2e2d450d27fe8382c778bc2b6bb5ea29c986664a6a435056ceb"
+        }
+      }
+    },
+    "versioning": "immutable released commit SHA and config hash, renderer version, dependency/font digests, label binding revision and measured size/transform in each job manifest; changes apply only to new jobs; old snapshots remain readable; atomic publish and rollback; no tag ID reuse",
+    "scale": "cache validated templates by config hash; stream PDF pages in bounded batches; site-local transactional allocation; idempotency key per job; no global object registry; benchmark before claiming throughput",
+    "acceptance": "paper sizes 50x40, 40x30, 60x40, 70x50, long brand and site names, missing glyph, duplicate ID, exhausted namespace, invalid PHY, wrong site, printer margins, PDF scaling; reject infeasible cases; not executed",
+    "printer_selection": {
+      "default": "hprt_t260l",
+      "discovery": "Use OS print queue/IPP Get-Printer-Attributes or vendor SDK; verify manufacturer/model, resolution, loaded media and printable margins. USB/Bluetooth identity or photo is a candidate only. Unknown or ambiguous device requires operator confirmation; no silent fallback.",
+      "upstream": "https://www.pwg.org/ipp/ippguide.html",
+      "profiles": {
+        "hprt_t260l": {
+          "manufacturer": "HPRT",
+          "model": "T260L",
+          "dpi": 203,
+          "media_mm": [
+            50,
+            40
+          ],
+          "output": "PDF",
+          "scale": 1,
+          "physical_verified": false
+        },
+        "xiaomi_unconfigured": {
+          "manufacturer": "Xiaomi",
+          "model": null,
+          "dpi": null,
+          "media_mm": null,
+          "enabled": false
+        }
+      },
+      "rule": "New printer profiles require measured media, margins, supported transport, calibration and decode acceptance. Do not assume all printers accept PDF."
+    }
+  },
+  "audit": {
+    "previous": {
+      "pages": 14,
+      "rotations_passed": 56,
+      "rotations_total": 56,
+      "dpi": 203,
+      "scope": "warehouse fridge revised PDF generated and decoded; physical unverified"
+    },
+    "current": {
+      "pages": 14,
+      "raster_marker_quiet_zone_checks_passed": 28,
+      "dpi": [
+        203,
+        300
+      ],
+      "old_marker_orientation_matches": 14,
+      "pdf_sha256": "7ca9b1acb50b53482b725cb09175df00ca100b268c856d73022b2c244c9549fe",
+      "visual_check": "all 14 pages reviewed",
+      "detector_test": "not run in current environment",
+      "physical_verified": false,
+      "library_pdf_sha256": "9356e9729b19e60890f04120919e05cc9f90e863da7a2c1f1e5beac4375ff2c3",
+      "library_raster_identical_203dpi_pages": 14
+    }
+  }
+}

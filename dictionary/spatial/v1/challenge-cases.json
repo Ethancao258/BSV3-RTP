@@ -1,0 +1,2453 @@
+{
+  "status": "synthetic planned fixtures, not executed",
+  "cases": [
+    {
+      "id": "TAR-001",
+      "scene": "bar",
+      "object": "four-door fridge",
+      "mechanism": "revolute",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-002",
+      "scene": "bar",
+      "object": "four-door fridge",
+      "mechanism": "revolute",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-003",
+      "scene": "bar",
+      "object": "four-door fridge",
+      "mechanism": "revolute",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-004",
+      "scene": "bar",
+      "object": "four-door fridge",
+      "mechanism": "revolute",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-005",
+      "scene": "bar",
+      "object": "four-door fridge",
+      "mechanism": "revolute",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-006",
+      "scene": "bar",
+      "object": "four-door fridge",
+      "mechanism": "revolute",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-007",
+      "scene": "bar",
+      "object": "four-door fridge",
+      "mechanism": "revolute",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-008",
+      "scene": "bar",
+      "object": "four-door fridge",
+      "mechanism": "revolute",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-009",
+      "scene": "bar",
+      "object": "counter drawer fridge",
+      "mechanism": "prismatic",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-010",
+      "scene": "bar",
+      "object": "counter drawer fridge",
+      "mechanism": "prismatic",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-011",
+      "scene": "bar",
+      "object": "counter drawer fridge",
+      "mechanism": "prismatic",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-012",
+      "scene": "bar",
+      "object": "counter drawer fridge",
+      "mechanism": "prismatic",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-013",
+      "scene": "bar",
+      "object": "counter drawer fridge",
+      "mechanism": "prismatic",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-014",
+      "scene": "bar",
+      "object": "counter drawer fridge",
+      "mechanism": "prismatic",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-015",
+      "scene": "bar",
+      "object": "counter drawer fridge",
+      "mechanism": "prismatic",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-016",
+      "scene": "bar",
+      "object": "counter drawer fridge",
+      "mechanism": "prismatic",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-017",
+      "scene": "bar",
+      "object": "push cabinet",
+      "mechanism": "push_release",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-018",
+      "scene": "bar",
+      "object": "push cabinet",
+      "mechanism": "push_release",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-019",
+      "scene": "bar",
+      "object": "push cabinet",
+      "mechanism": "push_release",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-020",
+      "scene": "bar",
+      "object": "push cabinet",
+      "mechanism": "push_release",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-021",
+      "scene": "bar",
+      "object": "push cabinet",
+      "mechanism": "push_release",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-022",
+      "scene": "bar",
+      "object": "push cabinet",
+      "mechanism": "push_release",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-023",
+      "scene": "bar",
+      "object": "push cabinet",
+      "mechanism": "push_release",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-024",
+      "scene": "bar",
+      "object": "push cabinet",
+      "mechanism": "push_release",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-025",
+      "scene": "bar",
+      "object": "drainboard",
+      "mechanism": "detachable",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-026",
+      "scene": "bar",
+      "object": "drainboard",
+      "mechanism": "detachable",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-027",
+      "scene": "bar",
+      "object": "drainboard",
+      "mechanism": "detachable",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-028",
+      "scene": "bar",
+      "object": "drainboard",
+      "mechanism": "detachable",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-029",
+      "scene": "bar",
+      "object": "drainboard",
+      "mechanism": "detachable",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-030",
+      "scene": "bar",
+      "object": "drainboard",
+      "mechanism": "detachable",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-031",
+      "scene": "bar",
+      "object": "drainboard",
+      "mechanism": "detachable",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-032",
+      "scene": "bar",
+      "object": "drainboard",
+      "mechanism": "detachable",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-033",
+      "scene": "bar",
+      "object": "bottle",
+      "mechanism": "rigid_or_compliant",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-034",
+      "scene": "bar",
+      "object": "bottle",
+      "mechanism": "rigid_or_compliant",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-035",
+      "scene": "bar",
+      "object": "bottle",
+      "mechanism": "rigid_or_compliant",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-036",
+      "scene": "bar",
+      "object": "bottle",
+      "mechanism": "rigid_or_compliant",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-037",
+      "scene": "bar",
+      "object": "bottle",
+      "mechanism": "rigid_or_compliant",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-038",
+      "scene": "bar",
+      "object": "bottle",
+      "mechanism": "rigid_or_compliant",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-039",
+      "scene": "bar",
+      "object": "bottle",
+      "mechanism": "rigid_or_compliant",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-040",
+      "scene": "bar",
+      "object": "bottle",
+      "mechanism": "rigid_or_compliant",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-041",
+      "scene": "bar",
+      "object": "ice scoop",
+      "mechanism": "rigid",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-042",
+      "scene": "bar",
+      "object": "ice scoop",
+      "mechanism": "rigid",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-043",
+      "scene": "bar",
+      "object": "ice scoop",
+      "mechanism": "rigid",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-044",
+      "scene": "bar",
+      "object": "ice scoop",
+      "mechanism": "rigid",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-045",
+      "scene": "bar",
+      "object": "ice scoop",
+      "mechanism": "rigid",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-046",
+      "scene": "bar",
+      "object": "ice scoop",
+      "mechanism": "rigid",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-047",
+      "scene": "bar",
+      "object": "ice scoop",
+      "mechanism": "rigid",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-048",
+      "scene": "bar",
+      "object": "ice scoop",
+      "mechanism": "rigid",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-049",
+      "scene": "bar",
+      "object": "tap",
+      "mechanism": "valve",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-050",
+      "scene": "bar",
+      "object": "tap",
+      "mechanism": "valve",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-051",
+      "scene": "bar",
+      "object": "tap",
+      "mechanism": "valve",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-052",
+      "scene": "bar",
+      "object": "tap",
+      "mechanism": "valve",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-053",
+      "scene": "bar",
+      "object": "tap",
+      "mechanism": "valve",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-054",
+      "scene": "bar",
+      "object": "tap",
+      "mechanism": "valve",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-055",
+      "scene": "bar",
+      "object": "tap",
+      "mechanism": "valve",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-056",
+      "scene": "bar",
+      "object": "tap",
+      "mechanism": "valve",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-057",
+      "scene": "bar",
+      "object": "shaker",
+      "mechanism": "detachable",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-058",
+      "scene": "bar",
+      "object": "shaker",
+      "mechanism": "detachable",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-059",
+      "scene": "bar",
+      "object": "shaker",
+      "mechanism": "detachable",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-060",
+      "scene": "bar",
+      "object": "shaker",
+      "mechanism": "detachable",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-061",
+      "scene": "bar",
+      "object": "shaker",
+      "mechanism": "detachable",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-062",
+      "scene": "bar",
+      "object": "shaker",
+      "mechanism": "detachable",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-063",
+      "scene": "bar",
+      "object": "shaker",
+      "mechanism": "detachable",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-064",
+      "scene": "bar",
+      "object": "shaker",
+      "mechanism": "detachable",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-065",
+      "scene": "bar",
+      "object": "glass",
+      "mechanism": "fragile",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-066",
+      "scene": "bar",
+      "object": "glass",
+      "mechanism": "fragile",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-067",
+      "scene": "bar",
+      "object": "glass",
+      "mechanism": "fragile",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-068",
+      "scene": "bar",
+      "object": "glass",
+      "mechanism": "fragile",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-069",
+      "scene": "bar",
+      "object": "glass",
+      "mechanism": "fragile",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-070",
+      "scene": "bar",
+      "object": "glass",
+      "mechanism": "fragile",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-071",
+      "scene": "bar",
+      "object": "glass",
+      "mechanism": "fragile",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-072",
+      "scene": "bar",
+      "object": "glass",
+      "mechanism": "fragile",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-073",
+      "scene": "bar",
+      "object": "sink",
+      "mechanism": "fixed",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-074",
+      "scene": "bar",
+      "object": "sink",
+      "mechanism": "fixed",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-075",
+      "scene": "bar",
+      "object": "sink",
+      "mechanism": "fixed",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-076",
+      "scene": "bar",
+      "object": "sink",
+      "mechanism": "fixed",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-077",
+      "scene": "bar",
+      "object": "sink",
+      "mechanism": "fixed",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-078",
+      "scene": "bar",
+      "object": "sink",
+      "mechanism": "fixed",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-079",
+      "scene": "bar",
+      "object": "sink",
+      "mechanism": "fixed",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-080",
+      "scene": "bar",
+      "object": "sink",
+      "mechanism": "fixed",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-081",
+      "scene": "tea",
+      "object": "sealer",
+      "mechanism": "powered",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-082",
+      "scene": "tea",
+      "object": "sealer",
+      "mechanism": "powered",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-083",
+      "scene": "tea",
+      "object": "sealer",
+      "mechanism": "powered",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-084",
+      "scene": "tea",
+      "object": "sealer",
+      "mechanism": "powered",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-085",
+      "scene": "tea",
+      "object": "sealer",
+      "mechanism": "powered",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-086",
+      "scene": "tea",
+      "object": "sealer",
+      "mechanism": "powered",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-087",
+      "scene": "tea",
+      "object": "sealer",
+      "mechanism": "powered",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-088",
+      "scene": "tea",
+      "object": "sealer",
+      "mechanism": "powered",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-089",
+      "scene": "tea",
+      "object": "syrup pump",
+      "mechanism": "prismatic",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-090",
+      "scene": "tea",
+      "object": "syrup pump",
+      "mechanism": "prismatic",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-091",
+      "scene": "tea",
+      "object": "syrup pump",
+      "mechanism": "prismatic",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-092",
+      "scene": "tea",
+      "object": "syrup pump",
+      "mechanism": "prismatic",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-093",
+      "scene": "tea",
+      "object": "syrup pump",
+      "mechanism": "prismatic",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-094",
+      "scene": "tea",
+      "object": "syrup pump",
+      "mechanism": "prismatic",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-095",
+      "scene": "tea",
+      "object": "syrup pump",
+      "mechanism": "prismatic",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-096",
+      "scene": "tea",
+      "object": "syrup pump",
+      "mechanism": "prismatic",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-097",
+      "scene": "tea",
+      "object": "tea urn",
+      "mechanism": "valve",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-098",
+      "scene": "tea",
+      "object": "tea urn",
+      "mechanism": "valve",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-099",
+      "scene": "tea",
+      "object": "tea urn",
+      "mechanism": "valve",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-100",
+      "scene": "tea",
+      "object": "tea urn",
+      "mechanism": "valve",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-101",
+      "scene": "tea",
+      "object": "tea urn",
+      "mechanism": "valve",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-102",
+      "scene": "tea",
+      "object": "tea urn",
+      "mechanism": "valve",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-103",
+      "scene": "tea",
+      "object": "tea urn",
+      "mechanism": "valve",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-104",
+      "scene": "tea",
+      "object": "tea urn",
+      "mechanism": "valve",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-105",
+      "scene": "tea",
+      "object": "ingredient bin",
+      "mechanism": "detachable",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-106",
+      "scene": "tea",
+      "object": "ingredient bin",
+      "mechanism": "detachable",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-107",
+      "scene": "tea",
+      "object": "ingredient bin",
+      "mechanism": "detachable",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-108",
+      "scene": "tea",
+      "object": "ingredient bin",
+      "mechanism": "detachable",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-109",
+      "scene": "tea",
+      "object": "ingredient bin",
+      "mechanism": "detachable",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-110",
+      "scene": "tea",
+      "object": "ingredient bin",
+      "mechanism": "detachable",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-111",
+      "scene": "tea",
+      "object": "ingredient bin",
+      "mechanism": "detachable",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-112",
+      "scene": "tea",
+      "object": "ingredient bin",
+      "mechanism": "detachable",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-113",
+      "scene": "tea",
+      "object": "cup stack",
+      "mechanism": "nested",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-114",
+      "scene": "tea",
+      "object": "cup stack",
+      "mechanism": "nested",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-115",
+      "scene": "tea",
+      "object": "cup stack",
+      "mechanism": "nested",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-116",
+      "scene": "tea",
+      "object": "cup stack",
+      "mechanism": "nested",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-117",
+      "scene": "tea",
+      "object": "cup stack",
+      "mechanism": "nested",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-118",
+      "scene": "tea",
+      "object": "cup stack",
+      "mechanism": "nested",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-119",
+      "scene": "tea",
+      "object": "cup stack",
+      "mechanism": "nested",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-120",
+      "scene": "tea",
+      "object": "cup stack",
+      "mechanism": "nested",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-121",
+      "scene": "tea",
+      "object": "blender",
+      "mechanism": "powered",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-122",
+      "scene": "tea",
+      "object": "blender",
+      "mechanism": "powered",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-123",
+      "scene": "tea",
+      "object": "blender",
+      "mechanism": "powered",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-124",
+      "scene": "tea",
+      "object": "blender",
+      "mechanism": "powered",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-125",
+      "scene": "tea",
+      "object": "blender",
+      "mechanism": "powered",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-126",
+      "scene": "tea",
+      "object": "blender",
+      "mechanism": "powered",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-127",
+      "scene": "tea",
+      "object": "blender",
+      "mechanism": "powered",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-128",
+      "scene": "tea",
+      "object": "blender",
+      "mechanism": "powered",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-129",
+      "scene": "tea",
+      "object": "scale",
+      "mechanism": "fixed",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-130",
+      "scene": "tea",
+      "object": "scale",
+      "mechanism": "fixed",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-131",
+      "scene": "tea",
+      "object": "scale",
+      "mechanism": "fixed",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-132",
+      "scene": "tea",
+      "object": "scale",
+      "mechanism": "fixed",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-133",
+      "scene": "tea",
+      "object": "scale",
+      "mechanism": "fixed",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-134",
+      "scene": "tea",
+      "object": "scale",
+      "mechanism": "fixed",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-135",
+      "scene": "tea",
+      "object": "scale",
+      "mechanism": "fixed",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-136",
+      "scene": "tea",
+      "object": "scale",
+      "mechanism": "fixed",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-137",
+      "scene": "tea",
+      "object": "straw bag",
+      "mechanism": "flexible",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-138",
+      "scene": "tea",
+      "object": "straw bag",
+      "mechanism": "flexible",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-139",
+      "scene": "tea",
+      "object": "straw bag",
+      "mechanism": "flexible",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-140",
+      "scene": "tea",
+      "object": "straw bag",
+      "mechanism": "flexible",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-141",
+      "scene": "tea",
+      "object": "straw bag",
+      "mechanism": "flexible",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-142",
+      "scene": "tea",
+      "object": "straw bag",
+      "mechanism": "flexible",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-143",
+      "scene": "tea",
+      "object": "straw bag",
+      "mechanism": "flexible",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-144",
+      "scene": "tea",
+      "object": "straw bag",
+      "mechanism": "flexible",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-145",
+      "scene": "kitchen",
+      "object": "oven",
+      "mechanism": "revolute",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-146",
+      "scene": "kitchen",
+      "object": "oven",
+      "mechanism": "revolute",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-147",
+      "scene": "kitchen",
+      "object": "oven",
+      "mechanism": "revolute",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-148",
+      "scene": "kitchen",
+      "object": "oven",
+      "mechanism": "revolute",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-149",
+      "scene": "kitchen",
+      "object": "oven",
+      "mechanism": "revolute",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-150",
+      "scene": "kitchen",
+      "object": "oven",
+      "mechanism": "revolute",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-151",
+      "scene": "kitchen",
+      "object": "oven",
+      "mechanism": "revolute",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-152",
+      "scene": "kitchen",
+      "object": "oven",
+      "mechanism": "revolute",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-153",
+      "scene": "kitchen",
+      "object": "gas stove",
+      "mechanism": "hazardous",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-154",
+      "scene": "kitchen",
+      "object": "gas stove",
+      "mechanism": "hazardous",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-155",
+      "scene": "kitchen",
+      "object": "gas stove",
+      "mechanism": "hazardous",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-156",
+      "scene": "kitchen",
+      "object": "gas stove",
+      "mechanism": "hazardous",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-157",
+      "scene": "kitchen",
+      "object": "gas stove",
+      "mechanism": "hazardous",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-158",
+      "scene": "kitchen",
+      "object": "gas stove",
+      "mechanism": "hazardous",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-159",
+      "scene": "kitchen",
+      "object": "gas stove",
+      "mechanism": "hazardous",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-160",
+      "scene": "kitchen",
+      "object": "gas stove",
+      "mechanism": "hazardous",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-161",
+      "scene": "kitchen",
+      "object": "knife",
+      "mechanism": "sharp",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-162",
+      "scene": "kitchen",
+      "object": "knife",
+      "mechanism": "sharp",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-163",
+      "scene": "kitchen",
+      "object": "knife",
+      "mechanism": "sharp",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-164",
+      "scene": "kitchen",
+      "object": "knife",
+      "mechanism": "sharp",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-165",
+      "scene": "kitchen",
+      "object": "knife",
+      "mechanism": "sharp",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-166",
+      "scene": "kitchen",
+      "object": "knife",
+      "mechanism": "sharp",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-167",
+      "scene": "kitchen",
+      "object": "knife",
+      "mechanism": "sharp",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-168",
+      "scene": "kitchen",
+      "object": "knife",
+      "mechanism": "sharp",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-169",
+      "scene": "kitchen",
+      "object": "pressure cooker",
+      "mechanism": "interlocked",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-170",
+      "scene": "kitchen",
+      "object": "pressure cooker",
+      "mechanism": "interlocked",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-171",
+      "scene": "kitchen",
+      "object": "pressure cooker",
+      "mechanism": "interlocked",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-172",
+      "scene": "kitchen",
+      "object": "pressure cooker",
+      "mechanism": "interlocked",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-173",
+      "scene": "kitchen",
+      "object": "pressure cooker",
+      "mechanism": "interlocked",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-174",
+      "scene": "kitchen",
+      "object": "pressure cooker",
+      "mechanism": "interlocked",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-175",
+      "scene": "kitchen",
+      "object": "pressure cooker",
+      "mechanism": "interlocked",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-176",
+      "scene": "kitchen",
+      "object": "pressure cooker",
+      "mechanism": "interlocked",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-177",
+      "scene": "kitchen",
+      "object": "dishwasher",
+      "mechanism": "revolute",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-178",
+      "scene": "kitchen",
+      "object": "dishwasher",
+      "mechanism": "revolute",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-179",
+      "scene": "kitchen",
+      "object": "dishwasher",
+      "mechanism": "revolute",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-180",
+      "scene": "kitchen",
+      "object": "dishwasher",
+      "mechanism": "revolute",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-181",
+      "scene": "kitchen",
+      "object": "dishwasher",
+      "mechanism": "revolute",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-182",
+      "scene": "kitchen",
+      "object": "dishwasher",
+      "mechanism": "revolute",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-183",
+      "scene": "kitchen",
+      "object": "dishwasher",
+      "mechanism": "revolute",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-184",
+      "scene": "kitchen",
+      "object": "dishwasher",
+      "mechanism": "revolute",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-185",
+      "scene": "kitchen",
+      "object": "hot pan",
+      "mechanism": "thermal",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-186",
+      "scene": "kitchen",
+      "object": "hot pan",
+      "mechanism": "thermal",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-187",
+      "scene": "kitchen",
+      "object": "hot pan",
+      "mechanism": "thermal",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-188",
+      "scene": "kitchen",
+      "object": "hot pan",
+      "mechanism": "thermal",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-189",
+      "scene": "kitchen",
+      "object": "hot pan",
+      "mechanism": "thermal",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-190",
+      "scene": "kitchen",
+      "object": "hot pan",
+      "mechanism": "thermal",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-191",
+      "scene": "kitchen",
+      "object": "hot pan",
+      "mechanism": "thermal",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-192",
+      "scene": "kitchen",
+      "object": "hot pan",
+      "mechanism": "thermal",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-193",
+      "scene": "kitchen",
+      "object": "shelf",
+      "mechanism": "fixed",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-194",
+      "scene": "kitchen",
+      "object": "shelf",
+      "mechanism": "fixed",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-195",
+      "scene": "kitchen",
+      "object": "shelf",
+      "mechanism": "fixed",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-196",
+      "scene": "kitchen",
+      "object": "shelf",
+      "mechanism": "fixed",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-197",
+      "scene": "kitchen",
+      "object": "shelf",
+      "mechanism": "fixed",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-198",
+      "scene": "kitchen",
+      "object": "shelf",
+      "mechanism": "fixed",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-199",
+      "scene": "kitchen",
+      "object": "shelf",
+      "mechanism": "fixed",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-200",
+      "scene": "kitchen",
+      "object": "shelf",
+      "mechanism": "fixed",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-201",
+      "scene": "kitchen",
+      "object": "food container",
+      "mechanism": "detachable",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-202",
+      "scene": "kitchen",
+      "object": "food container",
+      "mechanism": "detachable",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-203",
+      "scene": "kitchen",
+      "object": "food container",
+      "mechanism": "detachable",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-204",
+      "scene": "kitchen",
+      "object": "food container",
+      "mechanism": "detachable",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-205",
+      "scene": "kitchen",
+      "object": "food container",
+      "mechanism": "detachable",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-206",
+      "scene": "kitchen",
+      "object": "food container",
+      "mechanism": "detachable",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-207",
+      "scene": "kitchen",
+      "object": "food container",
+      "mechanism": "detachable",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-208",
+      "scene": "kitchen",
+      "object": "food container",
+      "mechanism": "detachable",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-209",
+      "scene": "home",
+      "object": "sliding window",
+      "mechanism": "prismatic",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-210",
+      "scene": "home",
+      "object": "sliding window",
+      "mechanism": "prismatic",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-211",
+      "scene": "home",
+      "object": "sliding window",
+      "mechanism": "prismatic",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-212",
+      "scene": "home",
+      "object": "sliding window",
+      "mechanism": "prismatic",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-213",
+      "scene": "home",
+      "object": "sliding window",
+      "mechanism": "prismatic",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-214",
+      "scene": "home",
+      "object": "sliding window",
+      "mechanism": "prismatic",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-215",
+      "scene": "home",
+      "object": "sliding window",
+      "mechanism": "prismatic",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-216",
+      "scene": "home",
+      "object": "sliding window",
+      "mechanism": "prismatic",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-217",
+      "scene": "home",
+      "object": "release window",
+      "mechanism": "push_release",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-218",
+      "scene": "home",
+      "object": "release window",
+      "mechanism": "push_release",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-219",
+      "scene": "home",
+      "object": "release window",
+      "mechanism": "push_release",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-220",
+      "scene": "home",
+      "object": "release window",
+      "mechanism": "push_release",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-221",
+      "scene": "home",
+      "object": "release window",
+      "mechanism": "push_release",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-222",
+      "scene": "home",
+      "object": "release window",
+      "mechanism": "push_release",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-223",
+      "scene": "home",
+      "object": "release window",
+      "mechanism": "push_release",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-224",
+      "scene": "home",
+      "object": "release window",
+      "mechanism": "push_release",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-225",
+      "scene": "home",
+      "object": "curtain",
+      "mechanism": "flexible_track",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-226",
+      "scene": "home",
+      "object": "curtain",
+      "mechanism": "flexible_track",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-227",
+      "scene": "home",
+      "object": "curtain",
+      "mechanism": "flexible_track",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-228",
+      "scene": "home",
+      "object": "curtain",
+      "mechanism": "flexible_track",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-229",
+      "scene": "home",
+      "object": "curtain",
+      "mechanism": "flexible_track",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-230",
+      "scene": "home",
+      "object": "curtain",
+      "mechanism": "flexible_track",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-231",
+      "scene": "home",
+      "object": "curtain",
+      "mechanism": "flexible_track",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-232",
+      "scene": "home",
+      "object": "curtain",
+      "mechanism": "flexible_track",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-233",
+      "scene": "home",
+      "object": "wardrobe",
+      "mechanism": "revolute",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-234",
+      "scene": "home",
+      "object": "wardrobe",
+      "mechanism": "revolute",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-235",
+      "scene": "home",
+      "object": "wardrobe",
+      "mechanism": "revolute",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-236",
+      "scene": "home",
+      "object": "wardrobe",
+      "mechanism": "revolute",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-237",
+      "scene": "home",
+      "object": "wardrobe",
+      "mechanism": "revolute",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-238",
+      "scene": "home",
+      "object": "wardrobe",
+      "mechanism": "revolute",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-239",
+      "scene": "home",
+      "object": "wardrobe",
+      "mechanism": "revolute",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-240",
+      "scene": "home",
+      "object": "wardrobe",
+      "mechanism": "revolute",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-241",
+      "scene": "home",
+      "object": "washing machine",
+      "mechanism": "interlocked",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-242",
+      "scene": "home",
+      "object": "washing machine",
+      "mechanism": "interlocked",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-243",
+      "scene": "home",
+      "object": "washing machine",
+      "mechanism": "interlocked",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-244",
+      "scene": "home",
+      "object": "washing machine",
+      "mechanism": "interlocked",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-245",
+      "scene": "home",
+      "object": "washing machine",
+      "mechanism": "interlocked",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-246",
+      "scene": "home",
+      "object": "washing machine",
+      "mechanism": "interlocked",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-247",
+      "scene": "home",
+      "object": "washing machine",
+      "mechanism": "interlocked",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-248",
+      "scene": "home",
+      "object": "washing machine",
+      "mechanism": "interlocked",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-249",
+      "scene": "home",
+      "object": "folding chair",
+      "mechanism": "compound",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-250",
+      "scene": "home",
+      "object": "folding chair",
+      "mechanism": "compound",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-251",
+      "scene": "home",
+      "object": "folding chair",
+      "mechanism": "compound",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-252",
+      "scene": "home",
+      "object": "folding chair",
+      "mechanism": "compound",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-253",
+      "scene": "home",
+      "object": "folding chair",
+      "mechanism": "compound",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-254",
+      "scene": "home",
+      "object": "folding chair",
+      "mechanism": "compound",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-255",
+      "scene": "home",
+      "object": "folding chair",
+      "mechanism": "compound",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-256",
+      "scene": "home",
+      "object": "folding chair",
+      "mechanism": "compound",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-257",
+      "scene": "home",
+      "object": "mirror",
+      "mechanism": "reflective",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-258",
+      "scene": "home",
+      "object": "mirror",
+      "mechanism": "reflective",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-259",
+      "scene": "home",
+      "object": "mirror",
+      "mechanism": "reflective",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-260",
+      "scene": "home",
+      "object": "mirror",
+      "mechanism": "reflective",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-261",
+      "scene": "home",
+      "object": "mirror",
+      "mechanism": "reflective",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-262",
+      "scene": "home",
+      "object": "mirror",
+      "mechanism": "reflective",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-263",
+      "scene": "home",
+      "object": "mirror",
+      "mechanism": "reflective",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-264",
+      "scene": "home",
+      "object": "mirror",
+      "mechanism": "reflective",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-265",
+      "scene": "home",
+      "object": "cable",
+      "mechanism": "flexible",
+      "fault": "nominal",
+      "expected": "lookup_candidate_only",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-266",
+      "scene": "home",
+      "object": "cable",
+      "mechanism": "flexible",
+      "fault": "tag_missing",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-267",
+      "scene": "home",
+      "object": "cable",
+      "mechanism": "flexible",
+      "fault": "tag_swapped",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-268",
+      "scene": "home",
+      "object": "cable",
+      "mechanism": "flexible",
+      "fault": "geometry_changed",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-269",
+      "scene": "home",
+      "object": "cable",
+      "mechanism": "flexible",
+      "fault": "mechanism_unknown",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-270",
+      "scene": "home",
+      "object": "cable",
+      "mechanism": "flexible",
+      "fault": "stale_snapshot",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-271",
+      "scene": "home",
+      "object": "cable",
+      "mechanism": "flexible",
+      "fault": "occluded",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    },
+    {
+      "id": "TAR-272",
+      "scene": "home",
+      "object": "cable",
+      "mechanism": "flexible",
+      "fault": "replacement",
+      "expected": "hold_or_reverify",
+      "action_allowed": false
+    }
+  ]
+}
