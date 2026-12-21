@@ -1,5 +1,5 @@
 {
-  "status": "experimental digital decode 56/56; physical unverified",
+  "status": "v0.4 text and placement candidate; previous digital test does not validate new artwork",
   "printer": "HPRT T260L",
   "dpi": 203,
   "paper_mm": [
@@ -14,7 +14,7 @@
   "marker_dots": 224,
   "nominal_marker_mm": 28,
   "quiet_zone_min_dots": 28,
-  "warning": "勿移勿撕；离线定位可能失效",
+  "warning": "损坏会导致离线功能失败",
   "positions": {
     "TL": {
       "black_top_left_dots": [
@@ -82,88 +82,207 @@
       "id": 100,
       "part": "BODY",
       "position": "TL",
-      "transform": null
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冰箱柜体",
+        "左上角",
+        "FR01-100",
+        "勿移勿撕",
+        "损坏会导致离线功能失败"
+      ]
     },
     {
       "id": 101,
       "part": "BODY",
       "position": "TR",
-      "transform": null
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冰箱柜体",
+        "右上角",
+        "FR01-101",
+        "勿移勿撕",
+        "损坏会导致离线功能失败"
+      ]
     },
     {
       "id": 102,
       "part": "BODY",
       "position": "ML",
-      "transform": null
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冰箱柜体",
+        "左中侧",
+        "FR01-102",
+        "勿移勿撕",
+        "损坏会导致离线功能失败"
+      ]
     },
     {
       "id": 103,
       "part": "BODY",
       "position": "MR",
-      "transform": null
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冰箱柜体",
+        "右中侧",
+        "FR01-103",
+        "勿移勿撕",
+        "损坏会导致离线功能失败"
+      ]
     },
     {
       "id": 104,
       "part": "BODY",
       "position": "BL",
-      "transform": null
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冰箱柜体",
+        "左下角",
+        "FR01-104",
+        "勿移勿撕",
+        "损坏会导致离线功能失败"
+      ]
     },
     {
       "id": 105,
       "part": "BODY",
       "position": "BR",
-      "transform": null
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冰箱柜体",
+        "右下角",
+        "FR01-105",
+        "勿移勿撕",
+        "损坏会导致离线功能失败"
+      ]
     },
     {
       "id": 106,
       "part": "D01",
       "position": "TL",
-      "transform": null
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冷藏左门",
+        "左上角",
+        "FR01-106",
+        "勿移勿撕",
+        "损坏会导致离线功能失败"
+      ]
     },
     {
       "id": 107,
       "part": "D01",
       "position": "BR",
-      "transform": null
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冷藏左门",
+        "右下角",
+        "FR01-107",
+        "勿移勿撕",
+        "损坏会导致离线功能失败"
+      ]
     },
     {
       "id": 108,
       "part": "D02",
       "position": "TL",
-      "transform": null
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冷藏右门",
+        "左上角",
+        "FR01-108",
+        "勿移勿撕",
+        "损坏会导致离线功能失败"
+      ]
     },
     {
       "id": 109,
       "part": "D02",
       "position": "BR",
-      "transform": null
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冷藏右门",
+        "右下角",
+        "FR01-109",
+        "勿移勿撕",
+        "损坏会导致离线功能失败"
+      ]
     },
     {
       "id": 110,
       "part": "D03",
       "position": "TL",
-      "transform": null
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冷冻左门",
+        "左上角",
+        "FR01-110",
+        "勿移勿撕",
+        "损坏会导致离线功能失败"
+      ]
     },
     {
       "id": 111,
       "part": "D03",
       "position": "BR",
-      "transform": null
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冷冻左门",
+        "右下角",
+        "FR01-111",
+        "勿移勿撕",
+        "损坏会导致离线功能失败"
+      ]
     },
     {
       "id": 112,
       "part": "D04",
       "position": "TL",
-      "transform": null
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冷冻右门",
+        "左上角",
+        "FR01-112",
+        "勿移勿撕",
+        "损坏会导致离线功能失败"
+      ]
     },
     {
       "id": 113,
       "part": "D04",
       "position": "BR",
-      "transform": null
+      "transform": null,
+      "print_lines": [
+        "聚玖科技",
+        "冷冻右门",
+        "右下角",
+        "FR01-113",
+        "勿移勿撕",
+        "损坏会导致离线功能失败"
+      ]
     }
   ],
   "production_allowed": false,
   "action_allowed": false,
-  "notes": "IDs test only; measure actual printed black edge and installed transform; never infer from paper corner. Replaces 60mm experiment only in isolated test."
+  "notes": "IDs test only; measure actual printed black edge and installed transform; never infer from paper corner. Replaces 60mm experiment only in isolated test.",
+  "identity_scope": "site-local; reusable artwork; no site text on device labels",
+  "print_text_rules": {
+    "brand": "聚玖科技",
+    "warning": "损坏会导致离线功能失败",
+    "instruction": "勿移勿撕",
+    "extra_text_allowed": false
+  }
 }
