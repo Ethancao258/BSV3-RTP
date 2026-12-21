@@ -1,0 +1,68 @@
+{
+  "status": "selection candidates; not globally optimal or tested",
+  "sources": [
+    {
+      "name": "AprilTag",
+      "url": "https://github.com/AprilRobotics/apriltag",
+      "scope": "pose",
+      "license": "BSD-2-Clause per ROS index",
+      "version": "3.4.5 ROS Humble reference; exact commit pending",
+      "decision": "preferred baseline",
+      "verified_runtime": false
+    },
+    {
+      "name": "Hydra",
+      "url": "https://github.com/MIT-SPARK/Hydra",
+      "scope": "incremental scene graph",
+      "license": "BSD-2-Clause repository",
+      "version": "commit pending",
+      "decision": "candidate; compare resource cost",
+      "verified_runtime": false
+    },
+    {
+      "name": "GAPartNet",
+      "url": "https://github.com/PKU-EPIC/GAPartNet",
+      "scope": "actionable part perception",
+      "license": "CC BY-NC 4.0 code and dataset",
+      "version": "commit pending",
+      "decision": "research only; commercial use blocked",
+      "verified_runtime": false
+    },
+    {
+      "name": "OpenCV",
+      "url": "https://github.com/opencv/opencv",
+      "scope": "calibration and IPPE pose baseline",
+      "license": "license review pending",
+      "version": "commit pending",
+      "decision": "candidate",
+      "verified_runtime": false
+    },
+    {
+      "name": "SAPIEN",
+      "url": "https://github.com/haosulab/SAPIEN",
+      "scope": "articulation simulation",
+      "license": "code/assets separate review pending",
+      "version": "commit pending",
+      "decision": "candidate",
+      "verified_runtime": false
+    },
+    {
+      "name": "MoveIt2",
+      "url": "https://github.com/moveit/moveit2",
+      "scope": "motion planning",
+      "license": "review pending",
+      "version": "commit pending",
+      "decision": "candidate",
+      "verified_runtime": false
+    },
+    {
+      "name": "Unitree SDK2",
+      "url": "https://github.com/unitreerobotics/unitree_sdk2",
+      "scope": "vendor adapter",
+      "license": "review pending",
+      "version": "commit pending",
+      "decision": "candidate",
+      "verified_runtime": false
+    }
+  ]
+}
