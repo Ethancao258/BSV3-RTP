@@ -392,5 +392,63 @@
       "site": 7,
       "warning": 8
     }
+  },
+  "standard": {
+    "version": "0.6.0",
+    "status": "normative design candidate; not production certified",
+    "single_source": "T260L-label-profile.json",
+    "editable": {
+      "brand": "聚玖科技",
+      "warning": "损坏会导致离线功能失败",
+      "instruction": "勿移勿撕",
+      "paper_mm": [
+        50,
+        40
+      ],
+      "dpi": 203
+    },
+    "precedence": "standard.editable and standard.layout are authoritative for new artwork; legacy fields and tags are historical BSVT fixture only",
+    "layout": {
+      "font_cjk": "STSong-Light",
+      "font_latin": "Helvetica",
+      "font_embedding": "production must embed licensed font or rasterize verified glyphs; pin font digest",
+      "font_pt": {
+        "brand": 7,
+        "part": 10,
+        "position": 11,
+        "id": 16,
+        "asset": 8,
+        "phy": 7,
+        "site": 7,
+        "warning": 8
+      },
+      "min_font_pt": 7,
+      "margin_mm": 1,
+      "footer_height_mm": 6,
+      "quiet_modules": 1,
+      "marker_modules": 8,
+      "min_module_dots": 4,
+      "preferred_marker_mm": 24,
+      "position_rule": "left/right mirrored; top/middle/bottom align within feasible marker region; preserve quiet zone, footer and text bounding boxes",
+      "optimization": "maximize integer module size subject to minimum readable text, margins, quiet zone and printer printable bounds; prefer largest feasible marker; fail if no fit; never silently shrink fonts",
+      "units": "PDF mm converted using 72/25.4; raster dots round(mm*dpi/25.4); nominal 8 dots/mm is not exact 203 dpi",
+      "text_rule": "brand, part, position, id, asset, phy, site code/alias, instruction, warning; derive brand and warning only from editable config; wrap measured glyph widths; no truncation",
+      "pdf": "one label per page, exact MediaBox, 100% print, no scaling; vector marker or integer raster modules",
+      "validation": "all ink within printable bounds, no text or other ink in quiet zone, no overlaps, all glyphs present, every rendered page decodes exact expected ID at 0/90/180/270 degrees; physical print test required for new paper/printer/font"
+    },
+    "versioning": "immutable released commit SHA and config hash, renderer version, dependency/font digests, label binding revision and measured size/transform in each job manifest; changes apply only to new jobs; old snapshots remain readable; atomic publish and rollback; no tag ID reuse",
+    "scale": "cache validated templates by config hash; stream PDF pages in bounded batches; site-local transactional allocation; idempotency key per job; no global object registry; benchmark before claiming throughput",
+    "acceptance": "paper sizes 50x40, 40x30, 60x40, 70x50, long brand and site names, missing glyph, duplicate ID, exhausted namespace, invalid PHY, wrong site, printer margins, PDF scaling; reject infeasible cases; not executed"
+  },
+  "audit": {
+    "existing_pdf_pages": 14,
+    "existing_pdf_size_mm": [
+      50,
+      40
+    ],
+    "render_dpi": 203,
+    "rotation_decodes_passed": 56,
+    "rotation_decodes_total": 56,
+    "scope": "existing v0.5 PDF independently rechecked; not new renderer or physical test"
   }
 }
