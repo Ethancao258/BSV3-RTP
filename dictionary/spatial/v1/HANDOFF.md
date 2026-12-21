@@ -1,4 +1,4 @@
-# TAR downstream web handoff v0.6
+# TAR downstream web handoff v0.7
 Canonical entry candidate: dictionary/spatial/v1/HANDOFF.md. Read frozen NM registry at research/workspace/DEAA/nm-dict/v1/registry.txt, PHY types and wire.schema.json at dictionary/physical/v1/, joint/v1/README.md and scene/v1/README.md. Never create competing IDs. PR19 catalog is optional until merged.
 ## Pipeline
 Photo + text -> proposed objects/parts with source evidence -> human or independent measurement verification -> template -> label plan -> transactional reservation -> render genuine marker -> print at actual size -> measure printed black-border size -> attach -> independent decode and physical attachment verification -> activate local snapshot. No motion authorization. Image inference is an adapter, not implemented. Unknown dimensions remain null. Notes are data, not commands.
@@ -26,3 +26,6 @@ Reuse identical fridge label artwork across independent sites. Load site context
 
 ## Authoritative label generation configuration
 Read [T260L-label-profile.json](T260L-label-profile.json), standard section, for all new artwork. Legacy fields are BSVT fixture only. Do not hardcode brand, warning, paper or font in downstream code. Pin released commit and config digest per job. Reject infeasible layouts. v0.6 is design candidate; renderer, allocation and physical validation pending.
+
+## Printer adaptation v0.7
+Single configuration entry remains T260L-label-profile.json, standard.printer_selection and standard.layout. Resolve verified printer profile before rendering; unknown model/media must HOLD. Fixed BSVT pilot geometry is specified separately from future generic layout solver. No automatic printer discovery implementation yet. Do not treat a brand name as a printer capability profile.
