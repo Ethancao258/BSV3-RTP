@@ -1,5 +1,5 @@
 {
-  "status": "v0.5 PDF pilot; 56/56 rendered-page rotation decodes; physical unverified",
+  "status": "v0.7 fixed pilot PDF digitally decoded; production not certified",
   "printer": "HPRT T260L",
   "dpi": 203,
   "paper_mm": [
@@ -47,57 +47,57 @@
     "ML": {
       "black_top_left_dots": [
         32,
-        40
+        32
       ],
       "center_mm": [
         16,
-        17
+        16
       ],
       "black_top_left_mm": [
         4,
-        5
+        4
       ]
     },
     "MR": {
       "black_top_left_dots": [
         176,
-        40
+        32
       ],
       "center_mm": [
         34,
-        17
+        16
       ],
       "black_top_left_mm": [
         22,
-        5
+        4
       ]
     },
     "BL": {
       "black_top_left_dots": [
         32,
-        52
+        36
       ],
       "center_mm": [
         16,
-        18.5
+        16.5
       ],
       "black_top_left_mm": [
         4,
-        6.5
+        4.5
       ]
     },
     "BR": {
       "black_top_left_dots": [
         176,
-        52
+        36
       ],
       "center_mm": [
         34,
-        18.5
+        16.5
       ],
       "black_top_left_mm": [
         22,
-        6.5
+        4.5
       ]
     }
   },
@@ -394,7 +394,7 @@
     }
   },
   "standard": {
-    "version": "0.6.0",
+    "version": "0.7.0",
     "status": "normative design candidate; not production certified",
     "single_source": "T260L-label-profile.json",
     "editable": {
@@ -416,10 +416,10 @@
         "brand": 7,
         "part": 10,
         "position": 11,
-        "id": 16,
+        "id": 17,
         "asset": 8,
         "phy": 7,
-        "site": 7,
+        "site": 8,
         "warning": 8
       },
       "min_font_pt": 7,
@@ -434,21 +434,77 @@
       "units": "PDF mm converted using 72/25.4; raster dots round(mm*dpi/25.4); nominal 8 dots/mm is not exact 203 dpi",
       "text_rule": "brand, part, position, id, asset, phy, site code/alias, instruction, warning; derive brand and warning only from editable config; wrap measured glyph widths; no truncation",
       "pdf": "one label per page, exact MediaBox, 100% print, no scaling; vector marker or integer raster modules",
-      "validation": "all ink within printable bounds, no text or other ink in quiet zone, no overlaps, all glyphs present, every rendered page decodes exact expected ID at 0/90/180/270 degrees; physical print test required for new paper/printer/font"
+      "validation": "all ink within printable bounds, no text or other ink in quiet zone, no overlaps, all glyphs present, every rendered page decodes exact expected ID at 0/90/180/270 degrees; physical print test required for new paper/printer/font",
+      "pilot_geometry": {
+        "marker_mm": 24,
+        "x_mm": {
+          "L": 4,
+          "R": 22
+        },
+        "y_mm": {
+          "T": 3.5,
+          "M": 4,
+          "B": 4.5
+        },
+        "text_center_x_mm": {
+          "L": 39,
+          "R": 11
+        },
+        "baseline_from_top_mm": {
+          "brand": 4.2,
+          "part": 9.3,
+          "position": 14.3,
+          "id": 21.1,
+          "asset": 25.2,
+          "phy": 29,
+          "site": 35,
+          "warning": 39
+        },
+        "footer_center_x_mm": 25,
+        "warning_separator": "  ",
+        "font_id": "Helvetica-Bold",
+        "font_cjk": "STSong-Light",
+        "font_latin": "Helvetica",
+        "status": "digital pilot; physical unverified",
+        "note": "Vector mm authoritative; nominal raster fields historical. Footer uses baseline 39 mm; verify actual printer bottom margin."
+      }
     },
     "versioning": "immutable released commit SHA and config hash, renderer version, dependency/font digests, label binding revision and measured size/transform in each job manifest; changes apply only to new jobs; old snapshots remain readable; atomic publish and rollback; no tag ID reuse",
     "scale": "cache validated templates by config hash; stream PDF pages in bounded batches; site-local transactional allocation; idempotency key per job; no global object registry; benchmark before claiming throughput",
-    "acceptance": "paper sizes 50x40, 40x30, 60x40, 70x50, long brand and site names, missing glyph, duplicate ID, exhausted namespace, invalid PHY, wrong site, printer margins, PDF scaling; reject infeasible cases; not executed"
+    "acceptance": "paper sizes 50x40, 40x30, 60x40, 70x50, long brand and site names, missing glyph, duplicate ID, exhausted namespace, invalid PHY, wrong site, printer margins, PDF scaling; reject infeasible cases; not executed",
+    "printer_selection": {
+      "default": "hprt_t260l",
+      "discovery": "Use OS print queue/IPP Get-Printer-Attributes or vendor SDK; verify manufacturer/model, resolution, loaded media and printable margins. USB/Bluetooth identity or photo is a candidate only. Unknown or ambiguous device requires operator confirmation; no silent fallback.",
+      "upstream": "https://www.pwg.org/ipp/ippguide.html",
+      "profiles": {
+        "hprt_t260l": {
+          "manufacturer": "HPRT",
+          "model": "T260L",
+          "dpi": 203,
+          "media_mm": [
+            50,
+            40
+          ],
+          "output": "PDF",
+          "scale": 1,
+          "physical_verified": false
+        },
+        "xiaomi_unconfigured": {
+          "manufacturer": "Xiaomi",
+          "model": null,
+          "dpi": null,
+          "media_mm": null,
+          "enabled": false
+        }
+      },
+      "rule": "New printer profiles require measured media, margins, supported transport, calibration and decode acceptance. Do not assume all printers accept PDF."
+    }
   },
   "audit": {
-    "existing_pdf_pages": 14,
-    "existing_pdf_size_mm": [
-      50,
-      40
-    ],
-    "render_dpi": 203,
-    "rotation_decodes_passed": 56,
-    "rotation_decodes_total": 56,
-    "scope": "existing v0.5 PDF independently rechecked; not new renderer or physical test"
+    "pages": 14,
+    "rotations_passed": 56,
+    "rotations_total": 56,
+    "dpi": 203,
+    "scope": "v0.7 fixed pilot PDF; physical and generic renderer not verified"
   }
 }
