@@ -109,10 +109,10 @@
       "transform": null,
       "print_lines": [
         "聚玖科技",
-        "冰箱柜体",
+        "大冷柜柜体",
         "左上角",
         "100",
-        "FR01",
+        "库房 FR01",
         "PHY:COLD",
         "S000001 / BSVT",
         "勿移勿撕 · 损坏会导致离线功能失败"
@@ -127,10 +127,10 @@
       "transform": null,
       "print_lines": [
         "聚玖科技",
-        "冰箱柜体",
+        "大冷柜柜体",
         "右上角",
         "101",
-        "FR01",
+        "库房 FR01",
         "PHY:COLD",
         "S000001 / BSVT",
         "勿移勿撕 · 损坏会导致离线功能失败"
@@ -145,10 +145,10 @@
       "transform": null,
       "print_lines": [
         "聚玖科技",
-        "冰箱柜体",
+        "大冷柜柜体",
         "左中侧",
         "102",
-        "FR01",
+        "库房 FR01",
         "PHY:COLD",
         "S000001 / BSVT",
         "勿移勿撕 · 损坏会导致离线功能失败"
@@ -163,10 +163,10 @@
       "transform": null,
       "print_lines": [
         "聚玖科技",
-        "冰箱柜体",
+        "大冷柜柜体",
         "右中侧",
         "103",
-        "FR01",
+        "库房 FR01",
         "PHY:COLD",
         "S000001 / BSVT",
         "勿移勿撕 · 损坏会导致离线功能失败"
@@ -181,10 +181,10 @@
       "transform": null,
       "print_lines": [
         "聚玖科技",
-        "冰箱柜体",
+        "大冷柜柜体",
         "左下角",
         "104",
-        "FR01",
+        "库房 FR01",
         "PHY:COLD",
         "S000001 / BSVT",
         "勿移勿撕 · 损坏会导致离线功能失败"
@@ -199,10 +199,10 @@
       "transform": null,
       "print_lines": [
         "聚玖科技",
-        "冰箱柜体",
+        "大冷柜柜体",
         "右下角",
         "105",
-        "FR01",
+        "库房 FR01",
         "PHY:COLD",
         "S000001 / BSVT",
         "勿移勿撕 · 损坏会导致离线功能失败"
@@ -220,7 +220,7 @@
         "冷藏左门",
         "左上角",
         "106",
-        "FR01",
+        "库房 FR01",
         "PHY:DOOR",
         "S000001 / BSVT",
         "勿移勿撕 · 损坏会导致离线功能失败"
@@ -238,7 +238,7 @@
         "冷藏左门",
         "右下角",
         "107",
-        "FR01",
+        "库房 FR01",
         "PHY:DOOR",
         "S000001 / BSVT",
         "勿移勿撕 · 损坏会导致离线功能失败"
@@ -256,7 +256,7 @@
         "冷藏右门",
         "左上角",
         "108",
-        "FR01",
+        "库房 FR01",
         "PHY:DOOR",
         "S000001 / BSVT",
         "勿移勿撕 · 损坏会导致离线功能失败"
@@ -274,7 +274,7 @@
         "冷藏右门",
         "右下角",
         "109",
-        "FR01",
+        "库房 FR01",
         "PHY:DOOR",
         "S000001 / BSVT",
         "勿移勿撕 · 损坏会导致离线功能失败"
@@ -292,7 +292,7 @@
         "冷冻左门",
         "左上角",
         "110",
-        "FR01",
+        "库房 FR01",
         "PHY:DOOR",
         "S000001 / BSVT",
         "勿移勿撕 · 损坏会导致离线功能失败"
@@ -310,7 +310,7 @@
         "冷冻左门",
         "右下角",
         "111",
-        "FR01",
+        "库房 FR01",
         "PHY:DOOR",
         "S000001 / BSVT",
         "勿移勿撕 · 损坏会导致离线功能失败"
@@ -328,7 +328,7 @@
         "冷冻右门",
         "左上角",
         "112",
-        "FR01",
+        "库房 FR01",
         "PHY:DOOR",
         "S000001 / BSVT",
         "勿移勿撕 · 损坏会导致离线功能失败"
@@ -346,7 +346,7 @@
         "冷冻右门",
         "右下角",
         "113",
-        "FR01",
+        "库房 FR01",
         "PHY:DOOR",
         "S000001 / BSVT",
         "勿移勿撕 · 损坏会导致离线功能失败"
@@ -371,7 +371,10 @@
     "name": "通州鸡尾酒吧",
     "asset": "FR01",
     "namespace": "default",
-    "reservation_status": "pilot proposed, not centrally verified"
+    "reservation_status": "pilot proposed, not centrally verified",
+    "zone_id": "Z01",
+    "zone_name": "库房",
+    "asset_name": "库房大型冷藏冷冻柜"
   },
   "pdf": {
     "page_mm": [
@@ -414,7 +417,7 @@
       "font_embedding": "production must embed licensed font or rasterize verified glyphs; pin font digest",
       "font_pt": {
         "brand": 7,
-        "part": 10,
+        "part": 9,
         "position": 11,
         "id": 17,
         "asset": 8,
@@ -466,7 +469,8 @@
         "font_cjk": "STSong-Light",
         "font_latin": "Helvetica",
         "status": "digital pilot; physical unverified",
-        "note": "Vector mm authoritative; nominal raster fields historical. Footer uses baseline 39 mm; verify actual printer bottom margin."
+        "note": "Vector mm authoritative; nominal raster fields historical. Footer uses baseline 39 mm; verify actual printer bottom margin.",
+        "asset_text": "库房 FR01"
       }
     },
     "versioning": "immutable released commit SHA and config hash, renderer version, dependency/font digests, label binding revision and measured size/transform in each job manifest; changes apply only to new jobs; old snapshots remain readable; atomic publish and rollback; no tag ID reuse",
@@ -505,6 +509,6 @@
     "rotations_passed": 56,
     "rotations_total": 56,
     "dpi": 203,
-    "scope": "v0.7 fixed pilot PDF; physical and generic renderer not verified"
+    "scope": "warehouse fridge revised PDF generated and decoded; physical unverified"
   }
 }
