@@ -1,0 +1,169 @@
+{
+  "status": "experimental digital decode 56/56; physical unverified",
+  "printer": "HPRT T260L",
+  "dpi": 203,
+  "paper_mm": [
+    50,
+    40
+  ],
+  "raster": [
+    400,
+    320
+  ],
+  "family": "tag36h11",
+  "marker_dots": 224,
+  "nominal_marker_mm": 28,
+  "quiet_zone_min_dots": 28,
+  "warning": "勿移勿撕；离线定位可能失效",
+  "positions": {
+    "TL": {
+      "black_top_left_dots": [
+        32,
+        32
+      ],
+      "center_mm": [
+        18,
+        18
+      ]
+    },
+    "TR": {
+      "black_top_left_dots": [
+        144,
+        32
+      ],
+      "center_mm": [
+        32,
+        18
+      ]
+    },
+    "ML": {
+      "black_top_left_dots": [
+        32,
+        48
+      ],
+      "center_mm": [
+        18,
+        20
+      ]
+    },
+    "MR": {
+      "black_top_left_dots": [
+        144,
+        48
+      ],
+      "center_mm": [
+        32,
+        20
+      ]
+    },
+    "BL": {
+      "black_top_left_dots": [
+        32,
+        64
+      ],
+      "center_mm": [
+        18,
+        22
+      ]
+    },
+    "BR": {
+      "black_top_left_dots": [
+        144,
+        64
+      ],
+      "center_mm": [
+        32,
+        22
+      ]
+    }
+  },
+  "tags": [
+    {
+      "id": 100,
+      "part": "BODY",
+      "position": "TL",
+      "transform": null
+    },
+    {
+      "id": 101,
+      "part": "BODY",
+      "position": "TR",
+      "transform": null
+    },
+    {
+      "id": 102,
+      "part": "BODY",
+      "position": "ML",
+      "transform": null
+    },
+    {
+      "id": 103,
+      "part": "BODY",
+      "position": "MR",
+      "transform": null
+    },
+    {
+      "id": 104,
+      "part": "BODY",
+      "position": "BL",
+      "transform": null
+    },
+    {
+      "id": 105,
+      "part": "BODY",
+      "position": "BR",
+      "transform": null
+    },
+    {
+      "id": 106,
+      "part": "D01",
+      "position": "TL",
+      "transform": null
+    },
+    {
+      "id": 107,
+      "part": "D01",
+      "position": "BR",
+      "transform": null
+    },
+    {
+      "id": 108,
+      "part": "D02",
+      "position": "TL",
+      "transform": null
+    },
+    {
+      "id": 109,
+      "part": "D02",
+      "position": "BR",
+      "transform": null
+    },
+    {
+      "id": 110,
+      "part": "D03",
+      "position": "TL",
+      "transform": null
+    },
+    {
+      "id": 111,
+      "part": "D03",
+      "position": "BR",
+      "transform": null
+    },
+    {
+      "id": 112,
+      "part": "D04",
+      "position": "TL",
+      "transform": null
+    },
+    {
+      "id": 113,
+      "part": "D04",
+      "position": "BR",
+      "transform": null
+    }
+  ],
+  "production_allowed": false,
+  "action_allowed": false,
+  "notes": "IDs test only; measure actual printed black edge and installed transform; never infer from paper corner. Replaces 60mm experiment only in isolated test."
+}
