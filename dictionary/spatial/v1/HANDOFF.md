@@ -31,6 +31,6 @@ Read [T260L-label-profile.json](T260L-label-profile.json), standard section, for
 Single configuration entry remains T260L-label-profile.json, standard.printer_selection and standard.layout. Resolve verified printer profile before rendering; unknown model/media must HOLD. Fixed BSVT pilot geometry is specified separately from future generic layout solver. No automatic printer discovery implementation yet. Do not treat a brand name as a printer capability profile.
 
 ## Inventory intake
-Follow README.md Universal physical inventory contract v0.2 before label planning. Excel is interchange; verified local snapshot is runtime authority. Never publish customer photos or private inventory to GitHub.
+Follow README.md Universal physical inventory contract v0.3 before label planning. Excel is interchange; verified local snapshot is runtime authority. Never publish customer photos or private inventory to GitHub.
 
-Use universal master + typed attributes + relations; never add device-specific master columns. Valuation is estimated unit replacement value with evidence, not quote or paid cost. Preserve IDs on migration.
+Use exactly one worksheet per site; canonical columns and typed details_json per README v0.3; normalize to local runtime database. Never add device-specific master columns. Valuation is estimated unit replacement value with evidence, not quote or paid cost. Preserve IDs on migration.
