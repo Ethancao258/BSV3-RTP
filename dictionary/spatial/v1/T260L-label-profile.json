@@ -1,5 +1,5 @@
 {
-  "status": "v0.4 text and placement candidate; previous digital test does not validate new artwork",
+  "status": "v0.5 PDF pilot; 56/56 rendered-page rotation decodes; physical unverified",
   "printer": "HPRT T260L",
   "dpi": 203,
   "paper_mm": [
@@ -11,69 +11,93 @@
     320
   ],
   "family": "tag36h11",
-  "marker_dots": 224,
-  "nominal_marker_mm": 28,
-  "quiet_zone_min_dots": 28,
+  "marker_dots": 192,
+  "nominal_marker_mm": 24,
+  "quiet_zone_min_dots": 24,
   "warning": "损坏会导致离线功能失败",
   "positions": {
     "TL": {
       "black_top_left_dots": [
         32,
-        32
+        28
       ],
       "center_mm": [
-        18,
-        18
+        16,
+        15.5
+      ],
+      "black_top_left_mm": [
+        4,
+        3.5
       ]
     },
     "TR": {
       "black_top_left_dots": [
-        144,
-        32
+        176,
+        28
       ],
       "center_mm": [
-        32,
-        18
+        34,
+        15.5
+      ],
+      "black_top_left_mm": [
+        22,
+        3.5
       ]
     },
     "ML": {
       "black_top_left_dots": [
         32,
-        48
+        40
       ],
       "center_mm": [
-        18,
-        20
+        16,
+        17
+      ],
+      "black_top_left_mm": [
+        4,
+        5
       ]
     },
     "MR": {
       "black_top_left_dots": [
-        144,
-        48
+        176,
+        40
       ],
       "center_mm": [
-        32,
-        20
+        34,
+        17
+      ],
+      "black_top_left_mm": [
+        22,
+        5
       ]
     },
     "BL": {
       "black_top_left_dots": [
         32,
-        64
+        52
       ],
       "center_mm": [
-        18,
-        22
+        16,
+        18.5
+      ],
+      "black_top_left_mm": [
+        4,
+        6.5
       ]
     },
     "BR": {
       "black_top_left_dots": [
-        144,
-        64
+        176,
+        52
       ],
       "center_mm": [
-        32,
-        22
+        34,
+        18.5
+      ],
+      "black_top_left_mm": [
+        22,
+        6.5
       ]
     }
   },
@@ -87,10 +111,14 @@
         "聚玖科技",
         "冰箱柜体",
         "左上角",
-        "FR01-100",
-        "勿移勿撕",
-        "损坏会导致离线功能失败"
-      ]
+        "100",
+        "FR01",
+        "PHY:COLD",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:COLD",
+      "nm": null
     },
     {
       "id": 101,
@@ -101,10 +129,14 @@
         "聚玖科技",
         "冰箱柜体",
         "右上角",
-        "FR01-101",
-        "勿移勿撕",
-        "损坏会导致离线功能失败"
-      ]
+        "101",
+        "FR01",
+        "PHY:COLD",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:COLD",
+      "nm": null
     },
     {
       "id": 102,
@@ -115,10 +147,14 @@
         "聚玖科技",
         "冰箱柜体",
         "左中侧",
-        "FR01-102",
-        "勿移勿撕",
-        "损坏会导致离线功能失败"
-      ]
+        "102",
+        "FR01",
+        "PHY:COLD",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:COLD",
+      "nm": null
     },
     {
       "id": 103,
@@ -129,10 +165,14 @@
         "聚玖科技",
         "冰箱柜体",
         "右中侧",
-        "FR01-103",
-        "勿移勿撕",
-        "损坏会导致离线功能失败"
-      ]
+        "103",
+        "FR01",
+        "PHY:COLD",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:COLD",
+      "nm": null
     },
     {
       "id": 104,
@@ -143,10 +183,14 @@
         "聚玖科技",
         "冰箱柜体",
         "左下角",
-        "FR01-104",
-        "勿移勿撕",
-        "损坏会导致离线功能失败"
-      ]
+        "104",
+        "FR01",
+        "PHY:COLD",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:COLD",
+      "nm": null
     },
     {
       "id": 105,
@@ -157,10 +201,14 @@
         "聚玖科技",
         "冰箱柜体",
         "右下角",
-        "FR01-105",
-        "勿移勿撕",
-        "损坏会导致离线功能失败"
-      ]
+        "105",
+        "FR01",
+        "PHY:COLD",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:COLD",
+      "nm": null
     },
     {
       "id": 106,
@@ -171,10 +219,14 @@
         "聚玖科技",
         "冷藏左门",
         "左上角",
-        "FR01-106",
-        "勿移勿撕",
-        "损坏会导致离线功能失败"
-      ]
+        "106",
+        "FR01",
+        "PHY:DOOR",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:DOOR",
+      "nm": "NM:UDAB"
     },
     {
       "id": 107,
@@ -185,10 +237,14 @@
         "聚玖科技",
         "冷藏左门",
         "右下角",
-        "FR01-107",
-        "勿移勿撕",
-        "损坏会导致离线功能失败"
-      ]
+        "107",
+        "FR01",
+        "PHY:DOOR",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:DOOR",
+      "nm": "NM:UDAB"
     },
     {
       "id": 108,
@@ -199,10 +255,14 @@
         "聚玖科技",
         "冷藏右门",
         "左上角",
-        "FR01-108",
-        "勿移勿撕",
-        "损坏会导致离线功能失败"
-      ]
+        "108",
+        "FR01",
+        "PHY:DOOR",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:DOOR",
+      "nm": "NM:UDAB"
     },
     {
       "id": 109,
@@ -213,10 +273,14 @@
         "聚玖科技",
         "冷藏右门",
         "右下角",
-        "FR01-109",
-        "勿移勿撕",
-        "损坏会导致离线功能失败"
-      ]
+        "109",
+        "FR01",
+        "PHY:DOOR",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:DOOR",
+      "nm": "NM:UDAB"
     },
     {
       "id": 110,
@@ -227,10 +291,14 @@
         "聚玖科技",
         "冷冻左门",
         "左上角",
-        "FR01-110",
-        "勿移勿撕",
-        "损坏会导致离线功能失败"
-      ]
+        "110",
+        "FR01",
+        "PHY:DOOR",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:DOOR",
+      "nm": "NM:UDAB"
     },
     {
       "id": 111,
@@ -241,10 +309,14 @@
         "聚玖科技",
         "冷冻左门",
         "右下角",
-        "FR01-111",
-        "勿移勿撕",
-        "损坏会导致离线功能失败"
-      ]
+        "111",
+        "FR01",
+        "PHY:DOOR",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:DOOR",
+      "nm": "NM:UDAB"
     },
     {
       "id": 112,
@@ -255,10 +327,14 @@
         "聚玖科技",
         "冷冻右门",
         "左上角",
-        "FR01-112",
-        "勿移勿撕",
-        "损坏会导致离线功能失败"
-      ]
+        "112",
+        "FR01",
+        "PHY:DOOR",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:DOOR",
+      "nm": "NM:UDAB"
     },
     {
       "id": 113,
@@ -269,20 +345,52 @@
         "聚玖科技",
         "冷冻右门",
         "右下角",
-        "FR01-113",
-        "勿移勿撕",
-        "损坏会导致离线功能失败"
-      ]
+        "113",
+        "FR01",
+        "PHY:DOOR",
+        "S000001 / BSVT",
+        "勿移勿撕 · 损坏会导致离线功能失败"
+      ],
+      "phy": "PHY:DOOR",
+      "nm": "NM:UDAB"
     }
   ],
   "production_allowed": false,
   "action_allowed": false,
-  "notes": "IDs test only; measure actual printed black edge and installed transform; never infer from paper corner. Replaces 60mm experiment only in isolated test.",
-  "identity_scope": "site-local; reusable artwork; no site text on device labels",
+  "notes": "24 mm marker to preserve quiet zone and readable text; physical size and transforms require measurement. IDs pilot only. Body NM pending exact registry verification.",
+  "identity_scope": "site-local; reusable template with site text substituted",
   "print_text_rules": {
     "brand": "聚玖科技",
     "warning": "损坏会导致离线功能失败",
     "instruction": "勿移勿撕",
     "extra_text_allowed": false
+  },
+  "site_example": {
+    "site_code": "S000001",
+    "alias": "BSVT",
+    "name": "通州鸡尾酒吧",
+    "asset": "FR01",
+    "namespace": "default",
+    "reservation_status": "pilot proposed, not centrally verified"
+  },
+  "pdf": {
+    "page_mm": [
+      50,
+      40
+    ],
+    "one_label_per_page": true,
+    "scale": 1,
+    "format": "PDF",
+    "font": "STSong-Light",
+    "text_sizes_pt": {
+      "brand": 7,
+      "part": 10,
+      "position": 11,
+      "id": 16,
+      "asset": 8,
+      "phy": 7,
+      "site": 7,
+      "warning": 8
+    }
   }
 }
