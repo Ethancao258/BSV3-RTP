@@ -1,5 +1,5 @@
 {
-  "status": "v0.7 fixed pilot PDF digitally decoded; production not certified",
+  "status": "v0.7.1 font-independent print fixture; physical unverified",
   "printer": "HPRT T260L",
   "dpi": 203,
   "paper_mm": [
@@ -118,7 +118,9 @@
         "勿移勿撕 · 损坏会导致离线功能失败"
       ],
       "phy": "PHY:COLD",
-      "nm": null
+      "nm": "NM:ECAC",
+      "official_png_sha256": "391dbb8080c77ba704342c0f8c3e3879c5b312c3129f39b552366d6dee45c4f9",
+      "official_png_git_blob_sha": "fa6e3cfc7ec6af5a49d18a60b36dad0464cc6ae7"
     },
     {
       "id": 101,
@@ -136,7 +138,9 @@
         "勿移勿撕 · 损坏会导致离线功能失败"
       ],
       "phy": "PHY:COLD",
-      "nm": null
+      "nm": "NM:ECAC",
+      "official_png_sha256": "c4f5c167b274058183c4d070a6a6d871af94d1af45dfb56d54a072439b422f60",
+      "official_png_git_blob_sha": "53cbed7aa4bb68212ded198dcf5eb85511f3e66a"
     },
     {
       "id": 102,
@@ -154,7 +158,9 @@
         "勿移勿撕 · 损坏会导致离线功能失败"
       ],
       "phy": "PHY:COLD",
-      "nm": null
+      "nm": "NM:ECAC",
+      "official_png_sha256": "191c2610baae41566a4256a69521bd25f679426308e67ad28e27bb1f3a0f087a",
+      "official_png_git_blob_sha": "74a9d0f3d5b6a87177be0ba11c215fcbdca1d259"
     },
     {
       "id": 103,
@@ -172,7 +178,9 @@
         "勿移勿撕 · 损坏会导致离线功能失败"
       ],
       "phy": "PHY:COLD",
-      "nm": null
+      "nm": "NM:ECAC",
+      "official_png_sha256": "44de3f6ff0883ef9b77871fe50ac8f1ead2f2af20915b020019de2afcd8e4c38",
+      "official_png_git_blob_sha": "7f0e6e5656052b5b4d7629b2d2f331eab5b9214e"
     },
     {
       "id": 104,
@@ -190,7 +198,9 @@
         "勿移勿撕 · 损坏会导致离线功能失败"
       ],
       "phy": "PHY:COLD",
-      "nm": null
+      "nm": "NM:ECAC",
+      "official_png_sha256": "4c223ed34f7d1d82273ec981b47fdc3e31e974e822bd23a00b5ec19e4cc9a4ac",
+      "official_png_git_blob_sha": "7591126a3b42a6c1553848791febe615e084a034"
     },
     {
       "id": 105,
@@ -208,7 +218,9 @@
         "勿移勿撕 · 损坏会导致离线功能失败"
       ],
       "phy": "PHY:COLD",
-      "nm": null
+      "nm": "NM:ECAC",
+      "official_png_sha256": "46ab06af102f267f908a1e5589976a8dd17851cd211911c34f36e4159f263dcd",
+      "official_png_git_blob_sha": "beb8dbb046e5a327d883c092d4e135126b5634db"
     },
     {
       "id": 106,
@@ -226,7 +238,9 @@
         "勿移勿撕 · 损坏会导致离线功能失败"
       ],
       "phy": "PHY:DOOR",
-      "nm": "NM:UDAB"
+      "nm": "NM:UDAB",
+      "official_png_sha256": "5e3b3e60ca4d331fd0b010d105c422644231b21a07131142141554e37ed6d8f4",
+      "official_png_git_blob_sha": "0cfc55077fdf550cc4e4e9504abd367d0516d20b"
     },
     {
       "id": 107,
@@ -244,7 +258,9 @@
         "勿移勿撕 · 损坏会导致离线功能失败"
       ],
       "phy": "PHY:DOOR",
-      "nm": "NM:UDAB"
+      "nm": "NM:UDAB",
+      "official_png_sha256": "4009085cac7953bec9ad3b37dd6c56c0d350d457885980443348b938a7bb40a2",
+      "official_png_git_blob_sha": "4560c6e127a05b05cf6ee2d6aa7f3b044cc64f83"
     },
     {
       "id": 108,
@@ -262,7 +278,9 @@
         "勿移勿撕 · 损坏会导致离线功能失败"
       ],
       "phy": "PHY:DOOR",
-      "nm": "NM:UDAB"
+      "nm": "NM:UDAB",
+      "official_png_sha256": "1a43a87889ec2445baa769ad5ebfa413a479e35290aba539e9ce9db91d2856f2",
+      "official_png_git_blob_sha": "5c115745622fa9a85e2ad6e8c2bef1c445fbbdf9"
     },
     {
       "id": 109,
@@ -280,7 +298,9 @@
         "勿移勿撕 · 损坏会导致离线功能失败"
       ],
       "phy": "PHY:DOOR",
-      "nm": "NM:UDAB"
+      "nm": "NM:UDAB",
+      "official_png_sha256": "e48cdfeb004fee94f97fee721ff1dd65ed0d8b32137d5b30a05a1810acbe0904",
+      "official_png_git_blob_sha": "0beb17df31252b8559d59928fb16b873bc4bb85d"
     },
     {
       "id": 110,
@@ -298,7 +318,9 @@
         "勿移勿撕 · 损坏会导致离线功能失败"
       ],
       "phy": "PHY:DOOR",
-      "nm": "NM:UDAB"
+      "nm": "NM:UDAB",
+      "official_png_sha256": "cbcdf0e2aaf3a7774be7fc405770f1fdf7d15b2e02a959f92869babfaa65c49a",
+      "official_png_git_blob_sha": "8f2c8f35085ae4ffcacb06797d2874ab24b6d386"
     },
     {
       "id": 111,
@@ -316,7 +338,9 @@
         "勿移勿撕 · 损坏会导致离线功能失败"
       ],
       "phy": "PHY:DOOR",
-      "nm": "NM:UDAB"
+      "nm": "NM:UDAB",
+      "official_png_sha256": "7b66b2418414ce043b06769d8ce8ee69446e42058fc9eea69a0e987f3d19be27",
+      "official_png_git_blob_sha": "6df8fa9220ccfc2899f3bc1c01bebe5a53aefaf2"
     },
     {
       "id": 112,
@@ -334,7 +358,9 @@
         "勿移勿撕 · 损坏会导致离线功能失败"
       ],
       "phy": "PHY:DOOR",
-      "nm": "NM:UDAB"
+      "nm": "NM:UDAB",
+      "official_png_sha256": "25c72f986e694bdbde3f492a6a959252f1ce088f74f36860327968f4460145ca",
+      "official_png_git_blob_sha": "f6342f2928c674f5c2287125195775526bba0067"
     },
     {
       "id": 113,
@@ -352,12 +378,14 @@
         "勿移勿撕 · 损坏会导致离线功能失败"
       ],
       "phy": "PHY:DOOR",
-      "nm": "NM:UDAB"
+      "nm": "NM:UDAB",
+      "official_png_sha256": "ece7d5e3ccc68dd8512bc9c69403f2a515faa3fb1b2b4e00a1c9d400b7533868",
+      "official_png_git_blob_sha": "721e06ed4d13dbd64b924a29e01916098a6067a3"
     }
   ],
   "production_allowed": false,
   "action_allowed": false,
-  "notes": "24 mm marker to preserve quiet zone and readable text; physical size and transforms require measurement. IDs pilot only. Body NM pending exact registry verification.",
+  "notes": "Body NM:ECAC and door NM:UDAB verified against NM registry terms; asset physical class PHY:COLD and door PHY:DOOR. Marker geometry and IDs unchanged.",
   "identity_scope": "site-local; reusable template with site text substituted",
   "print_text_rules": {
     "brand": "聚玖科技",
@@ -384,20 +412,20 @@
     "one_label_per_page": true,
     "scale": 1,
     "format": "PDF",
-    "font": "STSong-Light",
+    "font": "Noto Sans CJK SC (vector outlines)",
     "text_sizes_pt": {
       "brand": 7,
-      "part": 10,
+      "part": 9,
       "position": 11,
-      "id": 16,
+      "id": 17,
       "asset": 8,
       "phy": 7,
-      "site": 7,
+      "site": 8,
       "warning": 8
     }
   },
   "standard": {
-    "version": "0.7.0",
+    "version": "0.7.1",
     "status": "normative design candidate; not production certified",
     "single_source": "T260L-label-profile.json",
     "editable": {
@@ -412,9 +440,9 @@
     },
     "precedence": "standard.editable and standard.layout are authoritative for new artwork; legacy fields and tags are historical BSVT fixture only",
     "layout": {
-      "font_cjk": "STSong-Light",
-      "font_latin": "Helvetica",
-      "font_embedding": "production must embed licensed font or rasterize verified glyphs; pin font digest",
+      "font_cjk": "Noto Sans CJK SC",
+      "font_latin": "Noto Sans CJK SC",
+      "font_embedding": "vector glyph outlines for all printed text; no viewer font dependency; fixed font digest and face index; fail on missing glyph",
       "font_pt": {
         "brand": 7,
         "part": 9,
@@ -461,16 +489,31 @@
           "asset": 25.2,
           "phy": 29,
           "site": 35,
-          "warning": 39
+          "warning": 38.5
         },
         "footer_center_x_mm": 25,
-        "warning_separator": "  ",
-        "font_id": "Helvetica-Bold",
-        "font_cjk": "STSong-Light",
-        "font_latin": "Helvetica",
+        "warning_separator": " · ",
+        "font_id": "Noto Sans CJK SC Bold",
+        "font_cjk": "Noto Sans CJK SC",
+        "font_latin": "Noto Sans CJK SC",
         "status": "digital pilot; physical unverified",
-        "note": "Vector mm authoritative; nominal raster fields historical. Footer uses baseline 39 mm; verify actual printer bottom margin.",
-        "asset_text": "库房 FR01"
+        "note": "Vector geometry authoritative. All text paths rendered from pinned font files. Physical printer margins require verification.",
+        "asset_text": "库房 FR01",
+        "font_face_index": 2,
+        "font_files": {
+          "regular": "NotoSansCJK-Regular.ttc",
+          "bold": "NotoSansCJK-Bold.ttc"
+        },
+        "bold_fields": [
+          "part",
+          "position",
+          "id"
+        ],
+        "official_marker_rotation_deg": 180,
+        "font_sha256": {
+          "regular": "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a",
+          "bold": "faa5f3656a78b2e2d450d27fe8382c778bc2b6bb5ea29c986664a6a435056ceb"
+        }
       }
     },
     "versioning": "immutable released commit SHA and config hash, renderer version, dependency/font digests, label binding revision and measured size/transform in each job manifest; changes apply only to new jobs; old snapshots remain readable; atomic publish and rollback; no tag ID reuse",
@@ -505,10 +548,27 @@
     }
   },
   "audit": {
-    "pages": 14,
-    "rotations_passed": 56,
-    "rotations_total": 56,
-    "dpi": 203,
-    "scope": "warehouse fridge revised PDF generated and decoded; physical unverified"
+    "previous": {
+      "pages": 14,
+      "rotations_passed": 56,
+      "rotations_total": 56,
+      "dpi": 203,
+      "scope": "warehouse fridge revised PDF generated and decoded; physical unverified"
+    },
+    "current": {
+      "pages": 14,
+      "raster_marker_quiet_zone_checks_passed": 28,
+      "dpi": [
+        203,
+        300
+      ],
+      "old_marker_orientation_matches": 14,
+      "pdf_sha256": "7ca9b1acb50b53482b725cb09175df00ca100b268c856d73022b2c244c9549fe",
+      "visual_check": "all 14 pages reviewed",
+      "detector_test": "not run in current environment",
+      "physical_verified": false,
+      "library_pdf_sha256": "9356e9729b19e60890f04120919e05cc9f90e863da7a2c1f1e5beac4375ff2c3",
+      "library_raster_identical_203dpi_pages": 14
+    }
   }
 }
