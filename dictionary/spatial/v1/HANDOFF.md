@@ -34,3 +34,22 @@ Single configuration entry remains T260L-label-profile.json, standard.printer_se
 Follow README.md Universal physical inventory contract v0.3 before label planning. Excel is interchange; verified local snapshot is runtime authority. Never publish customer photos or private inventory to GitHub.
 
 Use exactly one worksheet per site; canonical columns and typed details_json per README v0.3; normalize to local runtime database. Never add device-specific master columns. Valuation is estimated unit replacement value with evidence, not quote or paid cost. Preserve IDs on migration.
+
+
+## 接手入口：通州冷柜与全店建档
+
+先读 [README.md](README.md) 的物品清单规范，再读 [T260L-label-profile.json](T260L-label-profile.json) 的打印配置及 [templates.json](templates.json) 的机制候选。现有规范在本分支仍为候选，生产发布前须完成实现和现场验证。公开仓库仅保存模板和规则，门店私有清单及照片留在授权环境。
+
+### 当前实例
+通州店别名 BSVT，站点代码 S000001。库房唯一大型冷柜 FR01，银色，四门，上冷藏下冷冻，左右门从中间向两边打开。型号、标称尺寸和报价来自商品截图，需核对铭牌及实测。报价 3498.75 元不等于采购成本或确认估值。此实例属于一件物品，柜体和四扇门属于部件。
+
+现有打印文件为 14 页，每页 50 × 40 mm。100–105 为柜体左上、右上、左中、右中、左下、右下。106–107 为冷藏左门，108–109 为冷藏右门，110–111 为冷冻左门，112–113 为冷冻右门。每扇门两张，分别为左上、右下。均为规划位置，柜体固定面与门运动范围需现场确认。旧 PDF 的文字与通用配置可能不同，新生成器必须依据选定版本配置逐项核对。打印使用实际尺寸，关闭缩放，实测黑框并扫码验证。
+
+### 清单读取
+一个门店一个工作簿，唯一工作表名为物品清单。第 1 行标题，第 2 行按键值对读取 schema_version、site_code、alias、currency、revision，第 3 行为说明，第 4 行为稳定英文列名，第 5 行为中文显示名，第 6 行起为数据。A–O 列顺序见 README。P–U 为人工补充，分别为别名、物理信息、部件功能、标签规划、信息来源、待核实事项。M 列保留完整结构化 JSON。人工补充与 M 列当前不会自动同步，导入前必须逐项核对并解决冲突，保存原始值。未知值为空。不得根据文字臆造尺寸或动作参数。
+
+### 采集与维护
+拍照加口述，确认区域、是否重复、数量和用途，记录来源。先建物品行，再根据任务规划部件和标签。标签数可以为零。机器读取须校验版本、唯一编号、引用、类型和单位。保留未知字段，超限或冲突时拒绝导入并保留原件。标签计划与现场核验分开。安装后核对实物、码值和位置，测量相对坐标，验证离线查询。更换设备时保留功能位置，退役旧绑定，为新设备重新测量和分配标签。不得继承旧设备运动参数。
+
+### 实施验收
+开发者须实现并测试导入导出往返、重复编号、缺失值、来源冲突、标签错贴、设备更换和离线快照。用真实打印件验证识别率、定位误差和延迟，保存测量条件。现有文档和示例尚不能证明自动采集、双向同步或机器人动作已经实现。
